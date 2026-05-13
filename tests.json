@@ -1,0 +1,4669 @@
+{
+  "fan": "O'zbek tili - Morfologiya",
+  "jami_savollar": 113,
+  "savollar": [
+    {
+      "id": 1,
+      "savol": "Daraja-miqdor ravishi ishtirok etgan gapni ko'rsating.",
+      "variantlar": [
+        "Sal hushimni yig'ib qarasam, oyoqlarim go'yo oziyurib ketyapti.",
+        "Vodiylarni yayov kezganda, Bir ajib his bor edi mand",
+        "Bir kun Qorako'zning mijjalarida yosh ko'rib Qumrining yuraklari ezilib ketdi.",
+        "Choyni ichib, darrov otxonaga yugurdim."
+      ],
+      "togri_javob": "Sal hushimni yig'ib qarasam, oyoqlarim go'yo oziyurib ketyapti."
+    },
+    {
+      "id": 2,
+      "savol": "Ayol xonadon ravnaqidir, chunki u oila a'zolarini tushunadi, oqilona ish olib boradi, har doim hayotning achchiq-chuchuklariga chidab yashaydi. Ushbu matnda ravishning qaysi ma'no turi qatnashgan?",
+      "variantlar": [
+        "holat, payt",
+        "maqsad-sabab",
+        "daraja-miqdor",
+        "holat, daraja-miqdor"
+      ],
+      "togri_javob": "holat, payt"
+    },
+    {
+      "id": 3,
+      "savol": "Tuzing totib unutganlar xor bo'ladi, Ko'zlariga ikki dunyo tor bo'ladi. Tinch kuningni ko'rolmagan yurtfurushlar, Bir kun bir kaft tuprog'ingga zor bo'ladi. (M.Yusuf) Ushbu sheriy parchada nechta yasama so'z qatnashgan?",
+      "variantlar": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "togri_javob": "6"
+    },
+    {
+      "id": 4,
+      "savol": "Yasama ravish ishtirok etgan gapni ko'rsating.",
+      "variantlar": [
+        "Bir kun Qorako'zning mijjalarida yosh ko'rib Qumrining yuraklari ezilib ketdi.",
+        "Sal hushimni yig'ib qarasam, oyoqlarim go'yo o'zi yurib ketyapti.",
+        "Vodiylarni yayov kezganda, Bir ajib his bor edi mand",
+        "Choyni ichib, darrov otxonaga yugurdim."
+      ],
+      "togri_javob": "Bir kun Qorako'zning mijjalarida yosh ko'rib Qumrining yuraklari ezilib ketdi."
+    },
+    {
+      "id": 5,
+      "savol": "Qaysi javobda yasama ravishlar berilgan?",
+      "variantlar": [
+        "ochiqcha, qalban, haftalab",
+        "tiriklay, o'yinchoq, yarqiroq",
+        "bosqin, jo'shqin, hiylakor",
+        "ochqich, tiniq, e'zozlab"
+      ],
+      "togri_javob": "ochiqcha, qalban, haftalab"
+    },
+    {
+      "id": 6,
+      "savol": "Keyin sal hushimni yig'ib qarasam oyoqlarim go'yo o'zidan o'zi yurib ketyapti. Berilgan gapda ravishning qaysi ma'no turlari qatnashgan?",
+      "variantlar": [
+        "payt, daraja-miqdor, holat",
+        "o'rin, payt, daraja-miqdor",
+        "holat, maqsad-sabab, daraja-miqdor",
+        "daraja-miqdor, o'rin, maqsad-sabab"
+      ],
+      "togri_javob": "payt, daraja-miqdor, holat"
+    },
+    {
+      "id": 7,
+      "savol": "Qaysi gap tarkibida bir xil so'z turkumidan hosil qilingan yasama so'zlar mavjud?",
+      "variantlar": [
+        "Odobli va adolatli inson qo'lidagi qalam odamlarni zavqlantiradi.",
+        "Bir mahal bola yig'ladimi yo tashqarida shamolning guvullashi qulog'iga kirdimi, anglay olmay qoldi.",
+        "Shunday bo'lsa ham, vujudini tutgan qalt-qalt titroqni bosib hazilomuz qichqirdi.",
+        "Tuz-namakni, ota-onani, ustozni qanday qadr etish lozim bo'lsa, kitobni ham shunday e'zozlash joiz."
+      ],
+      "togri_javob": "Odobli va adolatli inson qo'lidagi qalam odamlarni zavqlantiradi."
+    },
+    {
+      "id": 8,
+      "savol": "Berilgan javoblarda qaysi birida yosh belgisiga ko'ra farqlanuvchi so'zlar keltirilgan?",
+      "variantlar": [
+        "qiz - juvon - ayol",
+        "qizil - qizg'ish - qip-qizil",
+        "yurmoq - chopmoq - yugurmoq",
+        "nam - ho'l - shalabbo"
+      ],
+      "togri_javob": "qiz - juvon - ayol"
+    },
+    {
+      "id": 9,
+      "savol": "Qaysi gapda yasama so'z qo'llanmagan?",
+      "variantlar": [
+        "Men ham eshitgan va ko'rganimni aytaman-da, jo'r",
+        "Yupanch topdingmi dunyoga kelib, Ustoz yo shogirddan yoki tengdoshdan.",
+        "Nozimaxon goh mashinkasini, goh tikuv mashinasini yurgizib allamahalgacha ishlab o'tiribdi.",
+        "Matniyo'z xotini nima desa shuni qilardi-yu, lekin ich-ichidan unga achinib qoyardi."
+      ],
+      "togri_javob": "Men ham eshitgan va ko'rganimni aytaman-da, jo'r"
+    },
+    {
+      "id": 10,
+      "savol": "Bilimdon o'z bilimi tufayli ofatlardan omon qoladi. Uquvsiz kishining ishi yurishmaydi. Ushbu gaplardagi sodda yasama so'zlar qaysi so'z turkumlariga mansub?",
+      "variantlar": [
+        "sifat, ot",
+        "ravish, sifat",
+        "fe'l, ravish",
+        "ot, fe'l"
+      ],
+      "togri_javob": "sifat, ot"
+    },
+    {
+      "id": 11,
+      "savol": "Mehmon jiddiylashdi, bir narsani isbotlamoqchiday bo'ldi. Ushbu gapda qaysi so'z turkumiga oid so'zlar yasalganligini aniqlang.",
+      "variantlar": [
+        "fe'l",
+        "ot, ravish",
+        "ot, fe'l",
+        "ot, sifat"
+      ],
+      "togri_javob": "fe'l"
+    },
+    {
+      "id": 12,
+      "savol": "Qaysi gapda ikkita yasama so'z qo'llangan?",
+      "variantlar": [
+        "Yupanch topdingmi dunyoga kelib, Ustoz yo shogirddan yoki tengdoshdan.",
+        "Nozimaxon goh mashinkasini, goh tikuv mashinasini yurgizib allamahalgacha ishlab o'tiribdi.",
+        "Matniyoz xotini nima desa shuni qilardi-yu, lekin ich-ichidan unga achinib qoyardi.",
+        "Men ham eshitgan va ko'rganimni aytaman-da, jo'r"
+      ],
+      "togri_javob": "Yupanch topdingmi dunyoga kelib, Ustoz yo shogirddan yoki tengdoshdan."
+    },
+    {
+      "id": 13,
+      "savol": "Uncha-buncha ozodalik gigiyenasiga odatlanganimiz bois, mikrobdan qo'rqamiz, biroq ilgariroq keladigan, ehtimol, mikrobdan dahshatliroq bo'lgan halollik gigiyenasini xayolimizga keltirmaymiz. Berilgan gapda ravishning qaysi ma'no tur(lar)i qatnashgan?",
+      "variantlar": [
+        "daraja-miqdor, payt",
+        "o'rin, payt, daraja-miqdor",
+        "holat, maqsad-sabab, daraja-miqdor",
+        "daraja-miqdor, o'rin, maqsad-sabab"
+      ],
+      "togri_javob": "daraja-miqdor, payt"
+    },
+    {
+      "id": 14,
+      "savol": "Men san'atkorman va mening butun hayotim go'zallikni izlashdan iborat. Sizdan xuddi mana shu oliy baxtga meni ham sazovor qiling, deb tiz cho'kib yolvorgan bo'lurdim. Berilgan parchada nechta yasama so'z mavjud?",
+      "variantlar": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "togri_javob": "4"
+    },
+    {
+      "id": 15,
+      "savol": "Oramizda kasbdoshingiz yutug'i, obro'si, mol va dunyosini ko'rolmay, duch kelganga yomonlaguvchilar bor. Ular oldingizda yasama kulib, ta'zim ila bir xil so'zlaydi, ammo orqangizdan go'ringizga g'isht qalaydi. Bu gapdagi sodda yasama so'zlar sonini toping.",
+      "variantlar": [
+        "5 ta",
+        "4 ta",
+        "3 ta",
+        "6 ta"
+      ],
+      "togri_javob": "5 ta"
+    },
+    {
+      "id": 16,
+      "savol": "Aybdor o'zi har savolga bergan javobi bilan jinoyatini iqror qildi. Ushbu gapdagi yasama so'zlar sonini aniqlang.",
+      "variantlar": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "togri_javob": "2 ta"
+    },
+    {
+      "id": 17,
+      "savol": "Quyidagi gapda yasama so'zlar soni nechta? O'tmishda yashab o'tgan buyuk bobolarning hayotini bilish shu kunning asosiy talabi sanaladi.",
+      "variantlar": [
+        "4 ta",
+        "3 ta",
+        "5 ta",
+        "2 ta"
+      ],
+      "togri_javob": "4 ta"
+    },
+    {
+      "id": 18,
+      "savol": "'Manmanlik insonga yarashmaydi, birlik doimo kishini kamolot sari yetaklaydi', - dedi bobo sevinchdan ko'zlari chaqnab. Berilgan gapdagi mavhum otlar qaysi so'z turkumidan yasalgan?",
+      "variantlar": [
+        "sifat, son, ot, fe'l",
+        "olmosh, son, sifat, fe'l",
+        "olmosh, ot, sifat",
+        "ot, sifat"
+      ],
+      "togri_javob": "sifat, son, ot, fe'l"
+    },
+    {
+      "id": 19,
+      "savol": "Odobli va adolatli inson qo'lidagi qalam baxt-saodat uchun xizmat qilib yurgan odamlarni zavqlantiradi, bir-biriga yaqinlashtirib, do'stlikni mustahkamlaydi. Berilgan gapdagi sodda fe'llar qaysi turkumdan yasalgan?",
+      "variantlar": [
+        "sifat, ot",
+        "sifat",
+        "ot",
+        "ot, sifat, ravish"
+      ],
+      "togri_javob": "sifat, ot"
+    },
+    {
+      "id": 20,
+      "savol": "Kelinglar, yelkamga qo'ning! Qo'llarimga qo'ning, Boshim, Ko'ksimga, Ne tog'lardan oshgan ho'l qanotingiz Tars-tars urilsinlar yuzim-ko'zimga. (O.Matjon) Ushbu parchada nechta munosabat shakli bor?",
+      "variantlar": [
+        "16 ta",
+        "14 ta",
+        "13 ta",
+        "15 ta"
+      ],
+      "togri_javob": "16 ta"
+    },
+    {
+      "id": 21,
+      "savol": "Qaysi javobda ham ot, ham sifat yasovchi shakldosh (omonim) qo'shimchalar berilgan?",
+      "variantlar": [
+        "-boz, -dor, -k, -lik, -chi",
+        "-do'z, -gi, -chan, -k, -ma",
+        "-q, -in, -kor, -don, -dosh",
+        "-a, -gar, -ch, -kash, -i"
+      ],
+      "togri_javob": "-boz, -dor, -k, -lik, -chi"
+    },
+    {
+      "id": 22,
+      "savol": "Qaysi qatordagi gapda sodda tub fe'l ishtirok etgan?",
+      "variantlar": [
+        "Kunlardan bir kuni Durroj: 'Men tuzoqqa tushdim!' - deb sherni aldadi.",
+        "Butun mavjudot qaytadan yasharmoqda.",
+        "Bir-birimiz bilan eski qadrdonlardek suhbatlashdik.",
+        "Dunyoda pok odamlar qanchalik ko'paysa, nopok odamlar shunchalik kamayadi."
+      ],
+      "togri_javob": "Kunlardan bir kuni Durroj: 'Men tuzoqqa tushdim!' - deb sherni aldadi."
+    },
+    {
+      "id": 23,
+      "savol": "Qaysi gapda ravishdan yasalgan fe'llar berilgan?",
+      "variantlar": [
+        "Mirtursun Xalifaning terakzoriga yaqinlashgach, qadamini sekinlatdi.",
+        "Peshonangiz devorga qarsillab urilganidan keyin esingiz kiradi.",
+        "Izg'irindan ko'zlar yoshlandi, oyoq ostidagi qor g'irchillaydi.",
+        "Shokarim uxladimi, yo'qmi, bilolmadi."
+      ],
+      "togri_javob": "Mirtursun Xalifaning terakzoriga yaqinlashgach, qadamini sekinlatdi."
+    },
+    {
+      "id": 24,
+      "savol": "Ikkalasi ham shahrimizdagi o'zgarishlarni ko'rib lol qolishdi. Ushbu gapda qaysi so'z turkumiga oid so'zlar yasalganligini aniqlang.",
+      "variantlar": [
+        "ot, fe'l",
+        "ot, ravish",
+        "fe'l",
+        "ot, sifat"
+      ],
+      "togri_javob": "ot, fe'l"
+    },
+    {
+      "id": 25,
+      "savol": "Quyida ko'rsatilgan qaysi so'z turkumlariga oid so'zlar juft holda yoki takrorlanib qo'llanishi mumkin? 1) olmosh; 2) son; 3) fe'l; 4) ravish; 5) undov so'zlar; 6) taqlid so'zlar.",
+      "variantlar": [
+        "1, 2, 3, 4, 5, 6",
+        "2, 3, 4, 6",
+        "2, 3, 4, 5, 6",
+        "3, 6"
+      ],
+      "togri_javob": "1, 2, 3, 4, 5, 6"
+    },
+    {
+      "id": 26,
+      "savol": "Har ikkala qismi ham yasama so'zdan hosil bo'lgan juft ravish(lar) ko'rsatilgan qatorni aniqlang. 1) asta-sekin; 2) aqlli-hushli; 3) uyma-uy; 4) meva-chevali; 5) qishin-yozin.",
+      "variantlar": [
+        "5",
+        "1, 2, 5",
+        "2, 4, 5",
+        "1, 3, 5"
+      ],
+      "togri_javob": "5"
+    },
+    {
+      "id": 27,
+      "savol": "Quyidagi qaysi gaplarda ravish asosli sodda yasama fe'l ishtirok etmagan? 1) Bugun sen ataylab ishga kechik. 2) Daryo bo'lsang oqqan hayqirib, Kechik bo'lib qolar ekansan. 3) Birov suv topolmaydi ichgani, birov kechik topolmaydi kechgani. 4) Bu yil bahor kechikib keldi.",
+      "variantlar": [
+        "2, 3",
+        "1, 2, 3, 4",
+        "1, 3, 4",
+        "2"
+      ],
+      "togri_javob": "2, 3"
+    },
+    {
+      "id": 28,
+      "savol": "Bir kuni o'sha podsho shikorga chiqqan edi: men ham, yigitlar ham birga bordik. Ushbu matnda ravishning qaysi ma'no turi qatnashgan?",
+      "variantlar": [
+        "payt, holat",
+        "holat, maqsad-sabab, daraja-miqdor",
+        "maqsad-sabab, daraja-miqdor",
+        "holat, o'rin"
+      ],
+      "togri_javob": "payt, holat"
+    },
+    {
+      "id": 29,
+      "savol": "Qaysi gap tarkibida uch xil so'z turkumidan hosil qilingan yasama fe'llar mavjud?",
+      "variantlar": [
+        "Odobli va adolatli inson qo'lidagi qalam odamlarni zavqlantiradi, bir-biriga birlashtiradi, do'stlikni mustahkamlaydi.",
+        "Bir mahal bola yig'ladimi yo tashqarida shamolning guvullashi qulog'iga kirdimi, anglay olmay qoldi.",
+        "Mirtursun xalifaning terakzoriga yaqinlashgach, qadamini sekinlatadi.",
+        "Chollar kulgidan qotib qoldilar, ularning burishgan yuzlari ruhlanib, ko'zlarini kulgi namladi."
+      ],
+      "togri_javob": "Odobli va adolatli inson qo'lidagi qalam odamlarni zavqlantiradi, bir-biriga birlashtiradi, do'stlikni mustahkamlaydi."
+    },
+    {
+      "id": 30,
+      "savol": "Tinch kuningni ko'rolmagan yurtfurushlar, Bir kun bir kaft tuprog'ingga zor bo'ladi. (M.Yusuf) Ushbu she'riy parchada nechta yasama so'z qatnashgan?",
+      "variantlar": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "togri_javob": "4"
+    },
+    {
+      "id": 31,
+      "savol": "Takrorlash usuli bilan yasalgan ravish ishtirok etgan gapni ko'rsating.",
+      "variantlar": [
+        "O'sha paytda hushimni yig'ib qarasam, oyoqlarim go'yo o'zidan o'zi yurib ketyapti.",
+        "Vodiylarni yayov kezganda, Bir ajib his bor edi mand",
+        "Archa hamisha ko'm-ko'k.",
+        "Chollar kulgidan qotib qoldilar."
+      ],
+      "togri_javob": "O'sha paytda hushimni yig'ib qarasam, oyoqlarim go'yo o'zidan o'zi yurib ketyapti."
+    },
+    {
+      "id": 32,
+      "savol": "Quyidagi keltirilgan gapda nechta yasama so'z qatnashgan? 'Ilm o'rgan, u sening yoshlik paytlaringda to'g'ri yurishingni ta'minlaydi. Katta bo'lganingda buyuk shaxsga aylanishingda asosiy sabablardan bo'ladi.'",
+      "variantlar": [
+        "4",
+        "3",
+        "2",
+        "5"
+      ],
+      "togri_javob": "4"
+    },
+    {
+      "id": 33,
+      "savol": "Qaysi qatordagi gapda qo'shma fe'llar berilgan?",
+      "variantlar": [
+        "Hakim bobo har bir niholni parvarish qilardi.",
+        "Dadasining qo'lidan ushlab, dikir-dikir sakrab, o'ynoqlab keta berdi.",
+        "Bugun havo juda isib ketdi.",
+        "Mashinada u-bularni yuborasiz."
+      ],
+      "togri_javob": "Hakim bobo har bir niholni parvarish qilardi."
+    },
+    {
+      "id": 34,
+      "savol": "Qaysi gapdagi fe'l tarkibida ko'makchi fe'l mavjud?",
+      "variantlar": [
+        "O'yin-kulgi, askiya yarim kechagacha cho'zilib ketdi.",
+        "Hakim bobo har bir niholni parvarish qilardi.",
+        "Onam bilan miriqib suhbatlashdik.",
+        "Choyxonachi patnisda non bilan qand-qurs, kabobpaz kabob olib keldi."
+      ],
+      "togri_javob": "O'yin-kulgi, askiya yarim kechagacha cho'zilib ketdi."
+    },
+    {
+      "id": 35,
+      "savol": "Qaysi gapda sifatdan yasalgan fe'l bor?",
+      "variantlar": [
+        "Ko'klam. Butun mavjudot qaytadan yasharmoqda.",
+        "Bir-birimiz bilan tezda eski qadrdonlardek suhbatlashdik.",
+        "Peshonangiz devorga qarsillab urilgandan keyin esingiz kiradi.",
+        "Dunyoda pok odamlar qanchalik ko'paysa, nopok odamlar shunchalik kamayadi."
+      ],
+      "togri_javob": "Ko'klam. Butun mavjudot qaytadan yasharmoqda."
+    },
+    {
+      "id": 36,
+      "savol": "Fe'l + fe'l shaklidagi qo'shma fe'llarni toping.",
+      "variantlar": [
+        "olib qochmoq, ishlab chiqarmoq",
+        "sotib yubormoq, o'ylab qolmoq",
+        "quvonib keldi, shoshirib qo'ydi",
+        "isib ketdi, yozib bordi"
+      ],
+      "togri_javob": "olib qochmoq, ishlab chiqarmoq"
+    },
+    {
+      "id": 37,
+      "savol": "Kompozitsion usul bilan yasalgan ravishlarni belgilang.",
+      "variantlar": [
+        "biryo'la, bir zumda",
+        "har yerda, umumshahar",
+        "ikkiyoqlama, ta'zim aylab",
+        "kamunum, o'zibo'lar-chilik"
+      ],
+      "togri_javob": "biryo'la, bir zumda"
+    },
+    {
+      "id": 38,
+      "savol": "Quyida berilgan gapdagi yasama so'zlar qaysi so'z turkumiga mansublugini aniqlang: 'Aqlli va bilimdon vazir shunday bo'ladiki, bir to'g'ri tadbir qo'llab g'amini parokanda qilib yubora oladi, murosa-yu madora, xushmuomalalik bilan sipohni birlashtirib, dushman lashkarini o'ziga rom qiladi.'",
+      "variantlar": [
+        "sifat, fe'l, ot",
+        "sifat, fe'l, son",
+        "sifat, fe'l",
+        "ravish"
+      ],
+      "togri_javob": "sifat, fe'l, ot"
+    },
+    {
+      "id": 39,
+      "savol": "Quyidagi o'lchov so'zlardan qaysilari alohida olinganda predmet nomini, matn ichidagina o'lchov so'z ma'nosini bildiradi? 1.tup 2.nafar 3.chelak 4.qarich 5.litr 6.quchoq 7.tutam 8.bog' 9.qadam 10.tonna",
+      "variantlar": [
+        "3, 4, 6, 7, 8, 9",
+        "1, 2, 5, 10",
+        "1, 2, 3, 6, 10",
+        "5, 6, 8, 9, 10"
+      ],
+      "togri_javob": "3, 4, 6, 7, 8, 9"
+    },
+    {
+      "id": 40,
+      "savol": "Qaysi javobda qisqartma so'zlarga to'g'ri ta'rif berilmagan?",
+      "variantlar": [
+        "qisqartma so'zlar dastlab og'zaki so'zlashuv nutqida vujudga keladi",
+        "qisqartma so'zlar nutqni ixchamlashtiradi",
+        "qisqartma so'zlar yasama so'z hisoblanmaydi",
+        "qisqartma so'zlar abbreviatura ham deyiladi"
+      ],
+      "togri_javob": "qisqartma so'zlar dastlab og'zaki so'zlashuv nutqida vujudga keladi"
+    },
+    {
+      "id": 41,
+      "savol": "Shoir bo'lmoqchiman, debsan xatingda, She'riyat sirlarin o'rgating, debsan. Sen go'yo chaqmoqqand tutib otingga, Borsa qaytmas yo'lni ko'zlab turibsan. Ushbu she'rda ismlarning munosabat shakllari necha o'rinda qo'llangan?",
+      "variantlar": [
+        "9",
+        "7",
+        "11",
+        "13"
+      ],
+      "togri_javob": "9"
+    },
+    {
+      "id": 42,
+      "savol": "Nadir millat qudratining tamadduni? Amir Temur haykalidan so'rang buni. Ot mindirib kim qaytardi yurtga uni? Jahongiri bexonumon yurt edi bu. Qaratqich va tushum kelishiklarining qo'llanishi haqidagi to'g'ri hukmni ko'rsating.",
+      "variantlar": [
+        "1 ta belgili, 2 ta belgisiz qaratqich; 2 ta belgili, 1 ta belgisiz tushum",
+        "1 ta belgili, 2 ta belgisiz qaratqich; 3 ta belgili, 1 ta belgisiz tushum",
+        "1 ta belgili, 1 ta belgisiz qaratqich; 2 ta belgili, belgisiz tushum qo'llanmagan",
+        "1 ta belgili, belgisiz qaratqich qo'llanmagan; 2 ta belgili, 1 ta belgisiz tushum"
+      ],
+      "togri_javob": "1 ta belgili, 2 ta belgisiz qaratqich; 2 ta belgili, 1 ta belgisiz tushum"
+    },
+    {
+      "id": 43,
+      "savol": "Kishilik olmoshlari o'zlik olmoshi bilan bog'langanda, kishilik olmoshlariga qanday ma'no yuklanadi?",
+      "variantlar": [
+        "ta'kid ma'nosi",
+        "yakkalash ma'nosi",
+        "manmanlik ma'nosi",
+        "g'ururlanish ma'nosi"
+      ],
+      "togri_javob": "ta'kid ma'nosi"
+    },
+    {
+      "id": 44,
+      "savol": "Qaysi kelishik qo'shimchasi shaxs va narsa otlariga qo'shilganda ular gapda to'ldiruvchi vazifasida keladi? 1) tushum kelishigi; 2) qaratqich kelishigi; 3) o'rin-payt kelishigi; 4) chiqish kelishigi.",
+      "variantlar": [
+        "1, 3, 4",
+        "2, 3, 4",
+        "1, 2, 4",
+        "1"
+      ],
+      "togri_javob": "1, 3, 4"
+    },
+    {
+      "id": 45,
+      "savol": "Biz ona yurt, aziz Vatan debon sog'inch va orziqishlarda yashaymiz, mo'tabar tuprog'imizning har bir qarich yerini, har bir giyohini ko'zimizga surtamiz. Keltirilgan parchada olmoshning necha turi ishtirok etgan?",
+      "variantlar": [
+        "2 ta",
+        "4 ta",
+        "5 ta",
+        "3 ta"
+      ],
+      "togri_javob": "2 ta"
+    },
+    {
+      "id": 46,
+      "savol": "Egalik qo'shimchasi qo'shilganda tovush almashmaydigan so'zlarni aniqlang.",
+      "variantlar": [
+        "ocherk, huquq, ittifoq",
+        "yoq, yo'q, choq",
+        "ilik, yuluq, bo'liq",
+        "soliq, boshoq, taloq"
+      ],
+      "togri_javob": "ocherk, huquq, ittifoq"
+    },
+    {
+      "id": 47,
+      "savol": "Biz hayotlik chog'larida ota-onamizning qadriga yetamizmi, axir ular bizni deb sog'liqlaridan kechishgan, tunlarni bedor o'tkazishgan. Berilgan parchada olmoshning necha turi ishtirok etgan?",
+      "variantlar": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "togri_javob": "1"
+    },
+    {
+      "id": 48,
+      "savol": "Men yoshligimdan hindlarning mehmon kelganda, nikoh va boshqa marosimlarda qadrdonlari bo'yniga gulchambar taqishlaridan ta'sirlanaman. Berilgan gapda olmoshning necha turi ishtirok etgan?",
+      "variantlar": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "togri_javob": "1"
+    },
+    {
+      "id": 49,
+      "savol": "So'roq, buyruq, iltimos, xohish, ta'kid ma'nolarini bildiruvchi yuklama qaysi gapda o'z mustaqil ma'nosini yo'qotib, asosdan anglashilgan harakatning tarzini bildiruvchi fe'lga qo'shilgan?",
+      "variantlar": [
+        "Qo'lidagi qimmatbaho guldonni sindirib qo'ysa-chi?",
+        "Kitobni ko'zoynaksiz o'qiy oladimi?",
+        "Borsam-u, ko'pchilikning oldida urishib tashlasa-ya!",
+        "Bexosdan aytib yubordim-"
+      ],
+      "togri_javob": "Qo'lidagi qimmatbaho guldonni sindirib qo'ysa-chi?"
+    },
+    {
+      "id": 50,
+      "savol": "Qaysi javobda ko'makchi, bog'lovchi, yuklamalarga ikkitadan misol keltirilgan?",
+      "variantlar": [
+        "Naq, negaki, sayin, atigi, hamda, uzra",
+        "Atigi, hatto, naq, mabodo, tufayli, uzra",
+        "Nahotki, hatto, sayin, ya'ni, tufayli, uzra",
+        "Nahotki, basharti, qadar, balki, hatto, faqat"
+      ],
+      "togri_javob": "Naq, negaki, sayin, atigi, hamda, uzra"
+    },
+    {
+      "id": 51,
+      "savol": "Xuddi so'z kabi gapning ham turi va xili, matndagi o'rniga qarab ma'nolari ko'p. Ushbu gapdagi yordamchi so'zlar haqidagi qaysi hukm noto'g'ri?",
+      "variantlar": [
+        "gapda vazifadosh bog'lovchi ishtirok etgan",
+        "gapda yordamchi so'zning barcha turi ishtirok etgan",
+        "ko'makchilarning soni bog'lovchilarning sonidan ko'p",
+        "gapda yuklamaning ma'nosiga ko'ra ikki turi ishtirok etgan"
+      ],
+      "togri_javob": "gapda vazifadosh bog'lovchi ishtirok etgan"
+    },
+    {
+      "id": 52,
+      "savol": "Ko'makchilar qaysi kelishik shakllaridagi ismlar bilan qo'llanishi mumkin? 1) bosh kelishik; 2) qaratqich kelishigi; 3) jo'nalish kelishigi; 4) tushum kelishigi; 5) o'rin-payt kelishigi; 6) chiqish kelishigi.",
+      "variantlar": [
+        "1, 2, 3, 6",
+        "2, 3, 4, 5, 6",
+        "3, 4, 5",
+        "1, 2, 3, 4, 5, 6"
+      ],
+      "togri_javob": "1, 2, 3, 6"
+    },
+    {
+      "id": 53,
+      "savol": "Qaysi javobda uchta yuklama qatnashmagan gap(lar) ko'rsatilgan? 1) Urug'ingdir, aymog'ingdir, Biror og'zi maymog'ingdir; 2) Sekin unga yaqin bordim: bu manzara ham bizning ko'ngilga yaqin-da, qadrdon!; 3) Salimaning nihoyatda ta'sirlanib gapirgan fikrlariga Abdulla ham bir narsa deya olmadi-ya; 4) Nahot meni ham shu gapga ishonmadi deb o'ylaysiz-a?",
+      "variantlar": [
+        "2, 3",
+        "1, 2, 3",
+        "1, 4",
+        "barchasida uchtadan yuklama qatnashgan"
+      ],
+      "togri_javob": "2, 3"
+    },
+    {
+      "id": 54,
+      "savol": "Qaysi gap tarkibidagi yordamchi so'zlar soni bittadan ortiq?",
+      "variantlar": [
+        "Chin donolar ustoz oldida shogirdligin unutma aslo.",
+        "Ozgina totib ko'r-chi, bolam, zora, ishtahang ochilsin.",
+        "Afsuski, u ham ko'rdi ko'r ko'rgan kunni.",
+        "Asrlarning qayg'usin qarg'ab, Baxt va shodlik kuyin chaloldim."
+      ],
+      "togri_javob": "Chin donolar ustoz oldida shogirdligin unutma aslo."
+    },
+    {
+      "id": 55,
+      "savol": "Yuklamaning ma'no turlaridan qaysilari faqat so'z yuklamalardan iborat? 1) so'roq-taajjub; 2) kuchaytiruv-ta'kid; 3) ayiruv-chegaralov; 4) o'xshatish-qiyoslash; 5) gumon; 6) inkor",
+      "variantlar": [
+        "4, 6",
+        "2, 4",
+        "3, 4",
+        "1, 2"
+      ],
+      "togri_javob": "4, 6"
+    },
+    {
+      "id": 56,
+      "savol": "Yordamchi so'zlar turkumiga xos birliklarning barcha turi ishtirok etmagan gaplarni aniqlang. 1) Halollik buyuklik sari dastlabki qadamgina bo'lib qolmay... 2) Usmon Nosir nihoyatda ziyrak, idrokli... edi va shu fazilatlari bilan ajralib turardi. 3) Namiqqan shuvoqlar oldin tutab yaxshi yonmasa ham, keyinroq chars-churs uchqun sochdi-da, gurullab yondi.",
+      "variantlar": [
+        "2, 3",
+        "1, 2",
+        "1, 2, 3",
+        "1, 3"
+      ],
+      "togri_javob": "2, 3"
+    },
+    {
+      "id": 57,
+      "savol": "Yuklamaning ma'no turlaridan qaysilari faqat qo'shimcha yuklamalardan iborat? 1) so'roq-taajjub; 2) kuchaytiruv-ta'kid; 3) ayiruv-chegaralov; 4) o'xshatish-qiyoslash; 5) gumon; 6) inkor",
+      "variantlar": [
+        "1, 5",
+        "2, 4",
+        "3, 4",
+        "4, 6"
+      ],
+      "togri_javob": "1, 5"
+    },
+    {
+      "id": 58,
+      "savol": "Agar traktor kelolsa-ku, ko'p ishlarni eplashtirardik-a, iloji yo'q. Ushbu gapda yordamchi so'z turkumiga oid nechta birlik qo'llangan?",
+      "variantlar": [
+        "4 ta",
+        "3 ta",
+        "5 ta",
+        "2 ta"
+      ],
+      "togri_javob": "4 ta"
+    },
+    {
+      "id": 59,
+      "savol": "Ko'makchilar oldidan keladigan ismlar qaysi kelishik shakllarida bo'lmaydi?",
+      "variantlar": [
+        "bosh va qaratqich",
+        "tushum va jo'nalish",
+        "chiqish va qaratqich",
+        "o'rin-payt va tushum"
+      ],
+      "togri_javob": "bosh va qaratqich"
+    },
+    {
+      "id": 60,
+      "savol": "Qaysi qatorda tomon so'zi ko'makchi vazifasida qo'llangan?",
+      "variantlar": [
+        "Ovoz ko'cha tomondan kelyapti.",
+        "Sen mening tomonimni olishing kerak.",
+        "Har ikki tomon bu taklifni qo'llab-quvvatladilar.",
+        "Dushmanlarning zaif tomonidan foydalanish zarur."
+      ],
+      "togri_javob": "Ovoz ko'cha tomondan kelyapti."
+    },
+    {
+      "id": 61,
+      "savol": "Qaysi yuklamalar yozma nutq uslubi uchun xos?",
+      "variantlar": [
+        "-dir, -ku, -da",
+        "-ku, na...na",
+        "-mi, -chi, -a",
+        "-chi, -a, (-y)"
+      ],
+      "togri_javob": "-dir, -ku, -da"
+    },
+    {
+      "id": 62,
+      "savol": "Tog'ning ko'rki tosh bilan (1), odamning ko'rki bosh bilan (2). Gapdagi bilan so'zi haqidagi to'g'ri hukmni belgilang.",
+      "variantlar": [
+        "1, 2 - ko'makchi",
+        "1 - bog'lovchi, 2 - ko'makchi",
+        "1 - ko'makchi, 2 - bog'lovchi",
+        "1, 2 - bog'lovchi"
+      ],
+      "togri_javob": "1, 2 - ko'makchi"
+    },
+    {
+      "id": 63,
+      "savol": "Vazifadosh bog'lovchi berilgan qatorni toping.",
+      "variantlar": [
+        "Onam bilan men ertalab yo'lga chiqdik.",
+        "Xalqni qo'rqitgan emas, balki xalq dardiga sherik bo'lgan odam marddir.",
+        "Nega endi natijaga baho berishadi-yu, sababini tekshirib ko'rishmaydi.",
+        "Hayot otliq shirin ne'mat ham, jonli va jonsiz jamiki mavjudot ham, nondek aziz oziqalar"
+      ],
+      "togri_javob": "Onam bilan men ertalab yo'lga chiqdik."
+    },
+    {
+      "id": 64,
+      "savol": "So'zlar qaysi xususiyatiga ko'ra mustaqil va yordamchi so'zlarga bo'linadi? 1) ma'lum bir so'roqqa javob bo'lishi-bo'lmasligiga ko'ra; 2) atash ma'nosining mavjudligi yoki mavjud emasligiga ko'ra; 3) gap va ma'lum gap bo'lagi vazifasida kelish-kelmasligiga ko'ra",
+      "variantlar": [
+        "1, 2, 3",
+        "2, 3",
+        "1, 3",
+        "2"
+      ],
+      "togri_javob": "1, 2, 3"
+    },
+    {
+      "id": 65,
+      "savol": "-dek qo'shimchasi qaysi ko'makchi bilan ma'nodoshlik hosil qiladi?",
+      "variantlar": [
+        "kabi",
+        "asosan",
+        "bo'ylab",
+        "yarasha"
+      ],
+      "togri_javob": "kabi"
+    },
+    {
+      "id": 66,
+      "savol": "Davrada turli-tuman aziz narsalar aytilaveribdi-yu... «Xulosa shuki, dunyoda inson aziz, insondan buyuk va mo'tabar xilqat yo'q». Ushbu gapdagi yordamchi so'z turkumlariga oid birliklar miqdorini toping.",
+      "variantlar": [
+        "8 ta",
+        "7 ta",
+        "6 ta",
+        "9 ta"
+      ],
+      "togri_javob": "8 ta"
+    },
+    {
+      "id": 67,
+      "savol": "Na inkor bog'lovchisi qaysi gap tarkibida sodda gaplarni o'zaro bog'lagan?",
+      "variantlar": [
+        "Na sen nazar qilding holimga bir bor, Na men ayta bildim senga biror so'z.",
+        "Bu qo'shiqda na nolish, na azob bor, unda yashash, ishtiyoqi, pok muhabbat bor edi.",
+        "Na qo'shiq, na kulgi, na churq etgan ovoz eshitiladi.",
+        "Sen na boy erursan va na kambag'al, Yashaysan bir-biring aldab galma-gal."
+      ],
+      "togri_javob": "Na sen nazar qilding holimga bir bor, Na men ayta bildim senga biror so'z."
+    },
+    {
+      "id": 68,
+      "savol": "O'zlari birikib kelgan so'zdan '-ga' qo'shimchasini qabul qilishni talab qiladigan ko'makchilar qaysi javobda berilgan?",
+      "variantlar": [
+        "qadar, ko'ra, yarasha",
+        "so'ng, boshqa, o'zga",
+        "qarshi, doir, muvofiq",
+        "beri, boshlab"
+      ],
+      "togri_javob": "qadar, ko'ra, yarasha"
+    },
+    {
+      "id": 69,
+      "savol": "Barcha odamlar Ollohdan Vatanini farovonlikda boshqa shaharlarga teng qilishni so'raydi-yu, tanlashga kelganda... faqat o'z Vatanini tanlaydi. Bu she'riy parchada -yu yuklamasi qanday vazifada qo'llangan?",
+      "variantlar": [
+        "zidlov bog'lovchisi",
+        "inkor bog'lovchisi",
+        "biriktiruv bog'lovchisi",
+        "ayiruv bog'lovchisi"
+      ],
+      "togri_javob": "zidlov bog'lovchisi"
+    },
+    {
+      "id": 70,
+      "savol": "Teng bog'lovchining ikki xil mazmuniy munosabatiga mansub turi quyidagi qaysi gapda ishtirok etgan?",
+      "variantlar": [
+        "Mamlakatimizda bayramlar ko'p, lekin Navro'zning tarovati va shukuhi o'zgacha.",
+        "Ma'nisiz hayot kechirish yomon turmush kechirish degani emas, ammo sekin-asta o'lish demakdir.",
+        "Yo'qchilik g'ayratli, ishchan odamning eshigidan mo'ralaydi-yu, ichkariga kira olmaydi.",
+        "Dunyoda kasblar ko'p, biroq odamiylik kasbi hammasidan ulug'dir."
+      ],
+      "togri_javob": "Mamlakatimizda bayramlar ko'p, lekin Navro'zning tarovati va shukuhi o'zgacha."
+    },
+    {
+      "id": 71,
+      "savol": "Xalq (tabobat) qulupnay (mev terlatuvchi, bezgak (xuruj) qarshi omil sifatida tavsiya etiladi. Ushbu gapda qavs ichidagi so'zlarga qo'shilishi kerak bo'lgan qo'shimchalarni so'zda joylashish tartibini aniqlang.",
+      "variantlar": [
+        "egalik, o'rin-payt kelishigi, egalik, egalik, jo'nalish kelishigi qo'shimchalari",
+        "o'rin-payt kelishigi, egalik, chiqish kelishigi, jo'nalish kelishigi qo'shimchalari",
+        "egalik, o'rin-payt, egalik, chiqish kelishigi qo'shimchalari",
+        "o'rin-payt, egalik, chiqish, egalik, jo'nalish kelishigi qo'shimchalari"
+      ],
+      "togri_javob": "egalik, o'rin-payt kelishigi, egalik, egalik, jo'nalish kelishigi qo'shimchalari"
+    },
+    {
+      "id": 72,
+      "savol": "Ona unga faqat kiydirish, yedirish uchun ona, xolos. Gapda atash ma'nosiga ega bo'lmagan so'zlar soni nechta?",
+      "variantlar": [
+        "4 ta",
+        "3 ta",
+        "5 ta",
+        "2 ta"
+      ],
+      "togri_javob": "4 ta"
+    },
+    {
+      "id": 73,
+      "savol": "Lug'aviy shakl yasovchi -lar qo'shimchasi qanday ma'nolarni ifodalaydi? 1) ko'plik, 2) umumlashtirish 3) hurmat 4) kinoya 5) mubolag'a 6) taxmin 7) III shaxs ko'plik",
+      "variantlar": [
+        "1, 2, 3, 4, 6",
+        "1, 2, 3, 4, 5, 6, 7",
+        "1, 2, 3, 4, 5, 6",
+        "1, 3, 4"
+      ],
+      "togri_javob": "1, 2, 3, 4, 6"
+    },
+    {
+      "id": 74,
+      "savol": "Qaysi gapda asosiga -q qo'shimchasini qo'shib ot yasaganda fonetik hodisa yuz beradigan so'z qo'llangan?",
+      "variantlar": [
+        "Eskini yamaguncha esing ketar.",
+        "Minnatli toshingdan, sovigan oshim yaxshi.",
+        "Onasi qimizak yesa, qizining tishi qamashadi.",
+        "Isinmadim olovingga, ko'r bo'ldim tutungga."
+      ],
+      "togri_javob": "Eskini yamaguncha esing ketar."
+    },
+    {
+      "id": 75,
+      "savol": "Qaysi gapda qaratqich kelishigi qo'llanmagan?",
+      "variantlar": [
+        "Gapingizga tushuna olmayman.",
+        "O'zbekiston – Vatanim manim.",
+        "Odam olasi ichida bo'ladi.",
+        "Keting bu yerdan, shayton malaylari."
+      ],
+      "togri_javob": "Gapingizga tushuna olmayman."
+    },
+    {
+      "id": 76,
+      "savol": "Qaratqich qaysi shaxsdagi olmosh bilan ifodalansa, qaritmish belgisiz qo'llanishi mumkin?",
+      "variantlar": [
+        "1 shaxs ko'plik",
+        "1 shaxs birlik",
+        "3 shaxs birlik",
+        "3 shaxs birlik va ko'plik"
+      ],
+      "togri_javob": "1 shaxs ko'plik"
+    },
+    {
+      "id": 77,
+      "savol": "Voqealar tizimidan sal ilgarilab ketdim, shekilli, bu haqda maktubimning keyingi sahifalaridan birida alohida to'ztab o'tarman. Berilgan gapdagi ko'makchini qaysi kelishik qo'shimchasi bilan almashtirish mumkin?",
+      "variantlar": [
+        "jo'nalish",
+        "o'rin-payt",
+        "chiqish",
+        "tushum"
+      ],
+      "togri_javob": "jo'nalish"
+    },
+    {
+      "id": 78,
+      "savol": "Uning umrbod shunaqa pokiza bo'lib qolishi sizga, menga, hammaga bog'liq emasmi. Berilgan gapda necha xil olmosh qatnashgan?",
+      "variantlar": [
+        "3",
+        "4",
+        "2",
+        "5"
+      ],
+      "togri_javob": "3"
+    },
+    {
+      "id": 79,
+      "savol": "'U' ko'rsatish olmoshi qo'llangan gapni aniqlang.",
+      "variantlar": [
+        "U kishidan bir gap chiqadi.",
+        "Shirinso'z, mehribon xola yana uni yelkasiga qoqib omonlashdi.",
+        "U tarix fanida yaxshi o'qiydi.",
+        "Barcha gaplarda 'u' ko'rsatish olmoshi qo'llangan."
+      ],
+      "togri_javob": "U kishidan bir gap chiqadi."
+    },
+    {
+      "id": 80,
+      "savol": "Quyidagi she'riy parchada kelishik qo'shimchalari qay tarzda qo'llangan? 'Dala yuzin qoplar chechak, gul, Tinmay esar har tomonga yel. Qo'ymay sochar o'rikning gulin.'",
+      "variantlar": [
+        "4 ta belgili, 1 ta belgisiz",
+        "5 ta belgili, 3 ta belgisiz",
+        "4 ta belgili, 2 ta belgisiz",
+        "4 ta belgili, 3 ta belgisiz"
+      ],
+      "togri_javob": "4 ta belgili, 1 ta belgisiz"
+    },
+    {
+      "id": 81,
+      "savol": "Asosi shakldosh fe'l bo'lgan yasama narsa otlarini toping. 1) yoqilg'i; 2) o'tloq; 3) suzgich; 4) quymoq; 5) o'chirg'ich; 6) surma",
+      "variantlar": [
+        "1, 3, 4, 5, 6",
+        "1, 3, 5",
+        "1, 2, 3, 4",
+        "1, 2, 3"
+      ],
+      "togri_javob": "1, 3, 4, 5, 6"
+    },
+    {
+      "id": 82,
+      "savol": "Olmosh shaxs otiga tobelanib kelgan gapni aniqlang.",
+      "variantlar": [
+        "Sinfimizdagi barcha o'quvchilar sport to'garaklariga qatnashadilar.",
+        "Dildorning ba'zi gaplari haqiqat edi.",
+        "Har qanday go'zallik zamirida mehnat yotadi.",
+        "Bizning orzu-niyatlarimiz ko'p va ulug'."
+      ],
+      "togri_javob": "Sinfimizdagi barcha o'quvchilar sport to'garaklariga qatnashadilar."
+    },
+    {
+      "id": 83,
+      "savol": "Men ketgan so'ng uydan chiqib o'tirma, do'st yig'latib, dushmanimni kuldirma. Berilgan qo'shmisrada qaysi kelishik shakllari ham belgili, ham belgisiz qo'llangan?",
+      "variantlar": [
+        "chiqish va tushum",
+        "chiqish",
+        "tushum",
+        "qaratqich"
+      ],
+      "togri_javob": "chiqish va tushum"
+    },
+    {
+      "id": 84,
+      "savol": "Dunyoning tinchligi va farovonligi, insoniyat butunligi, dono va oqil, pok niyatli odamlarga bog'liq. Ushbu gapdagi ism asosli yasama so'zlar sonini aniqlang.",
+      "variantlar": [
+        "5 ta",
+        "2 ta",
+        "3 ta",
+        "6 ta"
+      ],
+      "togri_javob": "5 ta"
+    },
+    {
+      "id": 85,
+      "savol": "Xudoni yod etib, biyobon ketdik, Biz tan olamidan jon tomon ketdik, Tun-u kun fikr etdim yetmish ikki yil, Sarson bo'lib yurdik, ham hayron ketdik. Ushbu she'rda qaysi kelishik shakllari belgisiz qo'llangan?",
+      "variantlar": [
+        "jo'nalish, qaratqich",
+        "o'rin-payt, chiqish",
+        "tushum, qaratqich",
+        "qaratqich, jo'nalish"
+      ],
+      "togri_javob": "jo'nalish, qaratqich"
+    },
+    {
+      "id": 86,
+      "savol": "Qaysi qatordagi gapda olmoshlar soni nisbatan ko'proq?",
+      "variantlar": [
+        "Sen kimni o'z yaqining deb bilasan?",
+        "Har birimiz bunga javobgarmiz.",
+        "O'sha kuni kimdir menga o'zbekning o'zligidan so'z ochgan edi.",
+        "Allaqachon tugashi kerak bo'lgan ish sen tufayli o'z nihoyasiga yetmay qoldi."
+      ],
+      "togri_javob": "Sen kimni o'z yaqining deb bilasan?"
+    },
+    {
+      "id": 87,
+      "savol": "Quyida keltirilgan she'riy parchada qatnashgan ismlarning lug'aviy shakllari miqdorini aniqlang: 'Shovulladi tun bo'yi shamol, Qaldiroqlar ko'chdi larzakor. Shivirlading yonimda xushhol: «Yana keldi, do'stginam, bahor.»'",
+      "variantlar": [
+        "2",
+        "4",
+        "1",
+        "3"
+      ],
+      "togri_javob": "2"
+    },
+    {
+      "id": 88,
+      "savol": "Egalik qo'shimchasi qo'shilganda tovush almashadigan so'zlarni aniqlang.",
+      "variantlar": [
+        "ilik, yuluq, bo'liq",
+        "boshoq, huquq, yo'q",
+        "yoq, ittifoq, choq",
+        "soliq, ocherk, taloq"
+      ],
+      "togri_javob": "ilik, yuluq, bo'liq"
+    },
+    {
+      "id": 89,
+      "savol": "'Yurtim' dedi, 'tilim' dedi. Chingizxon ham ming havasda: 'Shunday bo'lsa o'lim', dedi! Sug'd yozuvi, o'z yozuvim, Turkiy tilim, o'zbek tilim. Ushbu she'riy parchada qo'llangan egalik qo'shimchalari haqidagi to'g'ri fikrni belgilang.",
+      "variantlar": [
+        "besh o'rinda I shaxs birlik",
+        "to'rt o'rinda III shaxs birlik, bir o'rinda I shaxs ko'plik",
+        "uch o'rinda I shaxs ko'plik",
+        "olti o'rinda I shaxs birlik, bir o'rinda III shaxs birlik"
+      ],
+      "togri_javob": "besh o'rinda I shaxs birlik"
+    },
+    {
+      "id": 90,
+      "savol": "Zahmati ishq dard erursa, Zahmati she'rdur da'vo. Chunki og'uning shifosi, Deydilar, og'u bilan. (E. Vohidov) Ushbu she'riy parchadagi kelishik qo'shimchalari haqidagi to'g'ri hukmni belgilang.",
+      "variantlar": [
+        "2 o'rinda belgisiz, 1 o'rinda belgili kelishik qo'shimchasi qo'llangan",
+        "1 o'rinda belgisiz, 1 o'rinda belgili kelishik qo'shimchasi qo'llangan",
+        "3 o'rinda belgisiz, 2 o'rinda belgili kelishik qo'shimchasi qo'llangan",
+        "4 o'rinda belgisiz, 1 o'rinda belgili kelishik qo'shimchasi qo'llangan"
+      ],
+      "togri_javob": "2 o'rinda belgisiz, 1 o'rinda belgili kelishik qo'shimchasi qo'llangan"
+    },
+    {
+      "id": 91,
+      "savol": "Kimyogar ba'zi ilmlar haqida suhbatlashgandan keyin uning zehniga, ma'lumotining kengligiga taajjublanganini yashirmadi. Ushbu gapda birgina tovushdan iborat egalik qo'shimchasi necha o'rinda qo'llangan?",
+      "variantlar": [
+        "4",
+        "2",
+        "5",
+        "6"
+      ],
+      "togri_javob": "4"
+    },
+    {
+      "id": 92,
+      "savol": "Sadaqa ulashar o'zi kambag'al, O'shadir imoni mukammal band. Berilgan she'riy parchada kelishiklar qay tarzda qo'llangan?",
+      "variantlar": [
+        "bir o'rinda belgisiz",
+        "ikki o'rinda belgili",
+        "to'rt o'rinda belgili, bir o'rinda belgisiz",
+        "uch o'rinda belgili, ikki o'rinda belgisiz"
+      ],
+      "togri_javob": "bir o'rinda belgisiz"
+    },
+    {
+      "id": 93,
+      "savol": "Qaysi gapda sodda yasama holat ravishi ishtirok etgan?",
+      "variantlar": [
+        "Dushman bilan tortishayotganingizda ham mardlarcha fikr bildiring.",
+        "Ular asta-sekin ko'zdan olislab borishardi, biz esa ularni kuzatib qoldik.",
+        "Olmaxon yerdan ko'ra daraxtda yanada tezroq yuguradi.",
+        "Kemtik oy cho'qqilar orasidan mo'ralaydi, Jamila esa oyga termilib zavqlanardi."
+      ],
+      "togri_javob": "Dushman bilan tortishayotganingizda ham mardlarcha fikr bildiring."
+    },
+    {
+      "id": 94,
+      "savol": "Barcha shodlik senga bo'lsin, bor sitam, zorlik menga, Barcha dildorlik senga-yu, barcha xushtorlik menga. Ushbu gapda olmoshning nechta ma'no turiga oid so'zlar qatnashgan?",
+      "variantlar": [
+        "2 ta",
+        "5 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "togri_javob": "2 ta"
+    },
+    {
+      "id": 95,
+      "savol": "Qaysi javobda holat ravishlari berilgan?",
+      "variantlar": [
+        "arang, mardlarcha, jim",
+        "yugurib, harsillab, shoshib",
+        "dir-dir, kuyinib, yumshoq",
+        "olg'a, qiynalib, ko'p"
+      ],
+      "togri_javob": "arang, mardlarcha, jim"
+    },
+    {
+      "id": 96,
+      "savol": "Unsin qarshisiga yugurib chiqqan Zumrad bilan quchoqlashib ko'risha ketdi. Ushbu gapda nechta ko'makchi fe'lli so'z qo'shilmasi qatnashgan?",
+      "variantlar": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "togri_javob": "1 ta"
+    },
+    {
+      "id": 97,
+      "savol": "Qaysi gapda ish-harakatni bajarishga imkoniyat mavjudligi ma'nosini ifodalagan ko'makchi fe'l qatnashgan?",
+      "variantlar": [
+        "Unutmangki, bu muammoni faqat hamjihatlikdagina hal qila olamiz.",
+        "Qishning yaqinlashganidan xabar beruvchi shamollar esa boshladi.",
+        "Pastda katta sokin bir daryo oqib yotardi.",
+        "O'g'illar cho'plarni osonlik bilan sindirib tashladilar."
+      ],
+      "togri_javob": "Unutmangki, bu muammoni faqat hamjihatlikdagina hal qila olamiz."
+    },
+    {
+      "id": 98,
+      "savol": "Qaysi gapda yubormoq fe'li ko'makchi fe'l bo'lib kelmagan?",
+      "variantlar": [
+        "Sinf rahbarimiz, Hasan aka, menga bildirmay G'anini uyimga yuboribdilar.",
+        "Ular yerni kovlab kirolmabdilar, lekin allaqancha yerni o'yib yuboribdilar.",
+        "Otashkurak xo'rozga tegib, uni bir necha marotaba yumalatib yuboribdi.",
+        "Shunda ho'kiz shoxini yog'layotgan xojayinini suzib yuboribdi."
+      ],
+      "togri_javob": "Sinf rahbarimiz, Hasan aka, menga bildirmay G'anini uyimga yuboribdilar."
+    },
+    {
+      "id": 99,
+      "savol": "Quyidagi qaysi gap(lar)da yotmoq fe'li ko'makchi fe'lli so'z qo'shilmasi tarkibida yetakchi fe'l bo'lib kelgan? 1) Yorug', keng xonadagi karavotlarning birida qirq yoshlar chamasidagi ayol yotardi; 2) Atrof ko'm-ko'k bo'lib, yo'l chetida qoqigullar, lolalar, chuchmomalar qiyg'os ochilib yotar edi; 3) Bola chalqancha yota olmay qiynaldi.",
+      "variantlar": [
+        "3",
+        "2",
+        "2, 3",
+        "1, 3"
+      ],
+      "togri_javob": "3"
+    },
+    {
+      "id": 100,
+      "savol": "Qaysi gapda ko'makchi fe'lli so'z qo'shilmasi mavjud emas?",
+      "variantlar": [
+        "Hozir dolzarb payt, barcha yeng shimarib ishlamoqda.",
+        "U boshlagan ishni chala tashlab qo'ya olmas edi.",
+        "Oshna, oy botib, yulduzlar birin-ketin so'na boshladi.",
+        "Mix bolg'adan qutulaman deb, taxtaga kirib ketdi."
+      ],
+      "togri_javob": "Hozir dolzarb payt, barcha yeng shimarib ishlamoqda."
+    },
+    {
+      "id": 101,
+      "savol": "Qaysi gapda birgalik nisbatidagi yasama fe'l qatnashgan?",
+      "variantlar": [
+        "Keyin yana ular doimgidek men haqimda gapirishdi.",
+        "Otasining Dostonni ishlashga majbur etish uchun qilgan harakatlari natija bermadi.",
+        "Ish safari bilan ketgan Davron aka va Sodiq aka kecha Toshkentga kelishdi.",
+        "Hakim bobo har bir niholni parvarish qilardi."
+      ],
+      "togri_javob": "Keyin yana ular doimgidek men haqimda gapirishdi."
+    },
+    {
+      "id": 102,
+      "savol": "Qaysi gapda orttirma nisbatdagi yasama fe'l qatnashgan?",
+      "variantlar": [
+        "Maydonda ot o'ynatayotgan ikki chavandoz ko'rindi.",
+        "Keyin dasturxonni yig'ishtirayotgan xotiniga ham o'shqirdi.",
+        "U behuda so'zlarni haddan ortiq ko'p gapirdi.",
+        "Ariqchalarda tip-tiniq suvlar shildirab oqib yotardi."
+      ],
+      "togri_javob": "Maydonda ot o'ynatayotgan ikki chavandoz ko'rindi."
+    },
+    {
+      "id": 103,
+      "savol": "Qaysi javobda uchta yasama fe'l qatnashgan?",
+      "variantlar": [
+        "Qiz cholga yaqinlashib salom berdi. U loqaydgina alik oldi.",
+        "Dunyoda pok odamlar ko'paysa, nopok odamlar shunchalik kamayadi.",
+        "Usta temirni cho'g'ga solib bolg'alaydi, cho'zadi, yassilaydi.",
+        "Izg'irindan ko'zlar yoshlandi, oyoq ostidagi qor g'irchillaydi."
+      ],
+      "togri_javob": "Qiz cholga yaqinlashib salom berdi. U loqaydgina alik oldi."
+    },
+    {
+      "id": 104,
+      "savol": "Qaysi gapda fe'l + fe'l tipidagi qo'shma fe'l qatnashgan?",
+      "variantlar": [
+        "Xushxabar olib kelgan yigitga hamma quvonch bilan tikildi.",
+        "Oygul turishi bilan saroy charaqlab ketdi.",
+        "Majnuntol suvga egilib, salom berayotir.",
+        "Kech kuz kelib barglar sarg'ayib to'kilmoqda."
+      ],
+      "togri_javob": "Xushxabar olib kelgan yigitga hamma quvonch bilan tikildi."
+    },
+    {
+      "id": 105,
+      "savol": "Tuslanuvchi so'z turkumini toping.",
+      "variantlar": [
+        "fe'l",
+        "ot",
+        "sifat",
+        "son"
+      ],
+      "togri_javob": "fe'l"
+    },
+    {
+      "id": 106,
+      "savol": "Qaysi gapda o'zlik nisbatdagi fe'l qatnashgan?",
+      "variantlar": [
+        "Daraxtlarning so'nggi yaproqlari qishning ilk kunlarida to'kildi.",
+        "Bizning tumanimizda bir qancha sport inshootlari qurildi.",
+        "Televizorda «Qishloqdagi tengdoshim» ko'rsatuvi namoyish etildi.",
+        "«Qanotli do'stlar» haqida film yaratildi."
+      ],
+      "togri_javob": "Daraxtlarning so'nggi yaproqlari qishning ilk kunlarida to'kildi."
+    },
+    {
+      "id": 107,
+      "savol": "Qaysi gapda -ir qo'shimchasi bilan hosil qilingan orttirma nisbatdagi fe'l qatnashgan?",
+      "variantlar": [
+        "Ishni bitirmoqqa kifoyat yaxshi.",
+        "- Yolg'on! Yolg'on! - deb baqirdi.",
+        "O'ta qat'iylik bilan keskin va uzoq gapirdi.",
+        "Choponiga cho'nqayib o'tirdi."
+      ],
+      "togri_javob": "Ishni bitirmoqqa kifoyat yaxshi."
+    },
+    {
+      "id": 108,
+      "savol": "Qaysi gapda -ar qo'shimchasi bilan hosil qilingan orttirma nisbatdagi fe'l qatnashgan?",
+      "variantlar": [
+        "Ey volida, duolaring sharofatidan Olloh o'g'lingga ko'rish ne'matini qaytardi!",
+        "Yuzining suyakka yopishgan chandir terisi oqardi.",
+        "Ko'klam. Butun mavjudot qaytadan yasharmoqda.",
+        "O'roq mahali o'roqchilarga go'ja, ayron olib chiqardik."
+      ],
+      "togri_javob": "Ey volida, duolaring sharofatidan Olloh o'g'lingga ko'rish ne'matini qaytardi!"
+    },
+    {
+      "id": 109,
+      "savol": "...domlaning ko'z qiri tushib qolarmikan degan niyatda astoydil xizmat qilishardi. Mehmonlar kechga taklif etilgan edi. Ushbu parchadagi fe'llar tarkibida qaysi nisbat qo'shimchalari qatnashgan?",
+      "variantlar": [
+        "birgalik va majhul",
+        "birgalik va o'zlik",
+        "orttirma va majhul",
+        "birgalik, orttirma va majhul"
+      ],
+      "togri_javob": "birgalik va majhul"
+    },
+    {
+      "id": 110,
+      "savol": "Qaysi gapda maqsad ravishdoshi qatnashgan?",
+      "variantlar": [
+        "Xola, ukam qani, olib ketgani keldim.",
+        "Tong otgach, yo'lga tushdik.",
+        "Bo'ladigan savdoning tezroq bo'lgani yaxshi.",
+        "Har kimning o'qigani o'ziga foyda."
+      ],
+      "togri_javob": "Xola, ukam qani, olib ketgani keldim."
+    },
+    {
+      "id": 111,
+      "savol": "Or - bu o'ziga ep ko'rilmagan yoki yarashmagan ishdan, narsadan xijolat tortish, uyalish, uyat va nomus qilish tuyg'usidir. Mazkur gapda fe'lning qaysi vazifa shakllari qatnashgan?",
+      "variantlar": [
+        "sifatdosh va harakat nomi",
+        "harakat nomi va ravishdosh",
+        "harakat nomi va ravishdosh",
+        "harakat nomi, sifatdosh va ravishdosh"
+      ],
+      "togri_javob": "sifatdosh va harakat nomi"
+    },
+    {
+      "id": 112,
+      "savol": "Qaysi javobda holat ravishi qatnashgan?",
+      "variantlar": [
+        "Yo'lda ikkita chol sekin gaplashib kelishayotgandi.",
+        "U jo'rttaga dugonasining jig'iga tega boshladi.",
+        "Hushiga kelgan bemor qiynalib gapirardi.",
+        "Sardor o'ylanib turgan do'stiga yaqinlashdi."
+      ],
+      "togri_javob": "Yo'lda ikkita chol sekin gaplashib kelishayotgandi."
+    },
+    {
+      "id": 113,
+      "savol": "Qaysi javobda miqdor-daraja ravishi qatnashgan?",
+      "variantlar": [
+        "Bo'ying sal cho'zilsin, duradgorga shogirdlikka beraman.",
+        "G'afurjon tashqariga chiqib boydan ketishga izn so'radi.",
+        "U raisga muammoni yotig'i bilan tushuntirdi.",
+        "Bugun bir qop somon, o'n-o'n beshta xoda olib kelindi."
+      ],
+      "togri_javob": "Bo'ying sal cho'zilsin, duradgorga shogirdlikka beraman."
+    },
+    {
+      "id": 114,
+      "savol": "Qaysi javobda miqdor-daraja ravishi qatnashgan?",
+      "variantlar": [
+        "Halima ta'tilda ham ko'p o'qishni kanda qilmadi.",
+        "Keyin bozorga olib boribdi.",
+        "Uzoqdan bir ayol kela boshlabdi.",
+        "Bir kishi uni to'xtovsiz chaqirib kelyapti."
+      ],
+      "togri_javob": "Halima ta'tilda ham ko'p o'qishni kanda qilmadi."
+    },
+    {
+      "id": 115,
+      "savol": "Qaysi javobda ravish qatnashgan?",
+      "variantlar": [
+        "Ular hozircha kovlab kirolmabdilar, lekin allaqancha yerni o'yib yuboribdilar.",
+        "So'nggi pushaymon - o'zingga dushman.",
+        "Itning akillashidan cho'chib uyg'onib ketdim.",
+        "Mana mavsum ham oxirlab qoldi."
+      ],
+      "togri_javob": "Ular hozircha kovlab kirolmabdilar, lekin allaqancha yerni o'yib yuboribdilar."
+    },
+    {
+      "id": 116,
+      "savol": "Qaysi javobda o'zlik nisbatidagi fe'llar berilgan?",
+      "variantlar": [
+        "ko'rinmoq, kiyinmoq",
+        "jimirlamoq, silkinmoq",
+        "taralmoq, yiqitmoq",
+        "o'ylanmoq, sarg'aymoq"
+      ],
+      "togri_javob": "ko'rinmoq, kiyinmoq"
+    },
+    {
+      "id": 117,
+      "savol": "Qaysi javobda yasama holat fe'li berilgan?",
+      "variantlar": [
+        "ko'karmoq",
+        "Tishlamoq",
+        "so'lmoq",
+        "gapirmoq"
+      ],
+      "togri_javob": "ko'karmoq"
+    },
+    {
+      "id": 118,
+      "savol": "Qaysi javobda so'roq olmoshi qatnashgan?",
+      "variantlar": [
+        "Toshkentning qayeriga qaramang, hashamatli binolar qad rostlamoqda.",
+        "Tong otmoqda. Qishloq allaqachon uyg'ongan.",
+        "Quruq gapning o'zi hech qachon lo'nda dalil bo'la olmaydi.",
+        "Nazira opa yuzlarida qandaydir tabassum bilan qutini tita boshladi."
+      ],
+      "togri_javob": "Toshkentning qayeriga qaramang, hashamatli binolar qad rostlamoqda."
+    },
+    {
+      "id": 119,
+      "savol": "Majhul nisbatdagi fe'l qatnashgan gapni aniqlang.",
+      "variantlar": [
+        "Kitobxonlarga esdalik uchun sovg'alar berildi.",
+        "Qizcha erkalanib onasining bo'yniga osildi.",
+        "Yo'l bo'yidagi rang-barang gullar qiyg'os ochilgan edi.",
+        "Shoir anchagacha uxlay olmay, ezgin xayollar girdobida qiynaldi."
+      ],
+      "togri_javob": "Kitobxonlarga esdalik uchun sovg'alar berildi."
+    },
+    {
+      "id": 120,
+      "savol": "Majhul nisbatdagi fe'l qatnashgan gapni aniqlang.",
+      "variantlar": [
+        "G'oliblarga esdalik sovg'alari topshirildi.",
+        "U kuni bilan bosh ko'tarmay shu ishni bitirdi.",
+        "Abror yuklarni yuqoriga chiqarishga qiynaldi.",
+        "Elektr simlariga qaldirg'ochlar tizilib o'tirardi."
+      ],
+      "togri_javob": "G'oliblarga esdalik sovg'alari topshirildi."
+    },
+    {
+      "id": 121,
+      "savol": "Orttirma nisbatdagi fe'l qatnashgan gapni aniqlang.",
+      "variantlar": [
+        "U kuni bilan bosh ko'tarmay shu ishni bitirdi.",
+        "G'oliblarga esdalik sovg'alari topshirildi.",
+        "Biz ertadan kechgacha gavronlar ichida ko'milib savat to'qirdik.",
+        "Muhokama qilsangiz, tushunchangiz yanada boyirdi."
+      ],
+      "togri_javob": "U kuni bilan bosh ko'tarmay shu ishni bitirdi."
+    },
+    {
+      "id": 122,
+      "savol": "Qaysi gapda olmoshning ma'nosiga ko'ra uch turi qatnashgan?",
+      "variantlar": [
+        "Sen shuni hech qachon yodingdan chiqarma",
+        "Har qaysi millatni ma'naviy yuksalishida oilaning o'rni beqiyosdir.",
+        "Har birimiz o'z ustimizda doimo ishlab, butun jamiyatimizni yuksaltiramiz",
+        "Hamma gapdan, hatto mening hayotimdan ham, xabardor mana bu yigit kim?"
+      ],
+      "togri_javob": "Sen shuni hech qachon yodingdan chiqarma"
+    },
+    {
+      "id": 123,
+      "savol": "Tarkibida sifatdan yasalgan sodda yasama ravish qatnashgan gapni aniqlang.",
+      "variantlar": [
+        "U sevinchini ichiga sig'dirolmay hamma bilan qadrdonlarcha ko'risha boshladi.",
+        "Yarim tunda ko'zi ilingan ayol tong saharlab junjikib uyg'onib ketdi",
+        "Onaxon Mutribni mehr bilan suyadi, unga hamisha qalban intiladi.",
+        "G'ulomjon keyingi vaqtlartda tanholikni yoqtiradigan bo'lib qoldi."
+      ],
+      "togri_javob": "U sevinchini ichiga sig'dirolmay hamma bilan qadrdonlarcha ko'risha boshladi."
+    },
+    {
+      "id": 124,
+      "savol": "Qaysi gapda yetakchi fe'l qismi qo'shma fe'l bo'lgan ko'makchi fe'lli so'z qo'shilmasi qatnashgan?",
+      "variantlar": [
+        "Do'stim, ko'rgan film va spektakllaringiz haqida hikoya qilib bering.",
+        "Bu gapni eshitib, Bahromning ko'zi charaqlab ochilib ketdi.",
+        "Ba'zan Mehrixonlar oilasiga ham borib kelardi.",
+        "Sodiqjon, o'rtog'ingizga mavzuni aytib berib turing."
+      ],
+      "togri_javob": "Do'stim, ko'rgan film va spektakllaringiz haqida hikoya qilib bering."
+    },
+    {
+      "id": 125,
+      "savol": "Juft fe'l qatnashgan gapni toping.",
+      "variantlar": [
+        "Oyqizning shunchalik yelib-yugurishi ham umuman foyda bermadi.",
+        "Yosh Hakima boshqa o'rtoqlaridan qolmaslik uchun ishlardi.",
+        "Konspekt daftarini olib, o'sha yerda ko'chiraman.",
+        "Tog'asining quvvatlashi tufayli u tijoratda ulkan yutuqqa erishgandi."
+      ],
+      "togri_javob": "Oyqizning shunchalik yelib-yugurishi ham umuman foyda bermadi."
+    },
+    {
+      "id": 126,
+      "savol": "Men ikkoviga uchtadan hil-hil pishgan shaftoli berdim. Mazkur gapda qatnashgan taqsim son haqidagi qaysi ma'lumot to'g'ri?",
+      "variantlar": [
+        "Taqsim son asosi yopiq bo'g'indan iborat.",
+        "Taqsim son tarkibida faqat jarangli undoshlar ishtirok etgan.",
+        "Taqsim son imlosida bir unlining tushib qolishi kuzatiladi.",
+        "Taqsim son qo'shimchasi tarkibida lab undoshi ishtirok etgan."
+      ],
+      "togri_javob": "Taqsim son asosi yopiq bo'g'indan iborat."
+    },
+    {
+      "id": 127,
+      "savol": "Qaysi gapda harakat nomlari qatnashgan?",
+      "variantlar": [
+        "Sidiqjon borishni ham, qaytishni ham bilmay qoldi.",
+        "Alisher uyga kirgandan qolganlar jim bo'lishdi.",
+        "Bu xalqni urf-odatlari bilan tanishadi.",
+        "Eh, qizaloq, bilmaysan-da, o'qishning foydasi ko'p!"
+      ],
+      "togri_javob": "Sidiqjon borishni ham, qaytishni ham bilmay qoldi."
+    },
+    {
+      "id": 128,
+      "savol": "Alisher uyga kirishi bilan qolganlar jim bo'lishdi. Mazkur gapda nechta fe'l qatnashgan?",
+      "variantlar": [
+        "3",
+        "5",
+        "2",
+        "1"
+      ],
+      "togri_javob": "3"
+    },
+    {
+      "id": 129,
+      "savol": "Bilmagandan bilgan yaxshi, to'g'ri ishni qilgan yaxshi. Ushbu gapda nechta sifatdosh bor?",
+      "variantlar": [
+        "3",
+        "1",
+        "5",
+        "4"
+      ],
+      "togri_javob": "3"
+    },
+    {
+      "id": 130,
+      "savol": "Qaysi javobda jamlovchi son qatnashgan?",
+      "variantlar": [
+        "Ularning ikkovi bilan ham alohida-alohida gaplashib qo'yaman.",
+        "Ishchilardan ikkitasini uzoq viloyatga ish safariga jo'nating.",
+        "Shundan keyin uchtasi o'rmonda do'stona yashay boshladi.",
+        "Azim har yelkasiga to'rttadan odam sig'adigan yigit bo'libdi."
+      ],
+      "togri_javob": "Ularning ikkovi bilan ham alohida-alohida gaplashib qo'yaman."
+    },
+    {
+      "id": 131,
+      "savol": "Qaysi javobda fe'l nisbatlarining barcha turida qo'llana oladigan fe'llar qatori berilgan?",
+      "variantlar": [
+        "bo'yamoq, kiymoq, osmoq",
+        "ko'rmoq, qaytmoq, chaqirmoq",
+        "yuvmoq, quvonmoq, uxlamoq",
+        "shovullamoq, kiymoq, aytmoq"
+      ],
+      "togri_javob": "bo'yamoq, kiymoq, osmoq"
+    },
+    {
+      "id": 132,
+      "savol": "Men doim o'zimni o'zim tergayman: «Maslahatlarim yetarlicha to'g'rimikin? Do'stlarimga yetarlicha sadoqatlimanmi?» Mazkur parchada nechta ot bor?",
+      "variantlar": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "togri_javob": "2"
+    },
+    {
+      "id": 133,
+      "savol": "Qaysi javobda yasama holat ravishi qatnashgan?",
+      "variantlar": [
+        "U barcha qiyinchiliklarni mardlarcha yengib o'tdi.",
+        "U o'z xatti-harakati bilan xalqqa tanilgan.",
+        "Yig'inlar ham munosabatlarni mustahkamlaydigan vositalardan biridir.",
+        "Chol va kampir amallab uyga yetib olishibdi."
+      ],
+      "togri_javob": "U barcha qiyinchiliklarni mardlarcha yengib o'tdi."
+    },
+    {
+      "id": 134,
+      "savol": "Qaysi qatorda o'zlik va majhul nisbatdagi fe'llar juftligi berilgan?",
+      "variantlar": [
+        "tarandi-taraldi, kiyindi-kiyildi",
+        "ajraldi-ajratdi, maqtadi-maqtandi",
+        "yuvindi-yuvundi, chaqirdi-chaqirildi",
+        "eshitdi-eshitildi, tashladi-tashlandi"
+      ],
+      "togri_javob": "tarandi-taraldi, kiyindi-kiyildi"
+    },
+    {
+      "id": 135,
+      "savol": "Qaysi gapda fe'l nisbatlarining ikki turi qo'llangan?",
+      "variantlar": [
+        "Panjaralari ko'k bo'yoq bilan sirlangan yog'och karavotda uxlab yotardi.",
+        "Hovliga suvlar sepilgan, xontaxta atrofiga duxoba ko'rpachalar to'shalgan.",
+        "Bir kuni chol bechora qo'li titrab, osh suzib berilgan kosani tushirib sindiribdi.",
+        "Shamol toy ekan, kuchga boy ekan, yengil ko'charkan, ko'kka ucharkan."
+      ],
+      "togri_javob": "Panjaralari ko'k bo'yoq bilan sirlangan yog'och karavotda uxlab yotardi."
+    },
+    {
+      "id": 136,
+      "savol": "Qaysi gapda aniq va o'zlik nisbatdagi fe'l qatnashgan?",
+      "variantlar": [
+        "Qor qalin yog'ayotgani uchun atrof zo'rg'a ko'rinar edi.",
+        "Ular yashikdagi shaftolining ezilganlarini ajratib bolalarga berishdi.",
+        "Ular yana besh qadam bosishgach, o't labiga kelishdi.",
+        "Hovliga suvlar sepilgan, xontaxta atrofiga duxoba ko'rpachalar to'shalgan"
+      ],
+      "togri_javob": "Qor qalin yog'ayotgani uchun atrof zo'rg'a ko'rinar edi."
+    },
+    {
+      "id": 137,
+      "savol": "Qaysi gapda majhul nisbatdagi va birgalik nisbatidagi fe'llar qatnashgan?",
+      "variantlar": [
+        "Ozoda gilamlar to'shalgan past-baland chorpoyalarda odamlar choy ichishadi",
+        "Quyosh qorli tog' cho'qqisini qizartirdi-da, so'ndi.",
+        "Gulzor yoniga qo'yilgan kattagina so'rida miriqib dam olish mumkin.",
+        "Bolalar uni yaxshi ko'rishib, unga yordam berishibdi."
+      ],
+      "togri_javob": "Ozoda gilamlar to'shalgan past-baland chorpoyalarda odamlar choy ichishadi"
+    },
+    {
+      "id": 138,
+      "savol": "Qaysi javobda fe'l nisbatlarining ikki turi qatnashgan?",
+      "variantlar": [
+        "Mehmonlar qorovulning qistashiga qaramay ichkariga kirishmadi.",
+        "Biror mamlakatda jabr-zulm, kuchayib ketsa zulmning ildizini yo'qotish lozim",
+        "Men yashikdagi shaftolilarni o'ynab yurgan bolalarga berdim.",
+        "Hovliga suvlar sepilgan, xontaxta atrofiga duxoba ko'rpachalar to'shalgan"
+      ],
+      "togri_javob": "Mehmonlar qorovulning qistashiga qaramay ichkariga kirishmadi."
+    },
+    {
+      "id": 139,
+      "savol": "Quyida berilgan qaysi fe'llarning asosida ifodalangan o'timli-o'timsizlik ma'nosi nisbat qo'shimchasi ta'sirida o'zgargan? 1) ko'rsatmoq; 2) ajratmoq; 3) qiynalmoq; 4) o'qitmoq; 5) tomizmoq; 6) supurishmoq",
+      "variantlar": [
+        "2, 3, 5",
+        "2, 3, 4, 5",
+        "1, 4, 5, 6",
+        "1, 4, 6"
+      ],
+      "togri_javob": "2, 3, 5"
+    },
+    {
+      "id": 140,
+      "savol": "Qaysi javobda olmosh o'zi ishora qilgan so'z bilan o'zaro bir xil gap bo'lagi vazifasini bajargan?",
+      "variantlar": [
+        "Tog'am - tajribali shifokor. Ular ko'p insonlarning hayotini saqlab qolganlar.",
+        "Haqiqiy shoir o'z tuyg'ularining tarjimonidir.",
+        "Yigitcha qo'rquvdan dir-dir titrar, uning lablari pir-pir uchar edi.",
+        "Kitoblar - insoniyatning ma'naviy mulki. Ulardan hamisha foydalaning."
+      ],
+      "togri_javob": "Tog'am - tajribali shifokor. Ular ko'p insonlarning hayotini saqlab qolganlar."
+    },
+    {
+      "id": 141,
+      "savol": "Qaysi gapda belgilash olmoshi qatnashgan?",
+      "variantlar": [
+        "Agar otaxon guzardan o'tib qolsa, hamma barobar qalqib turardi",
+        "Navkarlari o'zlariga qarashli yuklarni tuya bilan olib kelishyapti",
+        "Shu tariqa hech kim adashib ketmas, ishtirokchilar o'z vaqtida chiqardi.",
+        "Millatning o'ziga xos ma'naviyatini shakllantirishda oilaning o'rni katta"
+      ],
+      "togri_javob": "Agar otaxon guzardan o'tib qolsa, hamma barobar qalqib turardi"
+    },
+    {
+      "id": 142,
+      "savol": "Qaysi javobdagi olmoshlar haqida berilgan ma'lumot to'g'ri emas?",
+      "variantlar": [
+        "So'roq olmoshlariga alla- qo'shimchasini qo'shib bo'lishsizlik olmoshi yasaladi",
+        "Ko'rsatish olmoshlariga egalik qo'shimchasi qo'shilganda tovush ortadi.",
+        "To'pdan ajratilgan yoki jamlab ko'rsatilgan olmoshlar belgilash olmoshlaridir",
+        "Uch shaxsdan biriga ishora qiluvchi olmoshlar kishilik olmoshlari"
+      ],
+      "togri_javob": "So'roq olmoshlariga alla- qo'shimchasini qo'shib bo'lishsizlik olmoshi yasaladi"
+    },
+    {
+      "id": 143,
+      "savol": "Qaysi javobda o'zaro bir xil turkumga oid so'zlar bilan ifodalangan uyushiq ravish holi qatnashgan?",
+      "variantlar": [
+        "Qush goh ko'tarilib, goh pastlab bir joyda uchib turdi.",
+        "Osmonda, daraxtlarda, tomlarda, bo'g'otlarda chumchuqlar chirqillashadi.",
+        "Podsho goh kulib, goh jiddiy, goh o'y bilan quloq soldi.",
+        "U hayajon bilan, tez-tez, bo'g'ilib so'zlar edi."
+      ],
+      "togri_javob": "Qush goh ko'tarilib, goh pastlab bir joyda uchib turdi."
+    },
+    {
+      "id": 144,
+      "savol": "Qaysi javobda o'zi ishora qilgan so'z bilan o'zaro bir xil gap bo'lagi vazifasini bajargan olmosh qatnashgan?",
+      "variantlar": [
+        "Do'stimdan juda minnatdorman: undan irodali bo'lishni o'rgandim.",
+        "Vatan sajdagoh kabi muqaddas sanaladi. Uni hamisha asrab-avaylaymiz.",
+        "Kitoblar - insoniyatning ma'naviy mulki. Ulardan hamisha foydalanish mumkin.",
+        "Yigitning lablari pir-pir uchar edi, u qo'rquvdan atrofga alanglar edi."
+      ],
+      "togri_javob": "Do'stimdan juda minnatdorman: undan irodali bo'lishni o'rgandim."
+    },
+    {
+      "id": 145,
+      "savol": "Shu sevinch ikkovlariga ham kuch-g'ayrat, ham dadillik baxsh etardi. Mazkur gapda qatnashgan mavhum otlar haqidagi qaysi ma'lumot to'g'ri emas?",
+      "variantlar": [
+        "Gapdagi barcha mavhum otlar hokim qismga bitishuv usulida birikkan.",
+        "Gapdagi mavhum otlar otlarning tuzilishiga ko'ra ikki turiga oiddir.",
+        "Gapdagi mavhum otlar ikki xil gap bo'lagi vazifasida kelgan.",
+        "Gapdagi yasama mavhum otlar har xil turkumga oid so'zdan yasalgan."
+      ],
+      "togri_javob": "Gapdagi barcha mavhum otlar hokim qismga bitishuv usulida birikkan."
+    },
+    {
+      "id": 146,
+      "savol": "Biroz yurishgandan so'ng mulozimlar shoirning qabristonga yaqinlashganda otdan tushishi sababini so'rabdilar. Ushbu gapda qatnashgan fe'llar haqidagi to'g'ri ma'lumotni aniqlang.",
+      "variantlar": [
+        "Gapda fe'l nisbatlarining ikki turi qatnashgan.",
+        "Gapdagi barcha fe'llar o'timsiz fe'llar sanaladi.",
+        "Gapdagi barcha fe'llar tub fe'llar sanaladi.",
+        "Gapda fe'l vazifa shakllarining ikki turi qatnashgan."
+      ],
+      "togri_javob": "Gapda fe'l nisbatlarining ikki turi qatnashgan."
+    },
+    {
+      "id": 147,
+      "savol": "Nafis chayqaladi bir tup na'matak, Yuksakda shamolning belanchagida, Quyoshga ko'tarib bir savat oq gul, Viqor-la o'shshaygan qoya labida. Ushbu she'riy parchada qatnashgan fe'llar haqidagi to'g'ri ma'lumotni aniqlang.",
+      "variantlar": [
+        "Ushbu gapda fe'l nisbatlarining ikki turi qatnashgan.",
+        "Ushbu gapda fe'l vazifa shakllarining to'rt turi qatnashgan.",
+        "Ushbu gapda barcha fe'llar o'timsiz fe'llar sanaladi.",
+        "Ushbu gapdagi barcha fe'llar sodda yasama fe'llar sanaladi."
+      ],
+      "togri_javob": "Ushbu gapda fe'l nisbatlarining ikki turi qatnashgan."
+    },
+    {
+      "id": 148,
+      "savol": "U giloslar ostiga qo'yilgan panjaralari ko'k bo'yoq bilan sirlangan katta yog'och karavotda yonboshlab o'tirar edi. Ushbu gapda qatnashgan fe'llarga oid to'g'ri ma'lumotni aniqlang.",
+      "variantlar": [
+        "Ushbu gapda fe'l nisbatlarining ikki turi qatnashgan.",
+        "Ushbu gapda o'timli va o'timsiz fe'llar qatnashgan.",
+        "Ushbu gapda fe'l vazifa shakllarining faqat bir turi qatnashgan.",
+        "Ushbu gapdagi barcha fe'llar sodda yasama fe'llar sanaladi."
+      ],
+      "togri_javob": "Ushbu gapda fe'l nisbatlarining ikki turi qatnashgan."
+    },
+    {
+      "id": 149,
+      "savol": "Haqiqat tikanli gulga o'xshaydi, shuning uchun ham u hidlashni bilmaganlarning burniga sanchiladi. Ushbu gapda qatnashgan fe'llarga oid to'g'ri ma'lumotni aniqlang.",
+      "variantlar": [
+        "Ushbu gapda fe'l nisbatlarining ikki turi qatnashgan.",
+        "Ushbu gapdagi barcha fe'llar o'timsiz fe'llar sanaladi.",
+        "Ushbu gapdagi barcha fe'llar sodda tub fe'llar sanaladi.",
+        "Ushbu gapda fe'l vazifa shakllarining ikki turigagina oid fe'llar qatnashgan."
+      ],
+      "togri_javob": "Ushbu gapda fe'l nisbatlarining ikki turi qatnashgan."
+    },
+    {
+      "id": 150,
+      "savol": "Haqiqat tikanli gulga o'xshaydi, shuning uchun ham u hidlashni bilmaganlarning burniga sanchiladi. Ushbu gapda qatnashgan fe'llarga oid qaysi ma'lumot to'g'ri emas?",
+      "variantlar": [
+        "Ushbu gapdagi fe'llar tobe bog'lanishlarda faqat hokim qism vazifasini bajargan.",
+        "Ushbu gapdagi tobe bog'lanishda fe'lning fe'lga bog'lanishi kuzatiladi.",
+        "Ushbu gapda o'timli va o'timsiz fe'llar qatnashgan.",
+        "Ushbu gapda fe'lning otga bog'lanishi kuzatiladi."
+      ],
+      "togri_javob": "Ushbu gapdagi fe'llar tobe bog'lanishlarda faqat hokim qism vazifasini bajargan."
+    },
+    {
+      "id": 151,
+      "savol": "Hayot go'zal, hayot maroqli, Shuning uchun erka ko'ngil shod. Ushbu she'riy parchada nechta sifat bor?",
+      "variantlar": [
+        "4",
+        "1",
+        "3",
+        "2"
+      ],
+      "togri_javob": "4"
+    },
+    {
+      "id": 152,
+      "savol": "Hayot go'zal, hayot maroqli, Shuning uchun erka ko'ngil shod. Ushbu she'riy parchada qatnashgan sifatlar haqidagi qaysi fikr to'g'ri?",
+      "variantlar": [
+        "Tub va yasama asliy sifatlar ishtirok etgan.",
+        "Tub sifatlar tobe bog'lanishlarda faqat hokim qism vazifasida qo'llangan.",
+        "Asliy va nisbiy yasama sifatlar ishtirok etgan.",
+        "Ikkinchi darajali bo'lak vazifasida qo'llangan nisbiy sifat ishtirok etgan."
+      ],
+      "togri_javob": "Tub va yasama asliy sifatlar ishtirok etgan."
+    },
+    {
+      "id": 153,
+      "savol": "Hayot go'zal, hayot maroqli, Shuning uchun erka ko'ngil shod. Ushbu she'riy parchada nechta ot qatshashgan?",
+      "variantlar": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "togri_javob": "3"
+    },
+    {
+      "id": 154,
+      "savol": "Qaysi gapda ko'makchi fe'lli so'z qo'shilmasi qatnashgan?",
+      "variantlar": [
+        "O'yin-kulgi, askiya yarim kechagacha cho'zilib ketdi.",
+        "So'zga chiqqan Sodiqjon domla shogirdi haqida faxrlanib gapirardilar.",
+        "El suygan xonanda o'zgacha qiyofada televideniyeda chiqar edi.",
+        "Uyiga javob beraylik, o'n besh-yigirma kunga borib kelsin."
+      ],
+      "togri_javob": "O'yin-kulgi, askiya yarim kechagacha cho'zilib ketdi."
+    },
+    {
+      "id": 155,
+      "savol": "Qaysi gapda 2 o'rinda buyruq-istak maylidagi o'timsiz fe'l qatnashgan?",
+      "variantlar": [
+        "«O'rningdan tura qol, do'stim, tashqariga chiqaylik», - dedi u.",
+        "Yomg'ir tezroq tinsa edi, qishloqqa qiynalmay yetib olardik.",
+        "Akangni chaqir, bugungi ishi uchun javob bersin.",
+        "«Qani, qo'lni bering, bir tabriklab qo'yay», - dedi zavqi oshib."
+      ],
+      "togri_javob": "«O'rningdan tura qol, do'stim, tashqariga chiqaylik», - dedi u."
+    },
+    {
+      "id": 156,
+      "savol": "Hosildan bo'shagan kuzgi dalalarda ishlash maroqli. Ushbu gapdagi yasama so'zlar haqida berilgan qaysi ma'lumot to'g'ri emas?",
+      "variantlar": [
+        "Yasama fe'l faqat bir o'rinda qatnashgan.",
+        "Yasama sifat 2 o'rinda qatnashgan.",
+        "Sifat yasovchi qo'shimchalarning otlarga qo'shilishi kuzatiladi.",
+        "Fe'l yasovchi qo'shimchaning otga qo'shilishi kuzatiladi."
+      ],
+      "togri_javob": "Yasama fe'l faqat bir o'rinda qatnashgan."
+    },
+    {
+      "id": 157,
+      "savol": "«Institutni bitirgan yilim meni aspiranturaga qabul qilishdi va men yana shaharda qoldim», - deb so'zini davom ettirdi u biroz o'ylangandan so'ng. Ushbu gapda qatnashgan fe'llar haqidagi qaysi fikr to'g'ri emas?",
+      "variantlar": [
+        "Sof fe'llarning faqat 2 tasi xabar maylidagi fe'l sanaladi.",
+        "Gapdagi sifatdoshlar 2 xil nisbatda.",
+        "O'timli fe'llarning 1 tasi birgalik nisbatida.",
+        "1 o'rinda orttirma nisbatdagi sof fe'l qatnashgan."
+      ],
+      "togri_javob": "Sof fe'llarning faqat 2 tasi xabar maylidagi fe'l sanaladi."
+    },
+    {
+      "id": 158,
+      "savol": "Sovuqqon odamlardan qo'rq: ular o'ldirmaydilar va xiyonat qilmaydilar, ammo ularning indamay qilgan razilliklari tufayli, afsuski, yer yuzida haligacha sotqinlik va qotillik yashamoqda. Ushbu gapda nechta olmosh bor?",
+      "variantlar": [
+        "2",
+        "3",
+        "5",
+        "1"
+      ],
+      "togri_javob": "2"
+    },
+    {
+      "id": 159,
+      "savol": "Qaysi qatordagi gapda yasama ravish berilgan?",
+      "variantlar": [
+        "Choyni naridan-beri ichib, oshxonaga yugurdim.",
+        "Qabristondan ancha uzoqlashgandan keyin yana otlariga minib yo'rtib ketishdi.",
+        "Yig'ilishga faollardan vakillar kirib kelishdi.",
+        "Bayramga taraddud hozirdanoq qizib ketdi."
+      ],
+      "togri_javob": "Choyni naridan-beri ichib, oshxonaga yugurdim."
+    },
+    {
+      "id": 160,
+      "savol": "Qaysi gapda to'pdan ajratilgan shaxsni ifodalagan olmosh qo'llangan?",
+      "variantlar": [
+        "Vatan har bir inson uchun aziz va muqaddasdir.",
+        "Rostini aytsam, o'zim ham unchalik yomon bola emasman.",
+        "Kim ko'p o'qisa, u ko'p biladi.",
+        "Men kelajagi buyuk Vatanning farzandiman."
+      ],
+      "togri_javob": "Vatan har bir inson uchun aziz va muqaddasdir."
+    },
+    {
+      "id": 161,
+      "savol": "Qaysi qatorda aqliy faoliyat fe'llari keltirilgan?",
+      "variantlar": [
+        "ijod qilmoq, tushunmoq, o'ylamoq",
+        "fikrlamoq, sevinib ketmoq, chaqirmoq",
+        "fahmlamoq, pichirlamoq, ma'qullamoq",
+        "imzolamoq, susaymoq, sergaklanmoq"
+      ],
+      "togri_javob": "ijod qilmoq, tushunmoq, o'ylamoq"
+    },
+    {
+      "id": 162,
+      "savol": "Ko'makchi fe'lni qabul qiluvchi ravishdosh shakli…",
+      "variantlar": [
+        "yetakchi fe'l sanaladi",
+        "ko'makchi fe'lli so'z qo'shilmasi sanaladi",
+        "qo'shma fe'l hosil qiluvchi yetakchi fe'l sanaladi",
+        "qo'shma fe'l sanaladi"
+      ],
+      "togri_javob": "yetakchi fe'l sanaladi"
+    },
+    {
+      "id": 163,
+      "savol": "Men vazifani bajaray. U hovlisini ancha kengaytirdi. Ushbu gapdagi fe'llar tarkibida kelgan -ay qo'shimchasi qaysi javobda to'g'ri izohlangan?",
+      "variantlar": [
+        "1-gapda buyruq-istak mayli, 2-gapda fe'l yasovchi qo'shimcha",
+        "1-gapda fe'l yasovchi, 2-gapda buyruq-istak mayli qo'shimchasi",
+        "har ikkala gapda buyruq-istak mayli qo'shimchasi",
+        "1-gapda ravishdosh shakli, 2-gapda fe'l yasovchi qo'shimcha"
+      ],
+      "togri_javob": "1-gapda buyruq-istak mayli, 2-gapda fe'l yasovchi qo'shimcha"
+    },
+    {
+      "id": 164,
+      "savol": "Bu gapni eshitib, Bahromning ko'zi charaqlab ketdi. Ushbu gapdagi fe'llar qaysi javobda to'g'ri izohlangan?",
+      "variantlar": [
+        "2 ta ravishdosh shaklidagi mustaqil fe'l, 1 ta ko'makchi fe'l",
+        "3 ta ravishdosh shaklidagi mustaqil fe'l, 1 ta ko'makchi fe'l",
+        "3 ta ravishdosh shaklidagi mustaqil fe'l, 1 ta qo'shma fe'l",
+        "2 ta ravishdosh shaklidagi mustaqil fe'l, 1 ta qo'shma fe'l"
+      ],
+      "togri_javob": "2 ta ravishdosh shaklidagi mustaqil fe'l, 1 ta ko'makchi fe'l"
+    },
+    {
+      "id": 165,
+      "savol": "Fe'llarning vazifa shakli qo'shimchalari fe'lning qaysi lug'aviy shaklini hosil qilganda, bir unli tovush boshqasiga almashishi mumkin?",
+      "variantlar": [
+        "harakat nomi",
+        "ravishdosh",
+        "sifatdosh",
+        "ravishdosh va sifatdosh"
+      ],
+      "togri_javob": "harakat nomi"
+    },
+    {
+      "id": 166,
+      "savol": "1. Gul ochildi. 2. Yig'ilish ochildi. Ushbu gaplardagi fe'lning nisbatini aniqlang.",
+      "variantlar": [
+        "1-gapda o'zlik nisbat, 2-gapda majhul nisbat",
+        "1-gapda majhul nisbat, 2-gapda o'zlik nisbat",
+        "har ikkala gapda majhul nisbat",
+        "1-gapda aniq nisbat, 2-gapda majhul nisbat"
+      ],
+      "togri_javob": "1-gapda o'zlik nisbat, 2-gapda majhul nisbat"
+    },
+    {
+      "id": 167,
+      "savol": "Yetakchi fe'l tarkibida ham, ko'makchi fe'l tarkibida ham kelishi mumkin bo'lgan qo'shimchalarni toping.",
+      "variantlar": [
+        "-il, -ma, -ish",
+        "-gan, -ma, -in",
+        "-di, -dir, -sh",
+        "-man, -(i)m, -ma"
+      ],
+      "togri_javob": "-il, -ma, -ish"
+    },
+    {
+      "id": 168,
+      "savol": "Ikkita mustaqil fe'l asosining birikishidan hosil bo'lgan so'zlarni aniqlang.",
+      "variantlar": [
+        "chaqirib kelmoq, qaytarib olmoq",
+        "aytib yubormoq, kulib qo'ymoq",
+        "tuzatib qo'ymoq, ko'rib qolmoq",
+        "kelishib olmoq, oqib kelmoq"
+      ],
+      "togri_javob": "chaqirib kelmoq, qaytarib olmoq"
+    },
+    {
+      "id": 169,
+      "savol": "Fe'lning zamon, shaxs-son qo'shimchalarisiz qismi fe'lning qaysi munosabat shaklini ifodalashga xizmat qiladi?",
+      "variantlar": [
+        "buyruq-istak mayli II shaxs",
+        "shart mayli",
+        "xabar mayli III shaxs",
+        "maqsad mayli"
+      ],
+      "togri_javob": "buyruq-istak mayli II shaxs"
+    },
+    {
+      "id": 170,
+      "savol": "Yo'q demang, aka. Biz ham tushunadigan odammiz. Xafa qilmaymiz, – Alimardonning o'ylanib turganini o'zicha tushundi. Ushbu gapda ostiga chizilgan birlikning shaxs-soni haqidagi ifodalangan to'g'ri hukmni aniqlang?",
+      "variantlar": [
+        "I shaxs ko'plik shakli I shaxs birlik ma'nosida",
+        "I shaxs ko'plik shakli II shaxs birlik ma'nosida",
+        "I shaxs ko'plik shakli III shaxs birlik ma'nosida",
+        "I shaxs ko'plik shakli II shaxs ko'plik ma'nosida"
+      ],
+      "togri_javob": "I shaxs ko'plik shakli I shaxs birlik ma'nosida"
+    },
+    {
+      "id": 171,
+      "savol": "Qaysi qatorda fe'llar ma'noviy guruhlariga ko'ra to'g'ri izohlangan?",
+      "variantlar": [
+        "gapirmoq – nutqiy faoliyat fe'li; ijod qilmoq – aqliy faoliyat fe'li",
+        "gapirmoq – jismoniy faoliyat fe'li; ijod qilmoq – aqliy faoliyat fe'li",
+        "ekmoq – holat fe'li; muzlamoq – holat fe'li",
+        "muzlamoq – jismoniy faoliyat fe'llari; ijod qilmoq – nutqiy faoliyat fe'li"
+      ],
+      "togri_javob": "gapirmoq – nutqiy faoliyat fe'li; ijod qilmoq – aqliy faoliyat fe'li"
+    },
+    {
+      "id": 172,
+      "savol": "Fe'l asosiga zamon va shaxs-son qo'shimchalarini qo'shish bilan shakllanadigan maylni belgilang.",
+      "variantlar": [
+        "buyruq-istak mayli",
+        "Shart mayli",
+        "xabar mayli",
+        "maqsad mayli"
+      ],
+      "togri_javob": "buyruq-istak mayli"
+    },
+    {
+      "id": 173,
+      "savol": "Quyidagi qaysi qo'shimchalar ishla fe'liga qo'shilib uni o'timli fe'lga aylantiradi? 1) -t; 2) -tir; 3) -dir; 4) -giz; 5) -sh",
+      "variantlar": [
+        "1",
+        "2, 3, 4",
+        "1, 2, 3, 4, 5",
+        "2, 4"
+      ],
+      "togri_javob": "1"
+    },
+    {
+      "id": 174,
+      "savol": "Qaysi qatordagi fe'llar tarkibida munosabat shakllar qo'llangan?",
+      "variantlar": [
+        "o'ylandim, ketguncha, kiribsan",
+        "ko'paydi, kelayotgan, kiyinmoq",
+        "ko'rding, chiqsin, qichqirmoqda",
+        "aytgani, kuylashadi, qarasa"
+      ],
+      "togri_javob": "o'ylandim, ketguncha, kiribsan"
+    },
+    {
+      "id": 175,
+      "savol": "Qaysi ko'makchi fe'l harakatni bajarishga imkoniyat mavjudligi ma'nosini ifodalaydi?",
+      "variantlar": [
+        "olmoq",
+        "yotmoq",
+        "yurmoq",
+        "Boshlamoq"
+      ],
+      "togri_javob": "olmoq"
+    },
+    {
+      "id": 176,
+      "savol": "Fe'lning qaysi vazifa shakli zamon, bo'lishli-bo'lishsizlik, nisbat ma'nolarini ifodalaydi?",
+      "variantlar": [
+        "sifatdosh",
+        "harakat nomi",
+        "sifatdosh va ravishdosh",
+        "ravishdosh"
+      ],
+      "togri_javob": "sifatdosh"
+    },
+    {
+      "id": 177,
+      "savol": "Morfologiyada so'zning qaysi ma'nosi o'rganiladi?",
+      "variantlar": [
+        "grammatik ma'nosi",
+        "atash ma'nosi",
+        "leksik ma'nosi",
+        "ko'chma ma'nosi"
+      ],
+      "togri_javob": "grammatik ma'nosi"
+    },
+    {
+      "id": 178,
+      "savol": "Har ikkala qismi o'zining lug'aviy ma'nosini saqlagan fe'llarning o'zaro birikuvidan qanday birliklar hosil bo'ladi?",
+      "variantlar": [
+        "qo'shma fe'l",
+        "ko'makchi fe'lli so'z shakli",
+        "qo'shma fe'l, ko'makchi fe'lli so'z shakli",
+        "gap"
+      ],
+      "togri_javob": "qo'shma fe'l"
+    },
+    {
+      "id": 179,
+      "savol": "Qanday fe'llar qo'shilib yoziladi?",
+      "variantlar": [
+        "fe'l qo'shib yozilmaydi",
+        "qo'shma fe'llar",
+        "juft fe'llar",
+        "harakat tarzi fe'llari"
+      ],
+      "togri_javob": "fe'l qo'shib yozilmaydi"
+    },
+    {
+      "id": 180,
+      "savol": "Balki, sizda ham shunday hollar bo'lgandir: tun yarmidan og'ganda birdan uyg'onib ketasiz. Ushbu gapdagi mustaqil so'z turkumlariga mansub bo'lmagan birliklarning turkumini aniqlang. 1) ko'makchi; 2) bog'lovchi; 3) yuklama; 4) undov so'z; 5) taqlid so'z; 6) modal so'z.",
+      "variantlar": [
+        "2, 3, 5",
+        "1, 3, 4",
+        "3, 6",
+        "2, 6"
+      ],
+      "togri_javob": "3, 6"
+    },
+    {
+      "id": 181,
+      "savol": "Quyida berilganlardan qaysilari modal so'z hisoblanadi? 1) xullas; 2) faqat; 3) darhaqiqat; 4) xayriyat; 5) chunki; 6) biroq.",
+      "variantlar": [
+        "2, 3, 6",
+        "3, 4, 5, 6",
+        "1, 3, 4",
+        "1, 2, 4, 5"
+      ],
+      "togri_javob": "1, 3, 4"
+    },
+    {
+      "id": 182,
+      "savol": "Quyida berilganlardan qaysilari vazifadosh modal so'z bo'la oladi? 1) shubhasiz; 2) koshki; 3) aftidan; 4) chamasi; 5) shekilli; 6) ehtimol; 7) xullas.",
+      "variantlar": [
+        "1, 2, 3, 4",
+        "1, 3, 4, 6",
+        "4, 5, 6, 7",
+        "2, 3, 5, 7"
+      ],
+      "togri_javob": "1, 3, 4, 6"
+    },
+    {
+      "id": 183,
+      "savol": "Berilganlardan qaysilari sof ko'makchi hisoblanadi? 1) singari; 2) bilan; 3) ammo; 4) uzra; 5) keyin; 6) xayriyat; 7) qadar.",
+      "variantlar": [
+        "1, 3, 6, 7",
+        "2, 4, 5, 6",
+        "1, 2, 4, 7",
+        "2, 3, 5, 7"
+      ],
+      "togri_javob": "1, 2, 4, 7"
+    },
+    {
+      "id": 184,
+      "savol": "Berilgan so'zlardan jo'nalish kelishigi shaklidagi ismlarga qo'shilib kela oladigan vazifadosh ko'makchilarni aniqlang. 1) ko'ra; 2) buyon; 3) tomon; 4) qaramay; 5) boshlab; 6) ko'rib; 7) qadar.",
+      "variantlar": [
+        "2, 4, 6, 7",
+        "2, 3, 5, 6",
+        "1, 4, 5, 7",
+        "1, 3, 4"
+      ],
+      "togri_javob": "1, 3, 4"
+    },
+    {
+      "id": 185,
+      "savol": "Qaysi gap tarkibida qaratqich kelishigi shaklidagi ismga qo'shilib kelgan ko'makchi qatnashgan?",
+      "variantlar": [
+        "Yomonlarning qoshida yalinish mardning ishi emas.",
+        "Dard ila g'amdan qiz bechoraning rangi somon yanglig' sarg'aygan edi.",
+        "Kozimbek mashinani yo'lga chiqarib, qishloq tomon yurdi.",
+        "To'g'ri so'z o'zining egasini najot sari yetaklaydi."
+      ],
+      "togri_javob": "Yomonlarning qoshida yalinish mardning ishi emas."
+    },
+    {
+      "id": 186,
+      "savol": "Tarkibida sof ko'makchi qatnashgan gapni aniqlang.",
+      "variantlar": [
+        "Qorong'ilik quyuqlasha borar, ko'kdagi yulduzlar ham yorqinroq chaqnar edi.",
+        "Bitmas-tuganmas bilim tagida mashaqqatli mehnat yotadi.",
+        "Kozimbek mashinani yo'lga chiqarib, qishloq tomon yurdi.",
+        "Har bir ona singari Halima opa ham o'z jigarining baxtli bo'lishini istardi."
+      ],
+      "togri_javob": "Har bir ona singari Halima opa ham o'z jigarining baxtli bo'lishini istardi."
+    },
+    {
+      "id": 187,
+      "savol": "Qaysi gap tarkibida qaratqich kelishigi shaklidagi so'zga qo'shilib kelgan ko'makchi qatnashgan?",
+      "variantlar": [
+        "Dard ila g'amdan qiz bechoraning rangi somon yanglig' sarg'aygan edi.",
+        "Kozimbek mashinani yo'lga chiqarib, qishloq tomon yurdi.",
+        "Ertalabki choy ustida biroz hangomalashgach, hammamiz yo'lga otlandik.",
+        "Axir baliq ham suvga intiladi, ko'kat yorug'lik sari bo'y cho'zadi."
+      ],
+      "togri_javob": "Ertalabki choy ustida biroz hangomalashgach, hammamiz yo'lga otlandik."
+    },
+    {
+      "id": 188,
+      "savol": "Tarkibida sof ko'makchi qatnashgan gapni aniqlang.",
+      "variantlar": [
+        "O'rtancha botir voqeani aytib, nishona uchun tasmani o'rtaga tashladi.",
+        "Qish o'tib, yana Samarqand tomon yo'limiz tushdi.",
+        "«Yomonlar qoshida yalinish yaxshilar ishi emas», - dedi shunda otam.",
+        "Ertalabki choydan keyin biroz hangomalashgach, hammamiz yo'lga otlandik."
+      ],
+      "togri_javob": "O'rtancha botir voqeani aytib, nishona uchun tasmani o'rtaga tashladi."
+    },
+    {
+      "id": 189,
+      "savol": "Tarkibida sof ko'makchi qatnashgan gapni aniqlang.",
+      "variantlar": [
+        "Hasharchilar tushlikdan keyin yana dalaga qarab yo'l oldilar.",
+        "Majlis boshlanishidan avval ma'ruzasini yana bir bor diqqat qaratib o'qidi.",
+        "Ustoz bir necha soniyalik sukutdan so'ng do'sti tomon yuzlanib gap boshladi.",
+        "Axir baliq ham suvga intiladi, ko'kat yorug'lik sari bo'y cho'zadi."
+      ],
+      "togri_javob": "Axir baliq ham suvga intiladi, ko'kat yorug'lik sari bo'y cho'zadi."
+    },
+    {
+      "id": 190,
+      "savol": "Bilimdonlikning sir-u asrori g'ayrat hamda matonat bilan o'qish va o'rganishdadir. Ushbu gapdagi yordamchi so'zlar haqidagi qaysi ma'lumot to'g'ri?",
+      "variantlar": [
+        "Gapda ko'makchi va bog'lovchilar ishtirok etgan.",
+        "Gapda 2 ta ko'makchi ishtirok etgan.",
+        "Gapda faqat bog'lovchilar ishtirok etgan.",
+        "Gapda faqat ko'makchilar ishtirok etgan."
+      ],
+      "togri_javob": "Gapda ko'makchi va bog'lovchilar ishtirok etgan."
+    },
+    {
+      "id": 191,
+      "savol": "Qaysi gapda vazifadosh biriktiruv bog'lovchisi ishtirok etgan?",
+      "variantlar": [
+        "To'satdan eshik taraqlab ochildi-yu, ostonada Ertoyev paydo bo'ldi.",
+        "Uning so'zlari jonli chiqdi-yu, ko'plab savollarga javob berolmadi.",
+        "Oyim gapiryaptilar-u, mening ko'zlarim Kimsan akamda.",
+        "Eh do'stim, umrlar o'tar-u, kitoblar yashar."
+      ],
+      "togri_javob": "To'satdan eshik taraqlab ochildi-yu, ostonada Ertoyev paydo bo'ldi."
+    },
+    {
+      "id": 192,
+      "savol": "Qaysi javobda ayiruv bog'lovchisi qo'shma gap tarkibidagi sodda gaplarni bog'lashga xizmat qilmagan?",
+      "variantlar": [
+        "Yozardo'zi to'ning to'zibmi qoldi, Yoki so'kildimi suvsar telpaging?",
+        "Dasturxon ustida dam o'zbek kuylari yangraydi, dam hind qo'shiqlari ijro etiladi.",
+        "Ba'zan qurbaqalarning qurullashi quloqqa chalinardi, ba'zan itning akillashi eshitilardi.",
+        "Nuri goh sevinib, goh ma'yus holda o'ylar girdobiga botardi."
+      ],
+      "togri_javob": "Nuri goh sevinib, goh ma'yus holda o'ylar girdobiga botardi."
+    },
+    {
+      "id": 193,
+      "savol": "Buyruq-xitob undovi qatnashgan gapni aniqlang.",
+      "variantlar": [
+        "Oh, qanday go'zal bu olam!",
+        "Iya, sen mehmonga kelasan-u, ovoragarchiligi bormi?",
+        "Ey Luqmoni Hakim, sening dong'ing tutdi olamni.",
+        "Voy, sen hali yalpiz nimaligini bilmaysanmi?"
+      ],
+      "togri_javob": "Ey Luqmoni Hakim, sening dong'ing tutdi olamni."
+    },
+    {
+      "id": 194,
+      "savol": "Qaysi javobdagi gapda aniqlovchi vazifasida kelgan tovushga taqlidni bildirgan so'z qo'llangan?",
+      "variantlar": [
+        "Namoz g'azabi oshib, dag'-dag' qaltiray boshladi.",
+        "Yetti qaroqchi yulduzi tik kelganda g'o'ng'ir-g'o'ng'ir ovozdan uyg'onib ketdim.",
+        "Kimdir ertalabdan darvozani taq-taq urardi.",
+        "Shoikrom onasining barmoqlari tars-tars yorilib ketganini endi payqadi."
+      ],
+      "togri_javob": "Yetti qaroqchi yulduzi tik kelganda g'o'ng'ir-g'o'ng'ir ovozdan uyg'onib ketdim."
+    },
+    {
+      "id": 195,
+      "savol": "Qaysi gapda holatga taqlidni bildirgan so'z qatnashgan?",
+      "variantlar": [
+        "Jimirlab oqayotgan suvga tikilib xayollarga berildi.",
+        "Allakim ship-ship qadam bosib, ayvon labiga kelayotgandek bo'lardi.",
+        "Olisda yilt-yilt nur sochayotgan chiroqlar tunga o'zgacha shukuh berardi.",
+        "Tongda ari gulga so'zlar g'uv-g'uv-g'uv, Guljonim, asaling ber, sog'indim-ku!"
+      ],
+      "togri_javob": "Olisda yilt-yilt nur sochayotgan chiroqlar tunga o'zgacha shukuh berardi."
+    },
+    {
+      "id": 196,
+      "savol": "Qaysi gapda quvonch ma'nosini bildirgan modal so'z ishtirok etgan?",
+      "variantlar": [
+        "Xayriyat, odamlarimizga insof va diyonat qaytib kelmoqda.",
+        "Xullas, biz ulug' ajdodlarning davomchilarimiz.",
+        "Ehitimol, ertaga o'ziga isitib berish uchun shunday deyayotgandir.",
+        "Haqiqatan ham, ko'rshapalaklar qushlar bilan hayvonlar o'rtasidagi jonivorlardir."
+      ],
+      "togri_javob": "Xayriyat, odamlarimizga insof va diyonat qaytib kelmoqda."
+    },
+    {
+      "id": 197,
+      "savol": "Qaysi gapda achinish mazmunini bildirgan modal so'z ishtirok etgan?",
+      "variantlar": [
+        "Ularga qarshi kurashish hammamizning burchimizdir, albatta.",
+        "Afsuski, besh qo'l barobar emas.",
+        "Masalan, o'zbeklar va qozoqlar tarjimonsiz ham bir-birlarini tushuna oladi.",
+        "Balki, ustoz Oybekdek to'lib, yozajaksan yangi bir doston."
+      ],
+      "togri_javob": "Afsuski, besh qo'l barobar emas."
+    },
+    {
+      "id": 198,
+      "savol": "Qaysi gapda yordamchi so'zlarning har bir turkumiga oid birliklar ishtirok etgan?",
+      "variantlar": [
+        "Ey farzand, aqlli, farosatli va ilm-hunarli kishilar bilan do'st bo'l.",
+        "E'tibor berganmisiz yoki yo'qmi, bilmadim-ku, sizning sadoqatda tengsiz do'stiningiz bor.",
+        "Ma'naviyat ham insonga ona suti, ota namunasi va ajdodlar o'giti bilan singadi.",
+        "Kun botgan, biroq hali atrof yorug' edi-da!"
+      ],
+      "togri_javob": "Ma'naviyat ham insonga ona suti, ota namunasi va ajdodlar o'giti bilan singadi."
+    },
+    {
+      "id": 199,
+      "savol": "Qaysi gapda yordamchi so'zlarning har bir turkumiga oid birlik ishtirok etgan?",
+      "variantlar": [
+        "Buyuk bobomiz faqat turkiy emas, forsiy, arabiy, xitoy, mo'g'ul va boshqa tillardan mahorat bilan foydalangan.",
+        "Axir, men uning chinakam sehrli qalpoq ekanligini sinab ko'rishim kerak edi-da ...",
+        "Bir kuni tongda to'satdan bahor jarchilari, ya'ni qaldirg'ochlar ham paydo bo'lishibdi.",
+        "Ba'zan o'zing bilan ovora bo'lib, kunning qanday o'tganini ham bilmay qolasan."
+      ],
+      "togri_javob": "Buyuk bobomiz faqat turkiy emas, forsiy, arabiy, xitoy, mo'g'ul va boshqa tillardan mahorat bilan foydalangan."
+    },
+    {
+      "id": 200,
+      "savol": "Qaysi javobda faqat vazifadosh ko'makchilar berilgan?",
+      "variantlar": [
+        "sababli, sari, bo'ylab, qarab, uchun",
+        "to'g'risida, qarshi, qadar, kabi, ost",
+        "ko'ra, deb, avval, boshqa, ilgari",
+        "keyin, sayin, boshida, maqsadida, uzra"
+      ],
+      "togri_javob": "ko'ra, deb, avval, boshqa, ilgari"
+    },
+    {
+      "id": 201,
+      "savol": "Qaysi javobda sof zidlov bog'lovchisi ishtirok etgan?",
+      "variantlar": [
+        "Biz o'sha o'yinlarda faqat jismonan emas, balki ma'naviy jihatdan ham chiniqar ekanmiz.",
+        "Yosh Farhodning fikri quyosh kabi yorug', lekin ko'ngildagi ravshanlik undan ham ortiq.",
+        "Nega endi natijalarga baho berishadi-yu, sababini tekshirib ko'rishmaydi?",
+        "Bir kuni kechasi bir hiyla o'ylab chiqdim-da, erta turgach eski maktab sari jo'nadim."
+      ],
+      "togri_javob": "Yosh Farhodning fikri quyosh kabi yorug', lekin ko'ngildagi ravshanlik undan ham ortiq."
+    },
+    {
+      "id": 202,
+      "savol": "Qaysi gapda biriktiruv bog'lovchisi qatnashgan?",
+      "variantlar": [
+        "Cho'lquvarlarni na issiq, na suvsizlik yenga oladi.",
+        "Shundan so'ng ishlarim yurishib ketdi ham yerim yonimga qoldi.",
+        "Qish kirib keldi-yu, kunlar sovimadi.",
+        "Shuni bilginki, haromning kasri yo farzandga, yo davlatga urar."
+      ],
+      "togri_javob": "Shundan so'ng ishlarim yurishib ketdi ham yerim yonimga qoldi."
+    },
+    {
+      "id": 203,
+      "savol": "Qaysi gapda ayiruv-chegaralov yuklamalari qatnashgan?",
+      "variantlar": [
+        "Nuqtadan bir qush uchar, go'yoki behush uchar.",
+        "Axir, bu muqaddas dargohda ko'plab buyuk kishilar ishlab ketganlar.",
+        "Uka, bu gaplar kitobdagina bor, xolos.",
+        "Bu yer mol o'tlaydigan, bolalar chillak o'ynaydigan yer-da!"
+      ],
+      "togri_javob": "Uka, bu gaplar kitobdagina bor, xolos."
+    },
+    {
+      "id": 204,
+      "savol": "Qaysi gapda mazmuniy munosabatni ro'yobga chiqarishiga ko'ra turli guruhga oid bo'lgan teng bog'lovchilar qatnashgan?",
+      "variantlar": [
+        "Daraxtni gullata bilishgina emas, balki undan mo'l va shirin hosil yetkaza bilish ham san'atdir.",
+        "Oqmoya ozg'in va chayir, oyoqlari uzundan kelgan, qarilig-u og'ir yukdan hali toliqmagan bebaho tuya edi.",
+        "Bu xabar unda hech qanday norozilik tug'dirmadi, chunki ertaroq qaytishga juda ham orzumand emas edi.",
+        "Agar havoda chang va tutun bo'lmasa edi, odam ming yil yashagan bo'lardi."
+      ],
+      "togri_javob": "Daraxtni gullata bilishgina emas, balki undan mo'l va shirin hosil yetkaza bilish ham san'atdir."
+    },
+    {
+      "id": 205,
+      "savol": "Qaysi gapda vazifadosh biriktiruv bog'lovchisi qatnashgan?",
+      "variantlar": [
+        "Nega endi natijaga baho berishadi-yu, sababini tekshirib ko'rishmaydi?",
+        "Shuncha harakat qildi-yu, biror natijaga erisha olmadi.",
+        "O'sha kuni qo'liga chelakni oldi-yu, anhor tomon yo'l soldi.",
+        "U bir narsa demoqchiday og'iz juftladi-yu, hayajonlanganidan gapirolmay qoldi."
+      ],
+      "togri_javob": "O'sha kuni qo'liga chelakni oldi-yu, anhor tomon yo'l soldi."
+    },
+    {
+      "id": 206,
+      "savol": "Qaysi javobda ko'makchi vazifasida qo'llana oladigan fe'l turkumiga mansub so'zlar keltirilgan?",
+      "variantlar": [
+        "avval, boshlab",
+        "doir, uchun",
+        "bo'ylab, qarab",
+        "o'zga, muvofiq"
+      ],
+      "togri_javob": "bo'ylab, qarab"
+    },
+    {
+      "id": 207,
+      "savol": "Qaysi javobda modal, undov va taqlid so'zlarning har biriga misol berilgan?",
+      "variantlar": [
+        "qars-qurs, kisht, dod",
+        "yilt-yilt, shekilli, albatta",
+        "dag'-dag', g'a-g'a, haqiqatan",
+        "oh, g'iyq, avvalambor"
+      ],
+      "togri_javob": "oh, g'iyq, avvalambor"
+    },
+    {
+      "id": 208,
+      "savol": "Salimjon - nihoyatda ziyrak, keng mushohadali, qiziquvchan, uquvli, bilimga chanqoq bola, shu fazilatlari bilan u maktabda ham hurmatga sazovor. Ushbu qo'shma gapdagi yordamchi so'zlar sonini aniqlang.",
+      "variantlar": [
+        "3 ta",
+        "1 ta",
+        "2 ta",
+        "4 ta"
+      ],
+      "togri_javob": "2 ta"
+    },
+    {
+      "id": 209,
+      "savol": "Qaysi javobda faqat teng bog'lovchilar berilgan?",
+      "variantlar": [
+        "bir ... bir, va, toki, ya'ni",
+        "lekin, yoki, goh...goh, hamda",
+        "chunki, ammo, hamda, na ... na",
+        "bilan, yo ... yo, na ... na, agar"
+      ],
+      "togri_javob": "lekin, yoki, goh...goh, hamda"
+    },
+    {
+      "id": 210,
+      "savol": "Yana ular futbol haqida nazariy bilimlarga ega bo'lishimizni talab qiladilar. Ushbu gapdagi ko'makchining ma'no turini aniqlang.",
+      "variantlar": [
+        "chegara ma'nosi",
+        "fikr mavzusi ma'nosi",
+        "yo'nalish ma'nosi",
+        "maqsad ma'nosi"
+      ],
+      "togri_javob": "fikr mavzusi ma'nosi"
+    },
+    {
+      "id": 211,
+      "savol": "-dek qo'shimchasi qaysi ko'makchi bilan ma'nodoshlik hosil qiladi?",
+      "variantlar": [
+        "yarasha",
+        "yanglig'",
+        "asosan",
+        "bo'ylab"
+      ],
+      "togri_javob": "yanglig'"
+    },
+    {
+      "id": 212,
+      "savol": "Ko'makchilar qaysi kelishik shakllaridagi ismlar bilan qo'llanishi mukin? 1) bosh kelishik; 2) qaratqich kelishigi; 3) jo'nalish kelishigi; 4) tushum kelishigi; 5) o'rin payt kelishigi; 6) chiqish kelishigi",
+      "variantlar": [
+        "1, 2, 3, 6",
+        "2, 3, 4, 5, 6",
+        "1, 2, 3, 4, 5, 6",
+        "3, 4, 5"
+      ],
+      "togri_javob": "1, 2, 3, 6"
+    },
+    {
+      "id": 213,
+      "savol": "Faqat vazifadosh ko'makchilar ishtirok etgan qatorni toping.",
+      "variantlar": [
+        "qarab, keyin, ust",
+        "so'ng, singari, bo'ylab",
+        "tufayli, avval, to'g'risida",
+        "tomon, haqida, ko'ra"
+      ],
+      "togri_javob": "qarab, keyin, ust"
+    },
+    {
+      "id": 214,
+      "savol": "Faqat sof ko'makchilar berilgan qatorni toping.",
+      "variantlar": [
+        "sayin, uzra, qadar",
+        "sari, yarasha, tomon",
+        "uchun, doir, so'ng",
+        "kabi, bo'ylab muvofiq"
+      ],
+      "togri_javob": "sayin, uzra, qadar"
+    },
+    {
+      "id": 215,
+      "savol": "O'xshatish, qiyoslash ma'nosini ifodalovchi ko'makchini toping.",
+      "variantlar": [
+        "to'g'risida",
+        "qadar",
+        "qarab",
+        "yanglig'"
+      ],
+      "togri_javob": "yanglig'"
+    },
+    {
+      "id": 216,
+      "savol": "Qaysi gapda ko'makchi mavjud emas?",
+      "variantlar": [
+        "Yomonlarning qoshida yalinish yaxshilar ishi emas.",
+        "Otni soy bo'yiga bog'ladi-da, o'zi yuqoriga chiqib ketdi.",
+        "Badia bilan Ma'suma beka arava tagiga kirib yashirindi."
+      ],
+      "togri_javob": "Badia bilan Ma'suma beka arava tagiga kirib yashirindi."
+    },
+    {
+      "id": 217,
+      "savol": "Fursat g'animatdir, shoh satrlar-la bezamoq chog'idir umr daftarin. Qanday so'zlar vazifadosh bog'lovchilar bo'lishi mumkin? 1) ko'makchilar; 2) yuklamalar; 3) modal so'zlar; 4) taqlid so'zlar;",
+      "variantlar": [
+        "1, 2",
+        "1, 2, 3, 4",
+        "1, 3, 4",
+        "1, 2, 3"
+      ],
+      "togri_javob": "1, 2, 3"
+    },
+    {
+      "id": 218,
+      "savol": "Qaysi gapda ham yuklamasi bog'lovchi vazifasida qo'llangan?",
+      "variantlar": [
+        "Sekin unga yaqin bordim, bu manzara bizning ko'ngilga ham yaqin-da, qarindosh.",
+        "O'zi balo tog'ining boshida o'tirarmish, kun-u tun, yoz ham qish.",
+        "Barcha gaplarda yuklama sifatida qo'llangan.",
+        "Men ham eshitgan va ko'rganimni aytaman-da, jo'ra."
+      ],
+      "togri_javob": "O'zi balo tog'ining boshida o'tirarmish, kun-u tun, yoz ham qish."
+    },
+    {
+      "id": 219,
+      "savol": "Yozuvda qaysi bog'lovchilardan oldin doim vergul qo'yiladi? 1) sabab bog'lovchilari; 2) aniqlov bog'lovchilari; 3) shart bog'lovchilari; 4) biriktiruv bog'lovchilari; 5) zidlov bog'lovchilari",
+      "variantlar": [
+        "2, 3, 5",
+        "1, 2, 5",
+        "1, 2, 3, 4, 5",
+        "1, 2, 3, 5"
+      ],
+      "togri_javob": "1, 2, 5"
+    },
+    {
+      "id": 220,
+      "savol": "Polvonlar epchillikda bir-biridan o'tadi, kurashda goh unisi, goh bunisi yutadi. Ushbu gapdagi ayiruv bog'lovchisi nimaga xizmat qilgan?",
+      "variantlar": [
+        "qo'shma gaplar qismlarini bog'lash uchun",
+        "uyushgan bo'laklarni bog'lash uchun",
+        "o'zaro tobe bo'laklarni bog'lash uchun",
+        "qo'shma gap qismlari va uyushiq bo'laklarni bog'lash uchun"
+      ],
+      "togri_javob": "uyushgan bo'laklarni bog'lash uchun"
+    },
+    {
+      "id": 221,
+      "savol": "Qaysi gapda zidlov bog'lovchisi uyushiq bo'laklarni bog'lab kelgan?",
+      "variantlar": [
+        "Hamma gullarning hidi bor, ammo rayhonning hidi bo'lakcha.",
+        "U nafaqat kattalarga, balki kichiklarga ham shunday muomalada bo'lar edi.",
+        "Dunyoda kasblar ko'p, biroq odamiylik kasbi hammasidan ulug'dir.",
+        "U turmushidan, o'tgan kunidan rozi, lekin ana shu roziligini tushuntirib berolmas edi."
+      ],
+      "togri_javob": "U nafaqat kattalarga, balki kichiklarga ham shunday muomalada bo'lar edi."
+    },
+    {
+      "id": 222,
+      "savol": "Gap bo'laklari va gaplarni tobelantirib bog'lovchi, ular orasidagi shart ma'nosini ifodalovchi bog'lovchini toping.",
+      "variantlar": [
+        "balki",
+        "negaki",
+        "ya'ni",
+        "garchi"
+      ],
+      "togri_javob": "garchi"
+    },
+    {
+      "id": 223,
+      "savol": "Qaysi gapda teng bog'lovchi qo'llangan?",
+      "variantlar": [
+        "El netib topgay menikim, Gar o'zimni topmasam.",
+        "Haqiqat tikanli gulga o'xshaydi, shuning uchun ham u hidlashni bilmaganlarning burniga sanchiladi.",
+        "Menga Pushkin bir jahon-u, Menga Bayron bir jahon, Lek Navoiydek bobom bor. Ko'ksi qalqon o'zbegim.",
+        "Barcha gaplarda teng bog'lovchi mavjud."
+      ],
+      "togri_javob": "Menga Pushkin bir jahon-u, Menga Bayron bir jahon, Lek Navoiydek bobom bor. Ko'ksi qalqon o'zbegim."
+    },
+    {
+      "id": 224,
+      "savol": "Qaysi gapda vazifadosh bog'lovchi ishtirok etmagan?",
+      "variantlar": [
+        "Choy qaynatib ichishni-da unutdi.",
+        "Bulut bo'ldi-da, yomg'ir yog'madi.",
+        "Birov kirdi-da, chiqib ketdi.",
+        "O'tin chars-churs uchqun sochdi-da, axiyri gurillab ketdi."
+      ],
+      "togri_javob": "Choy qaynatib ichishni-da unutdi."
+    },
+    {
+      "id": 225,
+      "savol": "Qaysi javobda vazifadosh bog'lovchi berilgan?",
+      "variantlar": [
+        "Yer bilan suv egizak, bir-birisiz yashay olmaydi.",
+        "Balki, ertalab o'ziga isitib berish uchun shunaqa deyayotgandir.",
+        "Go'yo sharpa o'tganday bo'ldi.",
+        "Pokiza kishi hamisha shodlik ustida, gunohkor esa hamma vaqt qayg'u ostida bo'ladi."
+      ],
+      "togri_javob": "Yer bilan suv egizak, bir-birisiz yashay olmaydi."
+    },
+    {
+      "id": 226,
+      "savol": "Gaplarning qaysi birida yuklama ishtirok etmagan?",
+      "variantlar": [
+        "Nihoyat, unday inson ham ko'rindi.",
+        "Taraqqiyot tasodif emas, balki zaruratdir.",
+        "U o'z ishini sira vaqtida qilmaydi.",
+        "Haykal ham qo'yingiz bamisli xayol."
+      ],
+      "togri_javob": "Taraqqiyot tasodif emas, balki zaruratdir."
+    },
+    {
+      "id": 227,
+      "savol": "Quyidagilardan qaysi biri yuklama? 1) balki; 2) nahotki; 3) nihoyat; 4) axir; 5) agar; 6) hech; 7) sira",
+      "variantlar": [
+        "2, 4, 6, 7",
+        "2, 3, 5, 6",
+        "2, 3, 4, 7",
+        "1, 2, 4, 7"
+      ],
+      "togri_javob": "2, 4, 6, 7"
+    },
+    {
+      "id": 228,
+      "savol": "Yuklama qatnashgan gapni toping.",
+      "variantlar": [
+        "Vatanimiz poytaxtida, ya'ni Toshkentda diqqatga sazovor joylar ko'p.",
+        "Abdumalik ota nevaralarim yeyishar deb, bahorda ko'chat ekadi.",
+        "Bu xabar unda hech qanday norozilik tug'dirmadi.",
+        "Ahmad bu gapni sira kutmagandi, tok urgandek eti jimirlashib ketdi."
+      ],
+      "togri_javob": "Ahmad bu gapni sira kutmagandi, tok urgandek eti jimirlashib ketdi."
+    },
+    {
+      "id": 229,
+      "savol": "Qaysi bog'lovchilar teng bog'lovchilarga mansub emas?",
+      "variantlar": [
+        "zidlov bog'lovchilar",
+        "ayiruv bog'lovchilar",
+        "bog'lovchi yuklamalar",
+        "sabab bog'lovchilar"
+      ],
+      "togri_javob": "sabab bog'lovchilar"
+    },
+    {
+      "id": 230,
+      "savol": "Yozma nutqda biriktiruv bog'lovchilarni nima almashtirishi mumkin?",
+      "variantlar": [
+        "vergul",
+        "yarim to'xtam",
+        "vergul, tire",
+        "tire"
+      ],
+      "togri_javob": "vergul"
+    },
+    {
+      "id": 231,
+      "savol": "Fozil ham bu savolni kutmaganligi uchun hatto ancha vaqtga qadar javob berolmay qolgan edi. Ushbu gapda mustaqil lug'aviy ma'no anglatmaydigan nechta so'z bor?",
+      "variantlar": [
+        "4 ta",
+        "3 ta",
+        "6 ta",
+        "5 ta"
+      ],
+      "togri_javob": "5 ta"
+    },
+    {
+      "id": 232,
+      "savol": "Qaysi gapda sof ko'makchi ishtirok etmagan?",
+      "variantlar": [
+        "Toshbaqa uyasi tomon sudraldi.",
+        "Vatan ham Ona kabi qadrlidir.",
+        "Bu uchun hammamiz ancha gap eshitamiz.",
+        "Yangiliklarni xat bilan ma'lum qilib turamiz."
+      ],
+      "togri_javob": "Toshbaqa uyasi tomon sudraldi."
+    },
+    {
+      "id": 233,
+      "savol": "Ko'makchilar asosan qaysi kelishiklar bilan vazifadosh hisoblanadi?",
+      "variantlar": [
+        "Qaratqich, tushum, jo'nalish, chiqish, o'rin-payt kelishiklari bilan",
+        "jo'nalish, chiqish, o'rin-payt kelishiklari bilan",
+        "barcha kelishiklar bilan",
+        "jo'nalish va chiqish kelishiklari bilan"
+      ],
+      "togri_javob": "jo'nalish, chiqish, o'rin-payt kelishiklari bilan"
+    },
+    {
+      "savol": "Qaysi qatordagi ko'makchi chegara ma'nosini ifodalagan?",
+      "variantlar": [
+        "Kechga qadar tinimsiz ishladik.",
+        "Uygacha suhbatlashib bordik.",
+        "Maktab tomon yo'l oldik.",
+        "Shu kichik yo'lak orqali o'tasiz."
+      ],
+      "togri_javob": "Kechga qadar tinimsiz ishladik.",
+      "id": 234
+    },
+    {
+      "savol": "Uchun ko'makchisi qanday ma'noga ega emas?",
+      "variantlar": [
+        "yo'nalganlik",
+        "atalganlik",
+        "maqsad",
+        "vosita"
+      ],
+      "togri_javob": "yo'nalganlik",
+      "id": 235
+    },
+    {
+      "savol": "Ko'makchilar vazifasiga ko'ra qaysi birliklarga o'xshash?",
+      "variantlar": [
+        "to'liqsiz fe'llarga",
+        "ko'makchi fe'llarga",
+        "nisbat hosil qiluvchi qo'shimchalarga",
+        "kelishik qo'shimchalariga"
+      ],
+      "togri_javob": "kelishik qo'shimchalariga",
+      "id": 236
+    },
+    {
+      "savol": "Qaysi qatorda o'xshatish qo'shimchasini ko'makchi bilan almashtirish mumkin?",
+      "variantlar": [
+        "Qanday xislatlarni rivojlantirish lozimligini kishi yaxshi bilmog'i va shunga intilmog'i zarur.",
+        "- Jinday kuting, hozir majlis tugaydi, - dedi kotiba mehmonga.",
+        "Bunday befarosatlar onda-sonda uchrab turadi.",
+        "Unday demang, hamma ham birday emas."
+      ],
+      "togri_javob": "Bunday befarosatlar onda-sonda uchrab turadi.",
+      "id": 237
+    },
+    {
+      "savol": "Tarkibida sof modal so'z ishtirok etgan gapni toping.",
+      "variantlar": [
+        "Men, shubhasiz, bu haqda do'stimga xabar beraman.",
+        "Onajonim, balki bir kun Men ham shoir bo'larman.",
+        "Aftidan, G'ulomjon bu g'alvalarni ataylab boshlagan.",
+        "Ota-onam, avvalo, bu ishni boshlashdan ilgari men bilan maslahatlashishadi."
+      ],
+      "togri_javob": "Ota-onam, avvalo, bu ishni boshlashdan ilgari men bilan maslahatlashishadi.",
+      "id": 238
+    },
+    {
+      "savol": "Qaysi qatorda vazifadosh modal so'zlar berilgan?",
+      "variantlar": [
+        "attang, albatta, balki",
+        "ehtimol, aftidan, shubhasiz",
+        "afsuski, taxminan, attang",
+        "chamasi, darhaqiqat, avvalo"
+      ],
+      "togri_javob": "ehtimol, aftidan, shubhasiz",
+      "id": 239
+    },
+    {
+      "savol": "balki modal so'zi yana qanday vazifani bajarishi mumkin?",
+      "variantlar": [
+        "ko'makchi",
+        "yuklama",
+        "gumon olmoshi",
+        "bog'lovchi"
+      ],
+      "togri_javob": "bog'lovchi",
+      "id": 240
+    },
+    {
+      "savol": "Qaysi so'zlar o'zidan oldingi so'zning tarkibiy qismi hisoblanadi? 1) ko'makchi fe'llar; 2) to'liqsiz fe'llar; 3) ko'makchilar; 4) bog'lovchilar",
+      "variantlar": [
+        "1, 2, 4",
+        "1, 2, 3",
+        "1, 2, 3, 4",
+        "3, 4"
+      ],
+      "togri_javob": "1, 2, 3",
+      "id": 241
+    },
+    {
+      "savol": "Bilan qanday hollarda ko'makchi vazifasini bajaradi?",
+      "variantlar": [
+        "uyushiq bo'laklar va qo'shma gaplar tarkibidagi sodda gaplarni bog'laganda",
+        "uyushiq bo'laklarni bog'lab kelganda",
+        "bosh kelishikdagi so'zlarni boshqa kelishikdagi otlar bilan bog'lab kelganda",
+        "o'zaro tobe bog'lanuvchi so'zlarni bog'lab kelganda"
+      ],
+      "togri_javob": "o'zaro tobe bog'lanuvchi so'zlarni bog'lab kelganda",
+      "id": 242
+    },
+    {
+      "savol": "Vazifadosh ko'makchilar berilgan qatorni toping.",
+      "variantlar": [
+        "tomon, orqa, qosh, atab",
+        "ost, ro'para, bilan, kabi",
+        "so'ng, qarab, orqali, sari",
+        "avval, qadar, bo'ylab, deb"
+      ],
+      "togri_javob": "tomon, orqa, qosh, atab",
+      "id": 243
+    },
+    {
+      "savol": "Qaratqich kelishigi shaklidagi ismlarga qo'shilib keladigan vazifadosh ko'makchilarni aniqlang.",
+      "variantlar": [
+        "old, ost, ust",
+        "qadar, sayin, biri",
+        "haqida, to'g'risida, qarshisida",
+        "bilan, kabi, tomon"
+      ],
+      "togri_javob": "old, ost, ust",
+      "id": 244
+    },
+    {
+      "savol": "Sof ko'makchilar berilgan javobni toping.",
+      "variantlar": [
+        "singari, misoli, haqida, bo'ylab",
+        "sari, sayin, so'ng, boshida",
+        "uzra, tufayli, haqida, qadar",
+        "tomon, boshida, uchun, orqali"
+      ],
+      "togri_javob": "uzra, tufayli, haqida, qadar",
+      "id": 245
+    },
+    {
+      "savol": "Qaysi ko'makchilar maqsad va sabab ma'nosini ifodalaydi?",
+      "variantlar": [
+        "uchun, bo'ylab, sari",
+        "sababli, tufayli, uchun",
+        "tufayli, qadar, tomon",
+        "tomon, uchun, sababli"
+      ],
+      "togri_javob": "sababli, tufayli, uchun",
+      "id": 246
+    },
+    {
+      "savol": "Qaysi javobda sof ko'makchilar berilgan?",
+      "variantlar": [
+        "qadar, uzra, sari",
+        "bilan, uchun, atab",
+        "kabi, tufayli, bo'ylab",
+        "sayin, ko'ra, qadar"
+      ],
+      "togri_javob": "qadar, uzra, sari",
+      "id": 247
+    },
+    {
+      "savol": "old, ost, ust singari vazifadosh ko'makchilar qaysi kelishik shaklidagi so'zlarga qo'shiladi",
+      "variantlar": [
+        "qaratqich kelishigi",
+        "bosh kelishik",
+        "chiqish kelishigi",
+        "jo'nalish kelishigi"
+      ],
+      "togri_javob": "qaratqich kelishigi",
+      "id": 248
+    },
+    {
+      "savol": "chog'li, bo'ylab kabi ko'makchilar qaysi kelishik shaklidagi so'zlarga qo'shiladi?",
+      "variantlar": [
+        "qaratqich kelishigidagi",
+        "bosh kelishikdagi",
+        "chiqish kelishigidagi",
+        "jo'nalish kelishigidagi"
+      ],
+      "togri_javob": "bosh kelishikdagi",
+      "id": 249
+    },
+    {
+      "savol": "Qaysi gapda ham bog'lovchisi uyushiq kesimlarni bog'lagan?",
+      "variantlar": [
+        "Husayn Boyqaro hazratlari ham shoir, ham ilmparvar edi",
+        "Qalam ham daftar bo'lsin yo'ldoshing",
+        "Men ham siz bilan bosam bo'ladimi?",
+        "Haftalar o'tdi ham tugadi savdo"
+      ],
+      "togri_javob": "Husayn Boyqaro hazratlari ham shoir, ham ilmparvar edi",
+      "id": 250
+    },
+    {
+      "savol": "Vazifadosh bog'lovchilar yana qanday vazifada kelishi mumkin? 1) yuklama; 2) ko'makchi; 3) modal so'z; 4) undov so'z",
+      "variantlar": [
+        "1, 2, 3",
+        "1, 2, 3, 4",
+        "1",
+        "1, 2"
+      ],
+      "togri_javob": "1, 2, 3",
+      "id": 251
+    },
+    {
+      "savol": "Balki so'zi vazifadosh bog'lovchi sifatida qo'llangan gapni toping.",
+      "variantlar": [
+        "Balki, ertalab o'ziga isitib berish uchun shunaqa deyayotgandir.",
+        "Xalqni qo'rqitgan emas, balki xalq dardiga sherik bo'lgan odam marddir.",
+        "Balki so'zi vazifadosh bog'lovchi sifatida qo'llanilmaydi.",
+        "Bo'lib o'tgan voqea, balki seni shoshirib qo'ydi?"
+      ],
+      "togri_javob": "Xalqni qo'rqitgan emas, balki xalq dardiga sherik bo'lgan odam marddir.",
+      "id": 252
+    },
+    {
+      "savol": "O'zaro tobe munosabatda bo'lgan gap bo'lagi va gaplarni bog'lash uchun ishlatiladigan bog'lovchilarni belgilang.",
+      "variantlar": [
+        "shuning uchun, hamda, ya'ni, -ki",
+        "hamda, bilan, chunki, agar",
+        "balki, chunki, bilan",
+        "negaki, basharti, garchi, agar"
+      ],
+      "togri_javob": "negaki, basharti, garchi, agar",
+      "id": 253
+    },
+    {
+      "savol": "Qaysi bog'lovchilardan oldin yozuvda vergul qo'yiladi?",
+      "variantlar": [
+        "sabab bog'lovchilari, takror qo'llanuvchi ayruv bog'lovchilari, zidlov bog'lovchilari, aniqlov bog'lovchisi",
+        "biriktiruv bog'lovchilari, inkor bog'lovchisi, sabab bog'lovchilari",
+        "biriktiruv bog'lovchilari, inkor bog'lovchilari",
+        "sabab bog'lovchilari, biriktiruv bog'lovchilari, shart bog'lovchilari, inkor bog'lovchisi"
+      ],
+      "togri_javob": "sabab bog'lovchilari, takror qo'llanuvchi ayruv bog'lovchilari, zidlov bog'lovchilari, aniqlov bog'lovchisi",
+      "id": 254
+    },
+    {
+      "savol": "Na…, na inkor bog'lovchisi qo'llangan gaplarning kesimi qanday shaklda bo'ladi?",
+      "variantlar": [
+        "bo'lishli shaklda",
+        "bo'lishsiz shaklda",
+        "barcha javoblar to'g'ri",
+        "o'rni bilan bo'lishli yoki bo'lishsiz shaklda"
+      ],
+      "togri_javob": "bo'lishli shaklda",
+      "id": 255
+    },
+    {
+      "savol": "Qaysi gapda vaziyat holi qo'llangan?",
+      "variantlar": [
+        "Olim kishilar har yerda aziz va hurmatlidir.",
+        "Kun ilishi bilan daraxtlar kurtak yoza boshladi.",
+        "Komil maktabga shoshilib ketdi.",
+        "Badia bilan Ma'suma beka arava tagiga kirib yashirinishdi."
+      ],
+      "togri_javob": "Komil maktabga shoshilib ketdi.",
+      "id": 256
+    },
+    {
+      "savol": "Quyidagi gapda na so'zi qanday gap bo'laklarini bog'lashga xizmat qilgan? Avvalo shuki, kovush tikishga na charm bor, na srach, na mix, na lok.",
+      "variantlar": [
+        "uyushiq ega",
+        "Uyushiq kesim",
+        "ega, to'ldiruvchi",
+        "Uyushgan to'ldiruvchi"
+      ],
+      "togri_javob": "uyushiq ega",
+      "id": 257
+    },
+    {
+      "savol": "Vazifadosh bog'lovchi berilgan gapni toping.",
+      "variantlar": [
+        "Onam hamda xolam mehmonga ketishdi.",
+        "Nega endi natijaga baho berishadi-yu, sababini tekshirib ko'rishmaydi.",
+        "Barcha gaplarda vazifadosh bog'lovchilar qo'llangan.",
+        "Onam va men ertalab yo'lga chiqdik."
+      ],
+      "togri_javob": "Nega endi natijaga baho berishadi-yu, sababini tekshirib ko'rishmaydi.",
+      "id": 258
+    },
+    {
+      "savol": "Qaysi bog'lovchilardan oldin yozuvda vergul qo'yiladi?",
+      "variantlar": [
+        "lekin, ya'ni, balki, chunki, negaki, takror qo'llanuvchi ayruvchi bog'lovchilar",
+        "biroq, chunki, agar, hamda, toki, goh…goh",
+        "ammo, lekin, biroq, agar, gar, toki, va",
+        "ammo, lekin, agar, gar, takror qo'llanuvchi ayruvchi bog'lovchilar"
+      ],
+      "togri_javob": "lekin, ya'ni, balki, chunki, negaki, takror qo'llanuvchi ayruvchi bog'lovchilar",
+      "id": 259
+    },
+    {
+      "savol": "Gumon yuklamasi qo'llanmagan gapni toping.",
+      "variantlar": [
+        "Suv hayot manbaidir.",
+        "U sizni yo'qlab kelgandir?",
+        "Barcha gaplarda gumon yuklamasi qo'llangan.",
+        "Toshkent O'zbekistonning poytaxtidir."
+      ],
+      "togri_javob": "U sizni yo'qlab kelgandir?",
+      "id": 260
+    },
+    {
+      "savol": "Qaysi qatorda faqat kuchaytiruv-ta'kid yuklamalari berilgan?",
+      "variantlar": [
+        "-da, -u, -yu, axir, faqat",
+        "hatto, -ku, ham, nahotki",
+        "-ki, -chi, -a, -sira",
+        "–oq (-yoq), -dir, ham, xuddi"
+      ],
+      "togri_javob": "hatto, -ku, ham, nahotki",
+      "id": 261
+    },
+    {
+      "savol": "Qaysi gapdagi modal so'z fikrning tartibini bildiradi?",
+      "variantlar": [
+        "Nihoyat, unday inson ham ko'rindi.",
+        "Alqissa, xaloyiq va har tarafdan kelgan kishilar to'da bo'lishib maslahat qildilar.",
+        "Darhaqiqat, chang-to'zon ancha narilab, Karki tomonga ketardi.",
+        "Xullas, kayfim chog' edi."
+      ],
+      "togri_javob": "Alqissa, xaloyiq va har tarafdan kelgan kishilar to'da bo'lishib maslahat qildilar.",
+      "id": 262
+    },
+    {
+      "savol": "Qaysi qatorda vazifadosh modal so'zlar berilgan?",
+      "variantlar": [
+        "balki, ehtimol, chamasi, aftidan",
+        "afsuski, haqiqatan, avvalo, xullas",
+        "albatta, shekilli, tabiiy, to'g'ri, avvalo",
+        "attang, umuman, taxminan, shubhasiz"
+      ],
+      "togri_javob": "balki, ehtimol, chamasi, aftidan",
+      "id": 263
+    },
+    {
+      "savol": "Qaysi qatorda undov so'zlarga xos xususiyat noto'g'ri berilgan?",
+      "variantlar": [
+        "gap tarkibida kelib, uni undov gapga aylantirishi mumkin",
+        "undov so'zlar o'zi undov gap bo'lib kelishi mumkin",
+        "undov so'zlar gap bilan grammatik jihatdan bog'lanishi mumkin",
+        "undov so'zlar otlashganda gapda ma'lum vazifada qo'llanishi mumkin"
+      ],
+      "togri_javob": "undov so'zlar o'zi undov gap bo'lib kelishi mumkin",
+      "id": 264
+    },
+    {
+      "savol": "Modal so'zlarni toping. 1) attang; 2) faqat; 3) birdan; 4) aftidan; 5) masalan; 6) nihoyat; 7) nahotki; 8) xayriyat; 9) biroq; 10) ehtimol",
+      "variantlar": [
+        "2, 4, 5, 7, 8",
+        "1, 2, 3, 6, 8, 10",
+        "1, 4, 5, 6, 8, 10",
+        "1, 4, 7, 8, 9, 10"
+      ],
+      "togri_javob": "1, 4, 5, 6, 8, 10",
+      "id": 265
+    },
+    {
+      "savol": "Qaysi qatorda sof modal so'zlar berilgan?",
+      "variantlar": [
+        "avvalo, xullas, shubhasiz, baxtimga",
+        "haqiqatan, afsuski, attang, albatta",
+        "avvalambor, darhaqiqat, jumladan, shaksiz",
+        "masalan, umuman, aftidan, chamasi"
+      ],
+      "togri_javob": "haqiqatan, afsuski, attang, albatta",
+      "id": 266
+    },
+    {
+      "savol": "Qaysi gapda ko'makchini unga ma'nodosh bo'la oladigan kelishik qo'shimchasi bilan almashtirib bo'lmaydi?",
+      "variantlar": [
+        "Yangi ijro etgan qo'shig'ingiz kecha televideniye orqali namoyish etildi.",
+        "Bu mavzu haqida bilganlaringizni gapiring.",
+        "Sahnaga chiqqan yosh xonanda mumtoz qo'shiqlarni zavq bilan kuylardi.",
+        "Germaniyadan otam uchun antiqa qo'lsoat olib keldim."
+      ],
+      "togri_javob": "Sahnaga chiqqan yosh xonanda mumtoz qo'shiqlarni zavq bilan kuylardi.",
+      "id": 267
+    },
+    {
+      "savol": "Ayiruv bog'lovchisi yordamida bog'langan uyushiq vositali to'ldiruvchilar qatnashgan gapni aniqlang.",
+      "variantlar": [
+        "Harom yo farzandga, yo davlatga urar.",
+        "U o'zining kelgani haqida na Qurbon otaga, na Siddiqjonga xabar qildi.",
+        "Berdiboy dam tandir, dam o'choq quradi.",
+        "Nonushtadan so'ng men onam, otam va opam bilan xayrlashib yo'lga tushdim."
+      ],
+      "togri_javob": "Harom yo farzandga, yo davlatga urar.",
+      "id": 268
+    },
+    {
+      "savol": "Bilimdonlikning sir-u asrori g'ayrat hamda matonat bilan o'qish va o'rganishdadir. Ushbu gapdagi yordamchi so'zlar haqidagi qaysi ma'lumot to'g'ri?",
+      "variantlar": [
+        "Gapda faqat bog'lovchilar ishtirok etgan.",
+        "Gapda 2ta ko'makchi ishtirok etgan.",
+        "Gapda ko'makchi va bog'lovchilar ishtirok etgan.",
+        "Gapda 3 ta vazifadosh bog'lovchi ishtirok etgan."
+      ],
+      "togri_javob": "Gapda ko'makchi va bog'lovchilar ishtirok etgan.",
+      "id": 269
+    },
+    {
+      "savol": "Qaysi gapda achinish mazmunini bildirgan modal so'z ishtirok etgan?",
+      "variantlar": [
+        "Afsuski, besh qo'l barobar emas.",
+        "Masalan, o'zbeklar va qozoqlar tarjimonsiz ham bir-birlarini tushuna oladi.",
+        "Balki, ustoz Oybekdek to'lib, yozajaksan yangi bir doston.",
+        "Ularga qarshi kurashish hammamizning burchimizdir, albatta."
+      ],
+      "togri_javob": "Afsuski, besh qo'l barobar emas.",
+      "id": 270
+    },
+    {
+      "savol": "Qaysi javobda faqat vazifadosh ko'makchilar berilgan?",
+      "variantlar": [
+        "to'g'risida, qarshi, qadar, kabi, ost",
+        "sababli, sari, bo'ylab, qarab, uchun",
+        "keyin, sayin, boshida, maqsadida, uzra",
+        "ko'ra, deb, avval, boshqa, ilgari"
+      ],
+      "togri_javob": "ko'ra, deb, avval, boshqa, ilgari",
+      "id": 271
+    },
+    {
+      "savol": "Qaysi gapda ayiruv-chegaralov yuklamalari qatnashgan?",
+      "variantlar": [
+        "Nuqtadan bir qush uchar, go'yoki behush uchar.",
+        "Bu yer mol o'tlaydigan, bolalar chillak o'ynaydigan yer-da!",
+        "Axir, bu muqaddas dargohda ko'plab buyuk kishilar ishlab ketganlar.",
+        "Uka, bu gaplar kitobdagina bor, xolos."
+      ],
+      "togri_javob": "Uka, bu gaplar kitobdagina bor, xolos.",
+      "id": 272
+    },
+    {
+      "savol": "Qaysi javobdagi gaplarda qatnashgan ko'makchini unga ma'nodosh bo'la oladigan kelishik qo'shimchasi bilan almashtirib bo'ladi? 1) Sardor akasining qahramonliklarini faxr bilan gapirib berdi. 2) Salima va Dildora telefon orqali gaplashishdi. 3) Bu sovg'alarni atayin onam uchun oldim. 4) Hunarmandchilikning sir-u asrorini chidam va matonat bilan o'rganish kerak.",
+      "variantlar": [
+        "3, 4",
+        "1, 2",
+        "2, 3",
+        "1, 3"
+      ],
+      "togri_javob": "2, 3",
+      "id": 273
+    },
+    {
+      "savol": "To'rt narsani berdi menga oqillarcha o'ylamoq: Tansihatlik, yaxshi odat, yaxshi nom, yaxshi fikr. Ushbu she'riy parchada so'z yasovchi qo'shimchalar vositasida qaysi so'z turkumlarga oid so'zlar yasalgan?",
+      "variantlar": [
+        "ot, ravish, fe'l",
+        "ot, sifat",
+        "ot, sifat, fe'l",
+        "sifat, fe'l"
+      ],
+      "togri_javob": "ot, ravish, fe'l",
+      "id": 274
+    },
+    {
+      "savol": "Hozirgi o'zbek tilida so'zlik xususiyatini yo'qotib, bir so'z tarkibidagi ma'noli qism sanaluvchi til birligini ko'rsating.",
+      "variantlar": [
+        "kungaboqar",
+        "evoh",
+        "taqir-tuqur",
+        "butunlay"
+      ],
+      "togri_javob": "kungaboqar",
+      "id": 275
+    },
+    {
+      "savol": "Ey o'quvchi! Shuni aniq bilginki, jamiyat sen kabi insonlarga muhtojdir. Insoniyat faqat sen kabilarning obdon o'ylab amalga oshiradigan pishiq, puxta ishlari tufayli yuksaladi. Gapda mustaqil lug'aviy ma'no anglatmaydigan so'zlar soni qancha?",
+      "variantlar": [
+        "8 ta",
+        "5 ta",
+        "9 ta",
+        "7 ta"
+      ],
+      "togri_javob": "8 ta",
+      "id": 276
+    },
+    {
+      "savol": "Qaysi ravish tarkibida so'z yasovchi va lug'aviy shakl yasovchi qo'shimcha bo'la oladigan tovushlar mavjud? 1) piyoda; 2) tezda; 3) zimdan; 4) banogoh; 5) arang; 6) butunlay; 7) bazo'r; 8) deyarli; 9) ozmuncha; 10) sal; 11) talay; 12) xiyol",
+      "variantlar": [
+        "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",
+        "1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12",
+        "1, 2, 3, 5, 6, 7, 8, 9, 10, 11",
+        "1, 2, 3, 5, 6, 7, 8, 9, 12"
+      ],
+      "togri_javob": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",
+      "id": 277
+    },
+    {
+      "savol": "Qadriyat atamasi keng bo'lib, voqelikdagi hodisalarning ijtimoiy va madaniy ahamiyatini ifodalash uchun ishlatiladi. Ushbu gapdagi yasama so'zlar qaysi turkumga mansubligi to'liq ko'rsatilgan.",
+      "variantlar": [
+        "ot, sifat, fe'l",
+        "ot, fe'l",
+        "ot, olmosh, sifat",
+        "sifat, fe'l"
+      ],
+      "togri_javob": "ot, sifat, fe'l",
+      "id": 278
+    },
+    {
+      "savol": "Qaysi qo'shimcha o'zak ifodalagan narsaning yo'qligi yoki me'yordan kam ekanligini bildiradi.",
+      "variantlar": [
+        "-siz",
+        "-roq",
+        "-gina",
+        "-imtir"
+      ],
+      "togri_javob": "-siz",
+      "id": 279
+    },
+    {
+      "savol": "Odamlar baravariga qarsak chalishar, Alimardonning raqibini olqishlashardi. Ushbu gapda qaysi turkumga mansub yasama so'zlar mavjud?",
+      "variantlar": [
+        "ot, fe'l",
+        "ravish, fe'l",
+        "ravish, ot, fe'l",
+        "ot, ot, fe'l"
+      ],
+      "togri_javob": "ot, fe'l",
+      "id": 280
+    },
+    {
+      "savol": "Ravish yasovchi qo'shimcha omonimligi asosida so'z omonimligi vujudga kelgan javobni toping.",
+      "variantlar": [
+        "yigitcha",
+        "terma",
+        "hozircha",
+        "tonnalab"
+      ],
+      "togri_javob": "yigitcha",
+      "id": 281
+    },
+    {
+      "savol": "Ravishning ma'no jihatdan uch turi ishtirok etgan gapni aniqlang.",
+      "variantlar": [
+        "Keyin sal hushimni yig'ib qarasam, oyoqlarim o'zidan-o'zi yurib ketyapti",
+        "Bular piyoda asta-sekin O'rdaga bordilar.",
+        "Qarasa, uzoqdan bir ho'kiz uni to'xtovsiz chaqirib kelyapti.",
+        "Ho'kiz kechqurun qorni ochib, charchab kelsa, unga bir bog' quruq poyani tashlab qo'yar ekan."
+      ],
+      "togri_javob": "Keyin sal hushimni yig'ib qarasam, oyoqlarim o'zidan-o'zi yurib ketyapti",
+      "id": 282
+    },
+    {
+      "savol": "Bilurmisan, ayt, menga, knyaz, Movut ko'zli anov xonim kim, Turur ispan elchisi birlan? Oneginga qarar u birdan. (S.Pushkin) Berilgan she'riy parchada mustaqil lug'aviy ma'noga ega bo'lmagan nechta so'z qo'llangan?",
+      "variantlar": [
+        "5 ta",
+        "6 ta",
+        "4 ta",
+        "3 ta"
+      ],
+      "togri_javob": "5 ta",
+      "id": 283
+    },
+    {
+      "savol": "Qaysi qatordagi so'z yasovchi va lug'aviy shakl yasovchi qo'shimchalar o'zaro shakldosh bo'la oladi?",
+      "variantlar": [
+        "qoraydi",
+        "o'qiy boshladi",
+        "bilim—ilmim",
+        "suvsiz—borasiz"
+      ],
+      "togri_javob": "qoraydi",
+      "id": 284
+    },
+    {
+      "savol": "Bugungi tez o'zgaruvchan zamonamizda so'nggi texnologiyalarni o'zlashtira oladigan yoshlarimiz, avvalo, o'zlarini har qachongidan ko'ra dadilroq his etmoqdalar. Ushbu gapda nechta ravish ishtirok etgan?",
+      "variantlar": [
+        "3 ta",
+        "2 ta",
+        "1 ta",
+        "4 ta"
+      ],
+      "togri_javob": "3 ta",
+      "id": 285
+    },
+    {
+      "savol": "Bu yerdan chiqqan sof buloq suvi naq buyrak kasalining tayyor davosi edi. Ushbu gapda qaysi so'z turkumi qo'llanmagan?",
+      "variantlar": [
+        "olmosh",
+        "ravish",
+        "yuklama",
+        "fe'l"
+      ],
+      "togri_javob": "olmosh",
+      "id": 286
+    },
+    {
+      "savol": "Sen bo'lmasang so'zlarning, Bag'ri ming tilim bo'lar, Onajon, ona tilim, Mening shohona tilim. (Barot Yarash) Ushbu she'riy parchada so'z yasovchi qo'shimchalar necha o'rinda ishtirok etgan?",
+      "variantlar": [
+        "2",
+        "4",
+        "1",
+        "3"
+      ],
+      "togri_javob": "2",
+      "id": 287
+    },
+    {
+      "savol": "Qaysi javobda quyida keltirilgan gapdagi yasama so'zlar yuzasidan xato hukm bidirilgan? Tarixni o'rganishdan asosiy maqsad-milly o'zligimizni chuqurroq anglash.",
+      "variantlar": [
+        "fe'ldan ot yasalgan",
+        "olmoshdan ot yasalgan",
+        "otdan sifat yasalgan",
+        "otdan fe'l yasalgan"
+      ],
+      "togri_javob": "fe'ldan ot yasalgan",
+      "id": 288
+    },
+    {
+      "savol": "Ravish asosli sodda yasama fe'l ishtirok etgan gaplarni aniqlang. 1. Bugun sen ataylab ishga kechik. 2. Shunday xastalar bo'ladiki, ularni faqat so'z bilan davolamoq zarur. 3. Birov suv topolmaydi ichgani, birov kechik topolmaydi kechgani. 4. Yaxshilik urugi ko'pavaversin.",
+      "variantlar": [
+        "1, 4",
+        "2, 3",
+        "1, 3, 4",
+        "3, 4, 5"
+      ],
+      "togri_javob": "1, 4",
+      "id": 289
+    },
+    {
+      "savol": "Otang mirob bo'lsa ham, ariqni tozalab suv ich. Ushbu gapdagi ismlar guruhiga kirmaydigan so'zlar tarkibida nechta ko'makchi morfema qatnashgan?",
+      "variantlar": [
+        "3 ta",
+        "1 ta",
+        "2 ta",
+        "4 ta"
+      ],
+      "togri_javob": "3 ta",
+      "id": 290
+    },
+    {
+      "savol": "Sal, xiyol, har kuni, har bir, ozgina, o'zicha, har on, shu payt, zo'rg'. Ushbu ravishlardan nechtasi tuzilishiga ko'ra qo'shma ravish hisoblanadi?",
+      "variantlar": [
+        "3 ta",
+        "7 ta",
+        "4 ta",
+        "6 ta"
+      ],
+      "togri_javob": "3 ta",
+      "id": 291
+    },
+    {
+      "savol": "Kishi yaxshi narsaga intiladi, yomon narsadan qochadi. Ushbu gapdagi ko'makchi morfemalar haqidagi noto'g'ri fikrlarni aniqlang. 1. So'z yasovchi qo'shimchalar ismlar guruhiga kiruvchi so'z turkumlariga qo'shilib yangi so'z yasagan. 2. Shakldoshlik xususiyatiga ega 1 ta so'z yasovchi morfema mavjud. 3. Tarkibida 2 ta shakl yasovchi qo'shimcha mavjud so'z qatnashgan. 4. Sintaktik shakl yasovchi qo'shimchalar ismlar guruhiga mansub so'zlarga qo'shilmagan.",
+      "variantlar": [
+        "1, 2, 4",
+        "1, 3",
+        "1, 2, 3, 4",
+        "2, 4"
+      ],
+      "togri_javob": "1, 2, 4",
+      "id": 292
+    },
+    {
+      "savol": "Qaysi javobda sof zidlov bog'lovchisi ishtirok etgan?",
+      "variantlar": [
+        "Nega endi natijalarga baho berishadi-yu, sababini tekshirib ko'rishmaydi?",
+        "Yosh Farhodning fikri quyosh kabi yorug', lekin ko'ngildagi ravshanlik undan ham ortiq.",
+        "Bir kuni kechasi bir hiyla o'ylab chiqdim-da, erta turgach eski maktab sari jo'nadim.",
+        "Biz o'sha o'yinlarda faqat jismonan emas, balki ma'naviy jihatdan ham chiniqar ekanmiz."
+      ],
+      "togri_javob": "Yosh Farhodning fikri quyosh kabi yorug', lekin ko'ngildagi ravshanlik undan ham ortiq.",
+      "id": 293
+    },
+    {
+      "savol": "Qaysi javobda ayiruv bog'lovchisi qo'shma gap tarkibidagi sodda gaplarni bog'lashga xizmat qilmagan?",
+      "variantlar": [
+        "Ba'zan qurbaqalarning qurillashi quloqqa chalinardi, ba'zan itning akillashi eshitilardi.",
+        "Nuri goh sevinib, goh ma'yus holda o'ylar girdobiga botardi.",
+        "Dasturxon ustida dam o'zbek qo'shiqlari yangraydi, dam hind qo'shiqlari ijro etiladi.",
+        "Ayiruv bog'lovchisi sodda gaplarni bog'lash uchun xizmat qilmagan."
+      ],
+      "togri_javob": "Nuri goh sevinib, goh ma'yus holda o'ylar girdobiga botardi.",
+      "id": 294
+    },
+    {
+      "savol": "Qaysi javobda ko'makchi vazifasida qo'llana oladigan fe'l turkumiga mansub so'zlar keltirilgan?",
+      "variantlar": [
+        "avval, boshlab",
+        "bo'ylab, qarab",
+        "o'zga, muvofiq",
+        "doir, uchun"
+      ],
+      "togri_javob": "bo'ylab, qarab",
+      "id": 295
+    },
+    {
+      "savol": "Metaforaga berilgan misolni toping.",
+      "variantlar": [
+        "O'z jigariga ham shavqat qilmaydilar.",
+        "\"Rossiya\"ga qanday borsam bo'ladi?",
+        "Asal bolalarim yugurib keldi.",
+        "Mabodo \"Besh bolali yigitcha\" kelmadimi?"
+      ],
+      "togri_javob": "Asal bolalarim yugurib keldi.",
+      "id": 296
+    },
+    {
+      "savol": "Quyidagi qaysi so'zning paronimi mavjud?",
+      "variantlar": [
+        "shaydo",
+        "adl",
+        "drama",
+        "harakat"
+      ],
+      "togri_javob": "adl",
+      "id": 297
+    },
+    {
+      "savol": "Affiks antonimlar bor gapni toping.",
+      "variantlar": [
+        "Bolali uy - bozor, bolasiz uy - mozor.",
+        "Bor maqtansa topilur, yo'q maqtansa chopilur.",
+        "Do'st achitib gapirar, dushman - kuldirib.",
+        "Yomonning yaxshisi bo'lguncha, yaxshining yomoni bo'l."
+      ],
+      "togri_javob": "Bolali uy - bozor, bolasiz uy - mozor.",
+      "id": 298
+    },
+    {
+      "savol": "Qaysi gapda omonim so'z yo'q?",
+      "variantlar": [
+        "Men otam haqida roman qoralayapman.",
+        "Hammang o'z aravangni tort.",
+        "Yuzta nomarddan bitta mard yaxshidir.",
+        "Erni er qilgan ham xotin, qaro yer qilgan ham xotin."
+      ],
+      "togri_javob": "Erni er qilgan ham xotin, qaro yer qilgan ham xotin.",
+      "id": 299
+    },
+    {
+      "savol": "Qaysi birikmalar ham barqaror, ham erkin birikma bo'la oladi?",
+      "variantlar": [
+        "tepa sochi tikka bo'lmoq, ko'nglida kiri yo'q",
+        "og'ziga tolqon solmoq, podadan oldin chang chiqarmoq",
+        "ko'nglini yozdi, o'takasi yorildi",
+        "me'dasiga tegmoq, yuragi toza"
+      ],
+      "togri_javob": "og'ziga tolqon solmoq, podadan oldin chang chiqarmoq",
+      "id": 300
+    },
+    {
+      "savol": "Belgi bildiradigan iboralarni toping.",
+      "variantlar": [
+        "og'zi ochilib qoldi, gullab qo'ydi",
+        "ko'kragini yerga bermoq, loy bo'lmoq",
+        "ishtahasi karnay, qo'ling dard ko'rmasin",
+        "taqdirga tan bermoq, quloq solmoq"
+      ],
+      "togri_javob": "ishtahasi karnay, qo'ling dard ko'rmasin",
+      "id": 301
+    },
+    {
+      "savol": "Omonim iborani toping.",
+      "variantlar": [
+        "boshiga ko'tarmoq",
+        "tuyog'ini shiqillatmoq",
+        "aravani tortmoq",
+        "og'zi qulog'iga yetmoq"
+      ],
+      "togri_javob": "boshiga ko'tarmoq",
+      "id": 302
+    },
+    {
+      "savol": "Qaysi gapda ikkita ibora qo'llangan?",
+      "variantlar": [
+        "Issiqning va yog'liq ovqatlarning damini kesish uchun hech kim piyoladan, choynakdan qo'l uzmas edi.",
+        "Ba'zan dovon oshishingga ko'zing yetmay, Vuraging orqangga tortib ketadi.",
+        "Bu yoqda Jamol Bo'riboyevday og'aynilari bo'lgan, yulduzni benarvon uradigan bunaqa odamlardan hayiqmoq kerak.",
+        "Tansiq go'yo bo'g'ilganday uh tortdi. Shunday qarindoshlarni ko'kka ko'targan dadasidan xafa bo'ldi u."
+      ],
+      "togri_javob": "Ba'zan dovon oshishingga ko'zing yetmay, Vuraging orqangga tortib ketadi.",
+      "id": 303
+    },
+    {
+      "savol": "Qaysi ibora ruhiy holat natijasini bildiradi?",
+      "variantlar": [
+        "sirkasi suv ko'tarmaydigan",
+        "qildan qiyiq topmoq",
+        "terisiga sig'may ketdi",
+        "yer bilan yakson qilmoq"
+      ],
+      "togri_javob": "terisiga sig'may ketdi",
+      "id": 304
+    },
+    {
+      "savol": "Quydagi qaysi fikr noto'g'ri?",
+      "variantlar": [
+        "barqaror birikmalar ko'pincha mazmunan bir leksemaga teng keladi.",
+        "barqaror birikmalar, ko'chma ma'noda ishlatiladi.",
+        "frazeologizmlar gap tarkibida uning bir bo'lagi vazifasida keladi.",
+        "frazeologizmni tashkil etgan so'zlar gapning boshqa bo'laklar bilan alohida-alohida munosabatga kirishadi."
+      ],
+      "togri_javob": "frazeologizmni tashkil etgan so'zlar gapning boshqa bo'laklar bilan alohida-alohida munosabatga kirishadi.",
+      "id": 305
+    },
+    {
+      "savol": "Quyida berilgan frazeologizmlarning qaysi birining ma'nosi xato izohlangan?",
+      "variantlar": [
+        "ko'zi ochilmoq - tushunib yetmoq",
+        "oyog'ini qo'lga olmoq - yugurmoq",
+        "boshi osmonga yetmoq – sevinmoq",
+        "ko'zi uchib turgani yo'q - boshi og'rimoq"
+      ],
+      "togri_javob": "ko'zi uchib turgani yo'q - boshi og'rimoq",
+      "id": 306
+    },
+    {
+      "savol": "Frazeologik iboraning sinonimi to'g'ri berilgan qatorni toping.",
+      "variantlar": [
+        "tomdan tarasha tushganday - xamirdan qil sug'urmoq",
+        "qulog'i ding bo'lmoq - ichini mushuk tirnamoq",
+        "tepa sochi tikka bo'lmoq - ko'zi to'rt bo'lmoq",
+        "tarvuzi qo'lidan tushmoq - kapalagi uchib ketmoq"
+      ],
+      "togri_javob": "tarvuzi qo'lidan tushmoq - kapalagi uchib ketmoq",
+      "id": 307
+    },
+    {
+      "savol": "Grammatik jihatdaji gap holida shakllangan, xalq donishmandligi natijasida vujudga kelgan barqaror birikmalar ... sanaladi.",
+      "variantlar": [
+        "iboralar",
+        "matallar",
+        "maqollar",
+        "aforizmlar"
+      ],
+      "togri_javob": "maqollar",
+      "id": 308
+    },
+    {
+      "savol": "Quyidagi so'zlardan qaysi biri neytral leksikaga mansub?",
+      "variantlar": [
+        "qor, daftar",
+        "moma, gashir",
+        "vodorod, sotosintez",
+        "huvaydo, ochun"
+      ],
+      "togri_javob": "qor, daftar",
+      "id": 309
+    },
+    {
+      "savol": "Toshbaqa, oybolta, qo'yko'z, sherdil, otquloq so'zlari nima uchun qo'shib yoziladi?",
+      "variantlar": [
+        "narsani biror narsaga qiyoslash orqali hosil qilingani uchun",
+        "Narsaning rangi, mazasi, nima uchun mo'ljallanganini bildirgani uchun",
+        "ruscha, baynalminal va tarjima qilingan so'zlar bo'lgani uchun",
+        "qismlari bir-birini izohlagani uchun"
+      ],
+      "togri_javob": "narsani biror narsaga qiyoslash orqali hosil qilingani uchun",
+      "id": 310
+    },
+    {
+      "savol": "So'z qo'llash bilan bog'liq xatoni toping.",
+      "variantlar": [
+        "Bu voqeani eshitib kampir: \"Essiz bekor boribman\" dedi",
+        "Nargiza masalaning xosiyatini surishtirdi.",
+        "Shokirning hushi joyida joyida emasdi",
+        "Nodira o'choqqa o'tinni qaladi"
+      ],
+      "togri_javob": "Bu voqeani eshitib kampir: \"Essiz bekor boribman\" dedi",
+      "id": 311
+    },
+    {
+      "savol": "Qaysi gap tarkibida 2ta ibora qo'llangan?",
+      "variantlar": [
+        "Ikki g'arib bir yoqadan bosh chiqargan edik",
+        "Pilla xususida tili qisiklik joyim yo'q",
+        "Qizga o'zbekning oq ko'ngil va bag'ri keng odamlari juda yoqdi",
+        "O'g'lidan ko'ngli to'q bo'lgach, yana nimanidir qidirmoqqa, tevaragiga alanglab qaramoqqa boshladi."
+      ],
+      "togri_javob": "O'g'lidan ko'ngli to'q bo'lgach, yana nimanidir qidirmoqqa, tevaragiga alanglab qaramoqqa boshladi.",
+      "id": 312
+    },
+    {
+      "savol": "Qaysi qatorda so'z qo'llash bilan bog'liq xatolik mavjud.",
+      "variantlar": [
+        "U muzeyda haqiqiy san'at asarlarini ko'rdi",
+        "Saidjon pulni naqd to'lashini aytdi",
+        "''Tib qonunlari'' tibbiyotga oid qimmatli asar",
+        "Oyisi Niginaga tana qildi."
+      ],
+      "togri_javob": "Oyisi Niginaga tana qildi.",
+      "id": 313
+    },
+    {
+      "savol": "O'zbek tili leksikasida yangi ma'no kasb qilgan so'zlarni toping.",
+      "variantlar": [
+        "dallol, bozorbop",
+        "ishbilarmon, tadbirkor",
+        "firmachi, fermer",
+        "barchasi to'g'ri"
+      ],
+      "togri_javob": "barchasi to'g'ri",
+      "id": 314
+    },
+    {
+      "savol": "Qaysi qatordagi so'zlarda qo'sh undosh qo'llanilishi kerak?",
+      "variantlar": [
+        "hij...alamoq, uv...at",
+        "mut...asil, jiz...illamoq",
+        "has...os, qo'sh...a",
+        "ud...aburon, tasad...uq"
+      ],
+      "togri_javob": "ud...aburon, tasad...uq",
+      "id": 315
+    },
+    {
+      "savol": "Qaysi so'zlarning ikkinchi bo'g'inida u yoziladi? 1) kul....shinoq; 2) yug....rmoq; 3) bur....lmoq; 4) ulg....rmoq",
+      "variantlar": [
+        "1, 2, 3, 4",
+        "2, 3, 4",
+        "2, 4",
+        "1, 2, 3"
+      ],
+      "togri_javob": "2, 4",
+      "id": 316
+    },
+    {
+      "savol": "Anavi uy tomonda jingalak soch ko'rindi. Quyidagi gapda qanday ma'no ko'chish hodisasi uchraydi?",
+      "variantlar": [
+        "Sinekdoxa",
+        "Metafora",
+        "Metonimiya",
+        "Kinoya"
+      ],
+      "togri_javob": "Sinekdoxa",
+      "id": 317
+    },
+    {
+      "savol": "Ulus, pasha, qopungda, cherik, ev kabi so'zlar qaysi davrga oid?",
+      "variantlar": [
+        "eski turkiy til",
+        "eski o'zbek adabiy tili",
+        "qadimgi turkiy til",
+        "o'rta turk davri"
+      ],
+      "togri_javob": "eski o'zbek adabiy tili",
+      "id": 318
+    },
+    {
+      "savol": "Qaysi ma'no ko'chish turida fikrimizni lo'nda, ifodali, ta'sirchan bayon qilishning bir yo'li sifatida qo'llaniladi?",
+      "variantlar": [
+        "Metafora",
+        "Sinekdoxa",
+        "Metonimiya",
+        "Vazifadoshlik"
+      ],
+      "togri_javob": "Metonimiya",
+      "id": 319
+    },
+    {
+      "savol": "Ichkari so'zi ich o'zagida tomon ma'nosini buruvchi gari qo'shimchasidan iborat. Quyidagi gap qaysi lug'atdan olingan?",
+      "variantlar": [
+        "etimologik lug'at",
+        "imlo lug'ati",
+        "izohli lug'at",
+        "ensiklopedik lug'at"
+      ],
+      "togri_javob": "etimologik lug'at",
+      "id": 320
+    },
+    {
+      "savol": "Sinonim qo'shimchalar berilgan qatorni aniqlang.",
+      "variantlar": [
+        "-li, -gi, -iy, -chan",
+        "-dor, -ser, -bo, -ba",
+        "-be, -no, -siz, -ma",
+        "-don, -dor, -ag'on, -chan"
+      ],
+      "togri_javob": "-dor, -ser, -bo, -ba",
+      "id": 321
+    },
+    {
+      "savol": "O'zbek till leksikasi o'z ichki imkoniyatlari asosida boyish manbasi noto'g'ri ko'rsatilgan qatorni toping.",
+      "variantlar": [
+        "ilgari qo'llanilib, keyin iste'moldan chiqib ketgan so'zlardan yangi tushunchalarni ifodalash uchun foydalanish",
+        "yasovchi qo'shimchalar yordamida yangi so'z yasash",
+        "dialektal so'zlarni faollashtirish",
+        "ma'lum zarurat tufayli yangi tushunchani ifodalovchi o'z tilimizning ichki imkoniyatlari asosida ifodalab bo'lmagandagina tashqi manbalarga murojaat qilish"
+      ],
+      "togri_javob": "ma'lum zarurat tufayli yangi tushunchani ifodalovchi o'z tilimizning ichki imkoniyatlari asosida ifodalab bo'lmagandagina tashqi manbalarga murojaat qilish",
+      "id": 322
+    },
+    {
+      "savol": "Arab tilidan o'zlashgan so'zlar qatorini toping.",
+      "variantlar": [
+        "saodat, taxt",
+        "a'lo, she'r",
+        "karaxt, badjahl",
+        "sur'at, obyekt"
+      ],
+      "togri_javob": "a'lo, she'r",
+      "id": 323
+    },
+    {
+      "savol": "Qulog'idan kun ko'rinadi iborasi qanday ma'noni anglatadi?",
+      "variantlar": [
+        "xursand",
+        "g'iybatchi",
+        "juda ozg'in",
+        "eshitganini tezda birovga yetkazuvchi"
+      ],
+      "togri_javob": "juda ozg'in",
+      "id": 324
+    },
+    {
+      "savol": "Ibora qo'llanmagan gapni aniqlang.",
+      "variantlar": [
+        "Tengqurlarim ichida yuzim yorug' bo'ldi.",
+        "Tilga ixtiyorsiz - elga e'tiborsiz.",
+        "Uni qo'lga oluvchi kishilarimiz nihoyatda pixini yorgan bo'lmog'i shart.",
+        "Kishilikning dushmanlari yer bilan yakson bo'lur."
+      ],
+      "togri_javob": "Tilga ixtiyorsiz - elga e'tiborsiz.",
+      "id": 325
+    },
+    {
+      "savol": "Qaysi qatorda paronimlar berilgan?",
+      "variantlar": [
+        "obro'-obro'y",
+        "kabutar-kaptar",
+        "a'yon-ayon",
+        "a'zo-azo"
+      ],
+      "togri_javob": "a'yon-ayon",
+      "id": 326
+    },
+    {
+      "savol": "Baland oxurdan yem yemoq iborasining ma'nosi qaysi javobda to'g'ri ko'rsatilgan?",
+      "variantlar": [
+        "boquvi zo'r bo'lmoq",
+        "o'ta takabbur bo'lmoq",
+        "hayot darajasi, maishati yuqori bo'lmoq",
+        "katta maqsad sari intilmoq"
+      ],
+      "togri_javob": "hayot darajasi, maishati yuqori bo'lmoq",
+      "id": 327
+    },
+    {
+      "savol": "Qaysi javobda faqat shakldosh so'zlar qayd etilgan?",
+      "variantlar": [
+        "savdo, rux, pilla",
+        "oqibat, rasta, savat",
+        "soch, baho, sayoz",
+        "sado, palata, rasta"
+      ],
+      "togri_javob": "savdo, rux, pilla",
+      "id": 328
+    },
+    {
+      "savol": "Ortmoq so'zi qaysi gapda ko'chma ma'noda qo'llangan?",
+      "variantlar": [
+        "Mehnatdan do'st ortar, g'iybatdan dushman.",
+        "Toza suvga bo'lgan ehtiyoj kundan kunga ortib bormoqda.",
+        "Qalay, novvoylikdan bir nima ortdimi?",
+        "Xarajatdan ancha pul ortib qoldi."
+      ],
+      "togri_javob": "Toza suvga bo'lgan ehtiyoj kundan kunga ortib bormoqda.",
+      "id": 329
+    },
+    {
+      "savol": "Bir turkum doirasidagi shakldosh so'zlar qaysi javobda keltirilgan?",
+      "variantlar": [
+        "yoz, palla, rasta",
+        "palata, soch, nor",
+        "oq, savdo, oqibat",
+        "savag'ich, sandal, palla"
+      ],
+      "togri_javob": "savag'ich, sandal, palla",
+      "id": 330
+    },
+    {
+      "savol": "Qo'yi mingga yetdi iborasining ma'nodoshini toping.",
+      "variantlar": [
+        "boyib ketmoq",
+        "behad sevinmoq",
+        "maqsadiga erishmoq",
+        "o'zligini unutmoq"
+      ],
+      "togri_javob": "behad sevinmoq",
+      "id": 331
+    },
+    {
+      "savol": "Quyidagi qaysi birliklarning shakliy ifodasi bilan mazmuni o'rtasida bog'liqlik yo'q?",
+      "variantlar": [
+        "ibora",
+        "tasviriy ifoda",
+        "so'z birikmasi",
+        "ibora va tasviriy ifoda"
+      ],
+      "togri_javob": "ibora",
+      "id": 332
+    },
+    {
+      "savol": "Lug'at turlarining qaysi birida davlat so'zi \"Davlat - jamiyatni qonun kuchi bilan boshqaruvchi tashkilot\" tarzida ifodalanishi mumkin?",
+      "variantlar": [
+        "imlo lug'atida",
+        "izohli lug'atda",
+        "tarjima lug'atida",
+        "sinonim (ma'nodosh) so'zlar lug'atida"
+      ],
+      "togri_javob": "izohli lug'atda",
+      "id": 333
+    },
+    {
+      "savol": "Bahr so'zi qaysi gapda tug'yon, ma'nodosh bo'lib kelgan?",
+      "variantlar": [
+        "Terdi san'at bahrining qimmatbaho injusidan.",
+        "Buloqlarda qaynadi g'azabning bahri.",
+        "Yigitlar taltayar qizlar bahrida.",
+        "Bir yoningda Sevanday bahr, Misoli bulutlar ichida qamar."
+      ],
+      "togri_javob": "Buloqlarda qaynadi g'azabning bahri.",
+      "id": 334
+    },
+    {
+      "savol": "Sel so'zi qaysi gapda ko'chma ma'noda qo'llanmagan?",
+      "variantlar": [
+        "Har qanday go'sht tuzlanganda, seli chiqib ketadi.",
+        "Quyoshning seliga miriqib cho'milgan yam-yashil dala barq uradi.",
+        "Elmurod shunday o'ylar selida g'arq bo'lib, uyqusi qochdi.",
+        "Barcha gaplarda sel so'zi ko'chma ma'noda qo'llangan."
+      ],
+      "togri_javob": "Har qanday go'sht tuzlanganda, seli chiqib ketadi.",
+      "id": 335
+    },
+    {
+      "savol": "yumshoq non, yumshoq ovoz, yumshoq gapirmoq birikuvlaridagi yumshoq so'zi qaysi qatorda to'g'ri izohlangan?",
+      "variantlar": [
+        "bir so'zning turli ma'nolari",
+        "bir xil shakldagi uchta so'z",
+        "bir xil ma'nodagi uchta so'z",
+        "o'zaro paronim so'zlar"
+      ],
+      "togri_javob": "bir so'zning turli ma'nolari",
+      "id": 336
+    },
+    {
+      "savol": "Kasbiy atamalar berilgan qatorni toping.",
+      "variantlar": [
+        "qo'shish, kvadrat, ot, fe'l",
+        "andava, sog'moq, yigirmoq",
+        "hikoya, qissa, roman",
+        "milod, kalendar, kurtak"
+      ],
+      "togri_javob": "andava, sog'moq, yigirmoq",
+      "id": 337
+    },
+    {
+      "savol": "Tuyg'un so'zining ma'nodoshi qaysi javobda to'g'ri berilgan?",
+      "variantlar": [
+        "masrur",
+        "sezgir",
+        "aniq",
+        "mos"
+      ],
+      "togri_javob": "sezgir",
+      "id": 338
+    },
+    {
+      "savol": "Chapdast so'zining ma'nodoshi qaysi javobda to'g'ri berilgan?",
+      "variantlar": [
+        "chaqqon",
+        "chapaqay",
+        "chapani",
+        "chaparosta"
+      ],
+      "togri_javob": "chaqqon",
+      "id": 339
+    },
+    {
+      "savol": "Xilqat so'zining ma'nosi qaysi javobda to'g'ri izohlangan?",
+      "variantlar": [
+        "biror narsaning yig'indisi",
+        "biror bir hukmdor qo'l ostidagi mamlakat",
+        "yaratilish, bunyodga kelish",
+        "sirli, mavhum"
+      ],
+      "togri_javob": "yaratilish, bunyodga kelish",
+      "id": 340
+    },
+    {
+      "savol": "Qaysi javobda ma'nodosh so'zlar to'g'ri berilgan?",
+      "variantlar": [
+        "ataylab, jo'rttaga, azza-bazza",
+        "subut, burd, tob",
+        "sevinch, surur, huzur",
+        "jang, muhoraba, qutqu"
+      ],
+      "togri_javob": "ataylab, jo'rttaga, azza-bazza",
+      "id": 341
+    },
+    {
+      "savol": "Qishloqning husniga husn qo'shgan qaddi raso teraklar tik qomatlarini mag'rur ko'rsatib turadi. Ushbu gapda shakl va ma'no munosabatiga ko'ra qanday so'zlar ishtirok etgan?",
+      "variantlar": [
+        "ma'nodosh",
+        "shakldosh",
+        "paronim",
+        "ma'nodosh va shakldosh so'zlar"
+      ],
+      "togri_javob": "ma'nodosh",
+      "id": 342
+    },
+    {
+      "savol": "Qaysi qatordagi gapda paronimlarni qo'llash bilan bog'liq xato mavjud emas?",
+      "variantlar": [
+        "Olisdagi qarindoshdan yaqindagi yot yaxshi.",
+        "Mashhur bog'bon Darvesh hoji shaftoli, olhirot ko'chatlarini o'tkazdi.",
+        "Salimning gapi borgan sari unga ko'proq nasha qilar edi.",
+        "Davraga dutor, tambur, g'ijjak, nay doira ko'tarib mashshoqlar kirib keldi."
+      ],
+      "togri_javob": "Olisdagi qarindoshdan yaqindagi yot yaxshi.",
+      "id": 343
+    },
+    {
+      "savol": "Menga sen bo'lmasang, jon hojat ermas, Bihishtu huru rizvon hojat ermas. Atoyining mazkur baytida so'zlarning shakl va ma'no munosabatiga ko'ra qaysi turi qo'llangan?",
+      "variantlar": [
+        "ko'p ma'noli so'zlar",
+        "ma'nodosh so'zlar",
+        "takroriy so'zlar",
+        "zid so'zlar"
+      ],
+      "togri_javob": "ma'nodosh so'zlar",
+      "id": 344
+    },
+    {
+      "savol": "Meni men istagan o'z suhbatig'a arjumand etmas, Meni istar kishining suhbatin ko'nglum pisand etmas. Navoiyning ushbu baytidagi arjumand so'zining ma'nodoshi qaysi javobda berilgan?",
+      "variantlar": [
+        "munosib, tanlangan",
+        "ixtiyoriy",
+        "aziz, loyiq",
+        "orzu qilingan"
+      ],
+      "togri_javob": "aziz, loyiq",
+      "id": 345
+    },
+    {
+      "savol": "Chokar hazilga, zarofatga o'ch yigit edi. (S.Siyoyev) Berilgan gapdagi zarofat so'zining ma'nodoshini toping.",
+      "variantlar": [
+        "hozirjavoblik",
+        "fahm-farosat",
+        "chiroyli gaplar",
+        "maqol"
+      ],
+      "togri_javob": "hozirjavoblik",
+      "id": 346
+    },
+    {
+      "savol": "Qaysi gapda so'z qo'llash bilan bog'liq xatolik mavjud?",
+      "variantlar": [
+        "Erta bahorda o'n tup mevali daraxt ko'chati o'tqazdik.",
+        "Otabek ham istehzoli tabassum orasida Homidga ko'z qirini tashladi.",
+        "Yo'lchi mashaqqatlar, qiyinchiliklar ichida bo'lsa ham, faqir hayotning uch yilini Mirzakarimboy eshigida o'tqazdi.",
+        "Quyosh hamal yulduzlar burjiga o'tishi bilan kunlar isiy boshladi."
+      ],
+      "togri_javob": "Yo'lchi mashaqqatlar, qiyinchiliklar ichida bo'lsa ham, faqir hayotning uch yilini Mirzakarimboy eshigida o'tqazdi.",
+      "id": 347
+    },
+    {
+      "savol": "E'timod so'zining lug'aviy ma'nosi qaysi javobda ko'rsatilgan?",
+      "variantlar": [
+        "ishonch yorlig'i",
+        "ishonch",
+        "hurmat",
+        "samimiyat"
+      ],
+      "togri_javob": "ishonch",
+      "id": 348
+    },
+    {
+      "savol": "Qaysi gapdagi barcha so'zlarning asosi omonim xarakterga ega?",
+      "variantlar": [
+        "Boshingga qilich kelsa ham, rost so'zla.",
+        "Karam qil, buncha kuydirma meni.",
+        "Birovga ishonib yashamang zinhor.",
+        "Do'stim uloqda yutdi."
+      ],
+      "togri_javob": "Do'stim uloqda yutdi.",
+      "id": 349
+    },
+    {
+      "savol": "Qo'shib yozish qoidasiga muvofiq kelmaydigan javobni toping.",
+      "variantlar": [
+        "birinchi qismi sifat, ikkinchi qismi atoqli ot bo'lgan geografik nomlar qo'shib yoziladi",
+        "keyingi qismi turdosh ot yoki obod so'zi bilan ifodalangan geografik nomlar qo'shib yoziladi",
+        "bop, rang, baxsh kabi so'zlar yordamida yasalgan qo'shma so'zlar qo'shib yoziladi",
+        "bir tushunchani bildiradigan va bir bosh urg'u bilan aytiladigan qo'shma so'zlar qo'shib yoziladi"
+      ],
+      "togri_javob": "birinchi qismi sifat, ikkinchi qismi atoqli ot bo'lgan geografik nomlar qo'shib yoziladi",
+      "id": 350
+    },
+    {
+      "savol": "Urish so'zining paronimi bilan antonim bo'la oladigan so'zni aniqlang.",
+      "variantlar": [
+        "bosqin",
+        "osoyishta",
+        "tinchlik",
+        "do'pposlash"
+      ],
+      "togri_javob": "tinchlik",
+      "id": 351
+    },
+    {
+      "savol": "Oyog'ingniz yugursa, maqsadingizga yetkazadi, tilingiz yugursa, boshingizga falokat keltiradi. Ushbu gapda ajratib ko'rsatilgan so'z ma'nosi qaysi usulda ko'chgan?",
+      "variantlar": [
+        "metafora",
+        "metonimiya",
+        "sinekdoxa",
+        "vazifadoshlik"
+      ],
+      "togri_javob": "sinekdoxa",
+      "id": 352
+    },
+    {
+      "savol": "Qaysi qatordagi xatolik paronimlarni qo'llash bilan bo'g'liq xatolik emas?",
+      "variantlar": [
+        "Lahim go'shtlarni ajratib oldi va rastaga terib sota boshladi.",
+        "To'nning adibini chiroyli qilib tikdi va onasiga ko'rsatdi",
+        "Ta'magir odamlar hayotda faqat o'zini o'ylab yashaydi.",
+        "Qanday aytilishidan qat'i nazar bir xil yoziladi."
+      ],
+      "togri_javob": "Ta'magir odamlar hayotda faqat o'zini o'ylab yashaydi.",
+      "id": 353
+    },
+    {
+      "savol": "Abdulla Qahhor qalami bilan ming-minglab o'quvchilari, ixlosmandlari, shogirdlari yuragiga chiroq yoqib ketdi. Berilgan gapda ostiga chizilgan so'zda qaysi usulda ma'no ko'chgan?",
+      "variantlar": [
+        "vazifadoshlik",
+        "metafora",
+        "metonimiya",
+        "sinekdoxa"
+      ],
+      "togri_javob": "vazifadoshlik",
+      "id": 354
+    },
+    {
+      "savol": "Ona zamin qish uyqusidan uyg'ondi. Ushbu gapda ma'no ko'chishining qaysi turi kuzatiladi?",
+      "variantlar": [
+        "metonimiya",
+        "sinekdoxa",
+        "vazifadoshlik",
+        "metafora"
+      ],
+      "togri_javob": "metafora",
+      "id": 355
+    },
+    {
+      "savol": "Qaysi gap tarkibida imloviy jihatdan notog'ri yozilgan so'z mavjud?",
+      "variantlar": [
+        "Bu asarni keng ommaga tatbiq etish uchun juda ko'p yelib-yugurdi.",
+        "Bunday yangicha fikrlashni hozirda hayotning o'zi taqozo etmoqda.",
+        "Yigitlarimiz o'z baynalmilal burchini bajarish uchun harbiy xizmatga olindi.",
+        "Anvar bu yerga xalloslab kirib keldi."
+      ],
+      "togri_javob": "Anvar bu yerga xalloslab kirib keldi.",
+      "id": 356
+    },
+    {
+      "savol": "Qaysi gapda paronimlarni qo'llash bilan bog'liq uslubiy xatolik mavjud?",
+      "variantlar": [
+        "Kech bo'lsa ham uyda yolg'iz qolgan onaizorini bir ko'rib ko'nglini xotirjam qilib ketishga ahd qildi.",
+        "Birozdan so'ng hamma tinchib, tashqaridan tanbur ovozi yangradi.",
+        "Yosh Mirzoning hushyorligi, topqirligiga qoyil qolgan Umarshayx ayonlariga qarab: \"Qilichni emas, aqlni ishga solmoq kerak\", − dedi.",
+        "O'tmish merosimizni o'rganishga, ota-bobolarimizning boy tajribalarini ko'zdan kechirishga azm qildi."
+      ],
+      "togri_javob": "Yosh Mirzoning hushyorligi, topqirligiga qoyil qolgan Umarshayx ayonlariga qarab: \"Qilichni emas, aqlni ishga solmoq kerak\", − dedi.",
+      "id": 357
+    },
+    {
+      "savol": "Quyidagi qaysi so'zlarda nuqtalar o'rniga jarangli sirg'aluvchi lab undoshi yoziladi? 1) a..zal; 2) a..tomobil; 3) sha..qat; 4) ta..tish; 5) a..g'on; 6) mu..affaqiyat",
+      "variantlar": [
+        "1, 2, 3, 4, 5, 6",
+        "2, 3, 6",
+        "2, 4, 6",
+        "2, 6"
+      ],
+      "togri_javob": "2, 6",
+      "id": 358
+    },
+    {
+      "savol": "Qaysi gapdagi so'zlar imlosida tovush o'zgarishining ikki turi sodir bo'lgan?",
+      "variantlar": [
+        "Xullas, ana shunaqa gaplar, odamlar to'rtburchak elektron narsa ichida yashashlari mumkin ekan.",
+        "Dangasa va yalqovlar hech qachon sanoqda bo'lmaydi.",
+        "O'z ko'nglingni ko'tarishning eng yaxshi yo'li kimningdir ko'nglini ko'tarishdir.",
+        "Haqiqat daraxtini toshga o'tqazganda ham qurimas."
+      ],
+      "togri_javob": "Xullas, ana shunaqa gaplar, odamlar to'rtburchak elektron narsa ichida yashashlari mumkin ekan.",
+      "id": 359
+    },
+    {
+      "savol": "Birinchi qismida faqat tor unli, ikkinchi qismida faqat keng unli qatnashgan qo'shma otni toping.",
+      "variantlar": [
+        "huzur-halovat",
+        "xushovoz",
+        "sirinsuxan",
+        "ildizpoya"
+      ],
+      "togri_javob": "ildizpoya",
+      "id": 360
+    },
+    {
+      "savol": "Imloviy jihatdan to'g'ri yozilgan so'zlar qatorini aniqlang.",
+      "variantlar": [
+        "sazavor, mulaqot",
+        "sozovor, muloqot",
+        "sazovor, muloqot",
+        "sazavar, muloqat"
+      ],
+      "togri_javob": "sazovor, muloqot",
+      "id": 361
+    },
+    {
+      "savol": "Quyidagi qaysi gapda vazifadoshlik asosida ma'nosi ko'chgan so'z ega vazifasida kelgan?",
+      "variantlar": [
+        "Stol oyog'i pishiq yog'ochdan qilingan.",
+        "Qozonning qulog'i qiyshayib qolgan ekan.",
+        "Bosh omon bo'lsa, do'ppi topiladi.",
+        "Rentgen apparati natijalarini kutyapmiz."
+      ],
+      "togri_javob": "Stol oyog'i pishiq yog'ochdan qilingan.",
+      "id": 362
+    },
+    {
+      "savol": "Quyidagi berilgan tez aytishlarning qaysi birida faqat til undoshlari va unlilar ishtirok etgan?",
+      "variantlar": [
+        "Soqi quritgan qoqi qoq quruq qoqi.",
+        "To'p-to'p ko'k koptok, har bir to'pda ko'p koptok.",
+        "Erkin ertagi ekin ekishni ertaga ertalab eplaydi.",
+        "Oqil oq olma oldi, oq olmani Oqil oldi."
+      ],
+      "togri_javob": "Soqi quritgan qoqi qoq quruq qoqi.",
+      "id": 363
+    },
+    {
+      "savol": "Keng unlilar o'rni almashtirilganda yangi so'z hosil bo'ladigan so'z ishtirok etgan gapni ko'rsating.",
+      "variantlar": [
+        "Bunday xulosaga kelishingizga nima majbur qildi?",
+        "Ko'chada devonaning ovozi goh-goh eshitilardi.",
+        "Xonadagi gullarni shamollatish uchun derazani ochdim.",
+        "Hammaning jahlini chiqargan bu bola Rahimjonning og'li − Salim."
+      ],
+      "togri_javob": "Hammaning jahlini chiqargan bu bola Rahimjonning og'li − Salim.",
+      "id": 364
+    },
+    {
+      "savol": "O'zak morfema nima?",
+      "variantlar": [
+        "So'zda albatta qatnashadigan va leksik ma'no anglatadigan morfema",
+        "Morfema-leksik ma'no anglatmaydi.",
+        "Morfema-shakl yasovchi.",
+        "Morfema so'z tuzishda qatnashmaydi."
+      ],
+      "togri_javob": "So'zda albatta qatnashadigan va leksik ma'no anglatadigan morfema",
+      "id": 365
+    },
+    {
+      "savol": "Affiksal morfema nima?",
+      "variantlar": [
+        "Mustaqil holda leksik ma'no anglatmay, so'zning leksik va grammatik ma'nolari shakllantirish uchun xizmat qiladigan morfema",
+        "Affiksal morfema-so'zning tub ma'nosi.",
+        "Affiksal morfema mustaqil holda leksik ma'no anglatadi.",
+        "Affiksal morfema yakka holda leksik ma'no anglatadigan, so'zning leksik va grammatik ma'nolari shakllantirish uchun xizmat qiladigan morfema"
+      ],
+      "togri_javob": "Mustaqil holda leksik ma'no anglatmay, so'zning leksik va grammatik ma'nolari shakllantirish uchun xizmat qiladigan morfema",
+      "id": 366
+    },
+    {
+      "savol": "Kelishiklarni xususiyatlarini qanday o'rganish maqsadga muvofiq?",
+      "variantlar": [
+        "Hamma javoblar to'g'ri",
+        "Kelishiklarning grammatik ma'nosi, so'roqlari.",
+        "Qo'shimchalari.",
+        "Gapdagi vazifasi"
+      ],
+      "togri_javob": "Hamma javoblar to'g'ri",
+      "id": 367
+    },
+    {
+      "savol": "Noto'g'ri yozilgan so'zlar qatorini toping.",
+      "variantlar": [
+        "valuta, inflatsiya, byudjet",
+        "abstrakt, aksioner, arbitr",
+        "burokrat, brooker, bisnez",
+        "litsenziya, shosse, kompensatsiya"
+      ],
+      "togri_javob": "burokrat, brooker, bisnez",
+      "id": 368
+    },
+    {
+      "savol": "Qo'shib yoziladigan so'zlarni toping. 1. Xush xabar. 2. Kichik Osiyo. 3. Oq qo'rg'on. 4. Sovuq mijoz. 5. Sher yurak. 6. Qay kuni. 7. Kundan kun.",
+      "variantlar": [
+        "2, 3, 5, 6, 7",
+        "1, 3, 4, 5",
+        "3, 4, 6, 7",
+        "1, 2, 5, 7"
+      ],
+      "togri_javob": "1, 3, 4, 5",
+      "id": 369
+    },
+    {
+      "savol": "Ko'zimdan yomg'irlar to'kilar tinmay... Ushbu gapda ma'no ko'chishining qaysi turi kuzatiladi?",
+      "variantlar": [
+        "metafora",
+        "sinekdoxa",
+        "vazifadoshlik",
+        "metonimiya"
+      ],
+      "togri_javob": "metafora",
+      "id": 370
+    },
+    {
+      "savol": "Xalq og'zaki ijodida mard yigitlar bo'ynidagi mas'uliyat ular ulg'aygan sari ortib borishi haqida ham to'xtab o'tilgan. Ushbu gapdagi nechta so'zda tovush tushish hodisasi ro'y bergan?",
+      "variantlar": [
+        "to'rtta",
+        "uchta",
+        "ikkita",
+        "beshta"
+      ],
+      "togri_javob": "uchta",
+      "id": 371
+    },
+    {
+      "savol": "Qo'shimcha qo'shilishi natijasida bir keng unlining ikkinchi bir keng unliga almashinishi kuzatilgan gapni toping.",
+      "variantlar": [
+        "Odamlar sening chiroyingga, kiygan kiyimingga qarab emas, balki qilgan ishingga qarab baho beradilar.",
+        "Mehnat qilsang, ko'nglingga yorug'lik tushadi.",
+        "Sovuqning shashti pasayib, quyosh yana nur sochdi.",
+        "Dangasa va yalqovlar hech qachon sanoqda bo'lmaydi."
+      ],
+      "togri_javob": "Dangasa va yalqovlar hech qachon sanoqda bo'lmaydi.",
+      "id": 372
+    },
+    {
+      "savol": "Qaysi juftlikdagi paronimlar ma'nosini farqlovchi undoshlar faqat ovoz va shovqinning ishtirokiga ko'ra farqlanadi?",
+      "variantlar": [
+        "tub-tup",
+        "yaroqli-yarog'li",
+        "afzal-abzal",
+        "xol-hol"
+      ],
+      "togri_javob": "tub-tup",
+      "id": 373
+    },
+    {
+      "savol": "Lablangan va lablanmagan unlilar yonma-yon kelgan so'z(lar)ni toping. 1) okean; 2) tabiat; 3) muallim; 4) material; 5) beaql",
+      "variantlar": [
+        "3",
+        "2, 4",
+        "1, 3, 4",
+        "1, 5"
+      ],
+      "togri_javob": "3",
+      "id": 374
+    },
+    {
+      "savol": "Qaysi so'zlarda u unlisi noto'g'ri qo'llangan? 1) unutmoq; 2) unumli; 3) unub-o'smoq; 4) umumiylik; 5) umum; 6) umurguzaron",
+      "variantlar": [
+        "3, 6",
+        "2, 3, 5",
+        "1, 2, 4, 6",
+        "3, 4"
+      ],
+      "togri_javob": "3, 6",
+      "id": 375
+    },
+    {
+      "savol": "Quyidagi qaysi so'zlar bo'g'iz undoshi bilan boshlanishi lozim? 1) ..arorat; 2) ..ijjalatmoq; 3) ..iylakorlik; 4) ..alfalik; 5) ..iyobon; 6) ..o'randa",
+      "variantlar": [
+        "1, 2, 3",
+        "4, 5, 6",
+        "2, 4, 6",
+        "1, 3, 5"
+      ],
+      "togri_javob": "1, 2, 3",
+      "id": 376
+    },
+    {
+      "savol": "Qaysi so'zda quyi keng unlidan so'ng shovqinli, jarangli undosh kelgan?",
+      "variantlar": [
+        "ozoda",
+        "o'g'il-qizlar",
+        "xontaxta",
+        "ota-onalar"
+      ],
+      "togri_javob": "ozoda",
+      "id": 377
+    },
+    {
+      "savol": "Keltirilgan gapda qo'llangan tovush o'zgarishlarining soni va turi to'g'ri berilgan javobni toping. Hadisi sharifda shunday deyilgan: \"Odamlarga nisbatan yomonligingni to'xtat, shu o'zingga sadaqa bo'ladi\".",
+      "variantlar": [
+        "2 ta tovush ortishi, 1 ta tovush tushishi",
+        "1 ta tovush ortishi, 1 ta tovush almashishi",
+        "1 ta tovush ortishi, 2 ta tovush almashishi",
+        "2 ta tovush ortishi, 1 ta tovush almashishi"
+      ],
+      "togri_javob": "2 ta tovush ortishi, 1 ta tovush almashishi",
+      "id": 378
+    },
+    {
+      "savol": "Qipchoq lahjasiga oid so'zlarni toping.",
+      "variantlar": [
+        "yozutti, boravuza",
+        "kechog'i, onglar",
+        "inak, shoti",
+        "duz, go'rmak"
+      ],
+      "togri_javob": "kechog'i, onglar",
+      "id": 379
+    },
+    {
+      "savol": "Eski turkiy til davriga oid ko'kramak so'zining ma'nosi to'g'ri berilgan javobni toping.",
+      "variantlar": [
+        "ko'karmoq",
+        "na'ra tortmoq",
+        "ko'paymoq",
+        "kasal bo'lmoq"
+      ],
+      "togri_javob": "na'ra tortmoq",
+      "id": 380
+    },
+    {
+      "savol": "Jalil qo'yin cho'ntagidan gazetaga o'ralgan pulni olib sanamoqchi edi, yamoqchi urishib berdi. Ushbu gapda fonetik o'zgarishga uchragan so'zlar sonini aniqlang.",
+      "variantlar": [
+        "2 ta",
+        "4 ta",
+        "3 ta",
+        "5 ta"
+      ],
+      "togri_javob": "3 ta",
+      "id": 381
+    },
+    {
+      "savol": "Qaysi so'z tarkibida ham qator, ham qo'sh undoshlar mavjud?",
+      "variantlar": [
+        "metall",
+        "sportchi",
+        "issiqqa",
+        "kilogramm"
+      ],
+      "togri_javob": "kilogramm",
+      "id": 382
+    },
+    {
+      "savol": "Unlilar qo'shaloq holda kelgan qo'sh undoshli tub so'zni aniqlang.",
+      "variantlar": [
+        "taalluqli",
+        "inshoot",
+        "raund",
+        "taassuf"
+      ],
+      "togri_javob": "taassuf",
+      "id": 383
+    },
+    {
+      "savol": "Qaysi so'zdagi barcha undoshlar jarangli til undoshlari sanaladi.",
+      "variantlar": [
+        "bambuk",
+        "g'amgin",
+        "jarayon",
+        "dabir"
+      ],
+      "togri_javob": "jarayon",
+      "id": 384
+    },
+    {
+      "savol": "Ochiq bo'g'inida chuqur til orqa, jarangli undosh qo'llangan yasama so'zni aniqlang.",
+      "variantlar": [
+        "serg'alva",
+        "qaramlik",
+        "beg'araz",
+        "xavotir"
+      ],
+      "togri_javob": "beg'araz",
+      "id": 385
+    },
+    {
+      "savol": "\"A\" unlisi qachon cho'ziq talaffuz qilinadi?",
+      "variantlar": [
+        "chuqur til orqa q, g', x undoshlaridan so'ng kelganda",
+        "\"o\" ga moyil aytilsa, a yozilganda",
+        "tutuq belgisi ta'sirida",
+        "tutuq belgisidan oldin kelganda va qo'shaloq qo'llanganda"
+      ],
+      "togri_javob": "tutuq belgisidan oldin kelganda va qo'shaloq qo'llanganda",
+      "id": 386
+    },
+    {
+      "savol": "\"M\" tovushining fiziologik tomoni to'g'ri berilgan qatorni toping.",
+      "variantlar": [
+        "jarangli undosh",
+        "lablarning bir-biriga tegishi va o'pkadan chiqayotgan havoning bu to'siqdan portlab chiqishi",
+        "jarangli, lab undoshi",
+        "jarangli, portlovchi, lab undoshi"
+      ],
+      "togri_javob": "lablarning bir-biriga tegishi va o'pkadan chiqayotgan havoning bu to'siqdan portlab chiqishi",
+      "id": 387
+    },
+    {
+      "savol": "l, n tovushlari qaysi jihatdan bir guruhga mansub emas?",
+      "variantlar": [
+        "sirg'aluvchi undoshlar",
+        "jarangli undoshlar",
+        "til oldi undoshlari",
+        "jarangli va til oldi undoshlari"
+      ],
+      "togri_javob": "sirg'aluvchi undoshlar",
+      "id": 388
+    },
+    {
+      "savol": "Yashash uchun foydali mehnat qilish kerakligini anglab yetish insonlikning birinchi shartidir. Berilgan gapdagi qo'shimcha qo'shish natijasida tovush o'zgarishi vujudga kelgan so'zlar miqdorini aniqlang",
+      "variantlar": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "togri_javob": "3",
+      "id": 389
+    },
+    {
+      "savol": "Jarangli jufti mavjud bo'lgan til oldi undoshlarini aniqlang.",
+      "variantlar": [
+        "b, n, y",
+        "s, sh, ch",
+        "x, h, q",
+        "m, r, n"
+      ],
+      "togri_javob": "s, sh, ch",
+      "id": 390
+    },
+    {
+      "savol": "Tarkibida sirg'aluvchi va portlovchi tovushlar qator kelgan so'z qatnashmagan gapni toping.",
+      "variantlar": [
+        "Chin do'stlikka hasad begonadir.",
+        "Farovonlik istasang, baxtli bo'lganingda ham do'st-yor orttir.",
+        "Dono bolmoq uchun bilimsizdan ham o'rganmoq kerak.",
+        "Yozuv har bir xalqning ma'naviy boyligi, yuksak madaniyatga erishganligining o'ziga xos ko'rinishi sanaladi."
+      ],
+      "togri_javob": "Chin do'stlikka hasad begonadir.",
+      "id": 391
+    },
+    {
+      "savol": "Urg'u ma'no farqlash vazafasini bajargan so'zlarni belgilang? 1) yangi; 2) toza; 3) aytuvchi; 4) qurilma; 5) moslama; 6) gullar.",
+      "variantlar": [
+        "barcha so'zlarda",
+        "1, 2, 5, 6",
+        "1, 3, 5, 6",
+        "1, 2, 3, 4, 5"
+      ],
+      "togri_javob": "1, 2, 5, 6",
+      "id": 392
+    },
+    {
+      "savol": "dengiz so'zi tarkibida qanday til undosh tovushlar mavjud?",
+      "variantlar": [
+        "2 ta til oldi, 1 ta til orqa undoshlari",
+        "3 ta til oldi, 1 ta til orqa undoshlari",
+        "3 ta til oldi, 1 ta til o'rta undoshlari",
+        "2 ta til oldi, 1 ta til o'rta undoshlari"
+      ],
+      "togri_javob": "2 ta til oldi, 1 ta til orqa undoshlari",
+      "id": 393
+    },
+    {
+      "savol": "Qaysi so'z asosida yuqori tor unlidan so'ng jarangli, sirg'aluvchi undosh kelgan?",
+      "variantlar": [
+        "muqaddas",
+        "kezmoq",
+        "qizlarjon",
+        "o'qituvchi"
+      ],
+      "togri_javob": "qizlarjon",
+      "id": 394
+    },
+    {
+      "savol": "Jarangsiz jufti mavjud bo'lgan til oldi undoshlarini aniqlang.",
+      "variantlar": [
+        "l, m, r, n",
+        "d, z, j",
+        "x, y, h",
+        "r, l, n"
+      ],
+      "togri_javob": "d, z, j",
+      "id": 395
+    },
+    {
+      "savol": "Qaysi so'zdagi bir quyi keng unli o'rnida boshqasi qo'llanganda so'z ma'nosi farqlanadi?",
+      "variantlar": [
+        "taqa",
+        "siqim",
+        "soliq",
+        "xam"
+      ],
+      "togri_javob": "xam",
+      "id": 396
+    },
+    {
+      "savol": "Qaysi qatordagi so'zlarda til oldi undosh tovushlari qo'llangan?",
+      "variantlar": [
+        "xohish, simbul",
+        "dada, shinni",
+        "qoqi, handasa",
+        "bobo, joja"
+      ],
+      "togri_javob": "dada, shinni",
+      "id": 397
+    },
+    {
+      "savol": "b va k undoshlari qaysi xususiyatiga ko'ra bir guruhga mansub bo'ladi?",
+      "variantlar": [
+        "lab yoki tish undoshlariga mansubligiga ko'ra",
+        "jarangli yoki jarangsizligiga ko'ra",
+        "tilning qayerida paydo bo'lishiga ko'ra",
+        "portlovchi yoki sirg'aluvchiligiga ko'ra"
+      ],
+      "togri_javob": "portlovchi yoki sirg'aluvchiligiga ko'ra",
+      "id": 398
+    },
+    {
+      "savol": "Portlovchi undoshlar yonma-yon kelgan so'zni toping.",
+      "variantlar": [
+        "qing'ir",
+        "soxtalik",
+        "iqtisod",
+        "hamfikr"
+      ],
+      "togri_javob": "soxtalik",
+      "id": 399
+    },
+    {
+      "savol": "Qaysi so'z tarkibida portlovchi undosh mavjud?",
+      "variantlar": [
+        "yuzsiz",
+        "vositasiz",
+        "osha",
+        "foizsiz"
+      ],
+      "togri_javob": "vositasiz",
+      "id": 400
+    },
+    {
+      "savol": "Qaysi qatorda lab undoshlari berilgan?",
+      "variantlar": [
+        "b, ng",
+        "r, s",
+        "k, q",
+        "p, v"
+      ],
+      "togri_javob": "p, v",
+      "id": 401
+    },
+    {
+      "savol": "Berilgan jarangli undoshlarning qaysilari sirg'aluvchiga mansub emas?",
+      "variantlar": [
+        "j, u",
+        "m, n",
+        "x, g",
+        "p, v"
+      ],
+      "togri_javob": "m, n",
+      "id": 402
+    },
+    {
+      "savol": "Undoshlar ovozning ishtirokiga ko'ra qanday bo'linadi?",
+      "variantlar": [
+        "sof va qorishiq",
+        "sonorlilar va shovqinlilar",
+        "portlovchilar va sirg'aluvchilar",
+        "jarangli va jarangsiz"
+      ],
+      "togri_javob": "sonorlilar va shovqinlilar",
+      "id": 403
+    },
+    {
+      "savol": "Undoshlar aytilishiga ko'ra qanday bo'linadi?",
+      "variantlar": [
+        "sof va qorishiq",
+        "sonorlilar va shovqinlilar",
+        "portlovchilar va sirg'aluvchilar",
+        "jarangli va jarangsiz"
+      ],
+      "togri_javob": "portlovchilar va sirg'aluvchilar",
+      "id": 404
+    },
+    {
+      "savol": "Shakl yasovchi qo'shimcha vazifasida qaysi undoshlar qo'liana oladi?",
+      "variantlar": [
+        "v, p, z, d",
+        "y, ch, k, z",
+        "sh, t, y, b",
+        "r, v, k, g"
+      ],
+      "togri_javob": "sh, t, y, b",
+      "id": 405
+    },
+    {
+      "savol": "Qaysi gapda qo'shimcha qo'llash bilan bog'liq xato bor?",
+      "variantlar": [
+        "Soddalik go'zallikning birinchi va zarur shartidir.",
+        "Yaxshi va xayirli ishning birortasini kichik sanamang, suv so'ragan kishining idishiga chelakdan suv quyib berish bilan bo'lsa-da, ezgulik qiling.",
+        "Aniqlik, ravshanlik, ohangdorlik - mana go'zallik qanday yuzaga keladi.",
+        "Sovuq mijozlik kishilar o'rikni asal bilan yeyishlari kerak. O'rik suvi tashnalikni qondiradi."
+      ],
+      "togri_javob": "Sovuq mijozlik kishilar o'rikni asal bilan yeyishlari kerak. O'rik suvi tashnalikni qondiradi.",
+      "id": 406
+    },
+    {
+      "savol": "Beshovlon kuldirishni amallashgan. Ushbu gapdagi qo'shimchalardan nechtasi boshqa so'zlarga qo'shilib fonetik hodisaga sabab bo'lishi mumkin?",
+      "variantlar": [
+        "2 tasi",
+        "4 tasi",
+        "6 tasi",
+        "7 tasi"
+      ],
+      "togri_javob": "6 tasi",
+      "id": 407
+    },
+    {
+      "savol": "Qaysi qatorda fonetik hodisalar soni nisbatan ko'proq?",
+      "variantlar": [
+        "O'sha kun men mast edim, Mast edim, menmas edim.",
+        "Bu olamning jumbog'i ko'p, Bu olamning so'rog'i ko'p.",
+        "Olamda yolg'izim, unutma bir so'zim, Sening-la men faqat qirolichaman.",
+        "Yuragida bormi deya tugun, Qaydaligim so'rarmikan deb."
+      ],
+      "togri_javob": "Yuragida bormi deya tugun, Qaydaligim so'rarmikan deb.",
+      "id": 408
+    },
+    {
+      "savol": "Qaysi qatordagi so'zlarda bo'g'iz tovushi qo'yiladi?",
+      "variantlar": [
+        "Kambag'alning ba...ti boyning ta...tini yiqitar.",
+        "...alqqa suyansang bo'lasan, ...alqdan chiqsang o'lasan.",
+        "Barvaqt qilingan ...arakat, ...osilga berar barakat.",
+        "Yer - ...azina, suv - gav...ar"
+      ],
+      "togri_javob": "Barvaqt qilingan ...arakat, ...osilga berar barakat.",
+      "id": 409
+    },
+    {
+      "savol": "Quyidagi so'zlarning qaysi biri alifbo tartibida yozilgan?",
+      "variantlar": [
+        "Anor, anjir, bog', bug'doy, bahor,",
+        "Kuz, paxta, dala, yoz, zavod, Kattaqo'rg'on",
+        "Mashina, nok, teploxod, sholi, charos",
+        "Agranom, agrotexnika, agent, telegraf, ekskavator"
+      ],
+      "togri_javob": "Mashina, nok, teploxod, sholi, charos",
+      "id": 410
+    },
+    {
+      "savol": "Qaysi gapda ng harf birikmasi ikki tovushni ifodalayapti?",
+      "variantlar": [
+        "Birlashgan kuch yengilmas",
+        "Ochiq derazadan mayin long shabadasi esadi",
+        "Baxt yulduzimiz yongani-yongan",
+        "Bog'lar rang-barang gullardan ko'ylak kiydi"
+      ],
+      "togri_javob": "Baxt yulduzimiz yongani-yongan",
+      "id": 411
+    },
+    {
+      "savol": "Qaysi so'zlar xato yozilgan?",
+      "variantlar": [
+        "mudofaa, taassurot, mutolaa, taajjub",
+        "taalluq, matbaa, badiiy, tabiiy",
+        "Lutfiy, fanniy, juz'iy",
+        "manfat, minn'at, taq'ib, tabbiy"
+      ],
+      "togri_javob": "manfat, minn'at, taq'ib, tabbiy",
+      "id": 412
+    },
+    {
+      "savol": "Qaysi so'z oxiridagi qo'sh undosh bittasi aytilsa ham, ikki undosh yoziladi?",
+      "variantlar": [
+        "metall, kilovatt, kongress",
+        "matreal, diagnoz, million",
+        "Toshkent, go'sht, do'st",
+        "kilogramm, avgust, navbat"
+      ],
+      "togri_javob": "metall, kilovatt, kongress",
+      "id": 413
+    },
+    {
+      "savol": "Quyidagi so'zlarning qaysi birida tutuq belgisi qo'yiladi?",
+      "variantlar": [
+        "mo'jiza",
+        "mo'tadil",
+        "mo'tabar",
+        "ma'naviyat"
+      ],
+      "togri_javob": "ma'naviyat",
+      "id": 414
+    },
+    {
+      "savol": "Qaysi qatorda qo'sh undosh xato qo'llangan?",
+      "variantlar": [
+        "Qattiq, tilla, yo'lladi",
+        "Essiz, tilli, tillik",
+        "Medalli, silla, ushshoq",
+        "Tabbiy, tozza, bemazza"
+      ],
+      "togri_javob": "Tabbiy, tozza, bemazza",
+      "id": 415
+    },
+    {
+      "savol": "Qo'sh undosh qo'llangan o'zbekcha so'zlarni toping.",
+      "variantlar": [
+        "taajjub, taassurot, muallim, mudarris",
+        "izzat, matbaa, mutolaa, qissa",
+        "o'ttiz, ikki, ellik, chappa, to'qqiz",
+        "sakkiz, qissa, naqqosh, kassa"
+      ],
+      "togri_javob": "o'ttiz, ikki, ellik, chappa, to'qqiz",
+      "id": 416
+    },
+    {
+      "savol": "Qaysi gap tarkibida tovush tushishi hodisasi sodir bo'lgan?",
+      "variantlar": [
+        "Ustoz jabri afzal ota mehridan - Inson anglab yetgan buyuk haqiqat.",
+        "O'ynab gapirsang ham, o'ylab gapir.",
+        "Biz gulning nafisligini, suvning zilolligini, oppoq tonglarning go'zalligini, oydin tunlarning zavqbaxshligini bilamiz-u, nima uchunligini chuqur sezavermaymiz.",
+        "Ko'ngilda til jarohati bitmas. Anga hech nima marham yerini tutmas."
+      ],
+      "togri_javob": "O'ynab gapirsang ham, o'ylab gapir.",
+      "id": 417
+    },
+    {
+      "savol": "Qaysi bir so'z chiziqcha bilan yoziladi?",
+      "variantlar": [
+        "orom (baxsh)",
+        "har (kun)",
+        "bodom (qovoq)",
+        "omon (eson)"
+      ],
+      "togri_javob": "omon (eson)",
+      "id": 418
+    },
+    {
+      "savol": "Qaysi gap tarkibida qo'shma va juft so'zlar bor?",
+      "variantlar": [
+        "Oqtosh mevazor bog'-rog'larga aylandi.",
+        "Urushning azob-uqubatlarini tortgan Ikromjon boshliqning gapiga ko'navermadi, ishga kirishib ketdi.",
+        "Bitta bulbul qanchadan-qancha odamning ko'nglini shod qiladi.",
+        "Ota-onangni naqadar e'zozlasang, do'st-yorga ham shunday oqibatda bo'l."
+      ],
+      "togri_javob": "Oqtosh mevazor bog'-rog'larga aylandi.",
+      "id": 419
+    },
+    {
+      "savol": "Qo'sh undoshlarning biri tushirilganda, so'z ma'nosi o'zgaradigan qatorni belgilang.",
+      "variantlar": [
+        "ushshoq, sodda, qattiq",
+        "himmat, quvvat, illat",
+        "issiq, chaqqon, pilla",
+        "tilla, xullas, achchiq"
+      ],
+      "togri_javob": "ushshoq, sodda, qattiq",
+      "id": 420
+    },
+    {
+      "savol": "... umumiylik - xususiylik, imkoniyat - voqelik, mohiyat - hodisa zidlanishini o'zida namoyon etib, bir-biriga zidlanadi va bunday zidlanish har bir til sathlariga xos birliklarning nomlanishida ham o'z ifodasini topadi.",
+      "variantlar": [
+        "Tovush va fonema",
+        "Til va nutq",
+        "Tirik til va o'lik til",
+        "Til va fan"
+      ],
+      "togri_javob": "Til va nutq",
+      "id": 421
+    },
+    {
+      "savol": "Hali voqelanmagan imkoniyat tarzidagi, ma'lum jamiyat a'zolari uchun barobar xizmat qiluvchi ijtimoiy-ruhiy aloqa vositasi -",
+      "variantlar": [
+        "nutq",
+        "til",
+        "axborot",
+        "bilim"
+      ],
+      "togri_javob": "til",
+      "id": 422
+    },
+    {
+      "savol": "Adolatparvarlik so'zidagi undosh tovushlar haqidagi to'g'ri fikrni aniqlang.",
+      "variantlar": [
+        "Til oldi jarangli undoshlar 6 o'rinda qatnashgan.",
+        "Hosil bo'lish usuliga ko'ra bir umumiy guruhga mansub undoshlar 3 o'rinda qatnashgan.",
+        "Jarangli juftiga ega bo'lgan 2 ta undosh qatnashgan.",
+        "Hosil bo'lish o'rniga ko'ra bir umumiy guruhga mansub bo'lgan jarangli undoshlar 5 o'rinda qatnashgan"
+      ],
+      "togri_javob": "Hosil bo'lish o'rniga ko'ra bir umumiy guruhga mansub bo'lgan jarangli undoshlar 5 o'rinda qatnashgan",
+      "id": 423
+    },
+    {
+      "savol": "Qo‘shimcha qo‘shilishi natijasida bir keng unlining ikkinchi bir keng unliga almashinishi kuzatilgan gapni toping.",
+      "variantlar": [
+        "Odamlar sening chiroyingga, kiygan kiyimingga qarab emas, balki qilgan ishingga qarab baho beradilar.",
+        "Mehnat qilsang, ko‘nglingga yorug‘lik tushadi.",
+        "Sovuqning shashti pasayib, quyosh yana nur sochdi.",
+        "Dangasa va yalqovlar hech qachon sanoqda bo‘lmaydi."
+      ],
+      "togri_javob": "Dangasa va yalqovlar hech qachon sanoqda bo‘lmaydi.",
+      "id": 424
+    }
+  ]
+}
